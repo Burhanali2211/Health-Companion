@@ -16,6 +16,21 @@ from pathlib import Path
 from ..brain import answers
 from .kswords import WORDS
 
+# the kinds of each complaint bring their own words, so that they can be asked aloud too
+_KINDS = json.loads((Path(__file__).parents[1] / "data" / "types.json").read_text(encoding="utf-8"))
+KIND_IDS = frozenset(kind["id"] for kind in _KINDS["types"])
+_known = {form for forms in WORDS.values() for form in forms.split()}
+for _words in _KINDS["concepts"].values():
+    _roman = next((w for w in _words if w.isascii()), "")
+    _new = [w for w in _words if not w.isascii() and " " not in w and w not in _known]
+    if _roman and _new:
+        WORDS[_roman] = " ".join([*WORDS.get(_roman, "").split(), *_new])
+        _known.update(_new)
+# spellings the recogniser actually produced for spoken questions
+for _roman, _forms in {"taph": "تف", "tsaas": "ژس", "seth": "سٹھاہ سیٮٹھاہ", "chawaan": "چیوان", "kun": "کن",
+                       "khurel": "کھلۍ", "nam tsapaan": "نمژپان"}.items():
+    WORDS[_roman] = " ".join([*WORDS.get(_roman, "").split(), _forms])
+
 MODEL_DIR = Path.home() / "assistant-models" / "kashmiri-asr"
 if not MODEL_DIR.exists():  # the laptop keeps its copy inside the project
     MODEL_DIR = Path(__file__).parents[2] / "models" / "kashmiri-asr"
@@ -182,8 +197,8 @@ def question_from(heard: str, examples: dict[str, list[str]] | None = None) -> s
         answer = answers.find(typed, "hi")
         if answer and answer.id in ("koshur_unknown", "kashmir_unknown"):
             answer = None
-    if answer and answer.emergency:
-        return typed
+    if answer and (answer.emergency or answer.id in KIND_IDS):
+        return typed  # the more exact answer, not the general one for that part of the body
     return question_for(topic) or (typed if answer else "")
 
 

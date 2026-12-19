@@ -120,7 +120,8 @@ def restate(text: str) -> list[str]:
     # "bi chas" is "I am", though "chas" alone is a cough
     queries = [re.sub(r" (bi|be) chas ", r" \1 ", q) for q in (query, correct(query))]
     concepts = {name for name, phrases in DATA["concepts"].items() if any(_has(q, phrases) for q in queries)}
-    found = [rule["ask"] for rule in DATA["rules"] if set(rule["need"]) <= concepts]
+    found = [rule["ask"] for rule in DATA["rules"]
+             if set(rule["need"]) <= concepts and not concepts & set(rule.get("unless", ()))]
     return list(dict.fromkeys(found))
 
 
@@ -129,7 +130,8 @@ SCRIPT = json.loads((Path(__file__).parents[1] / "data" / "koshur_script.json").
 # the kinds of each complaint (data/types.json); their rules come first, being the more exact
 _KINDS = json.loads((Path(__file__).parents[1] / "data" / "types.json").read_text(encoding="utf-8"))
 DATA["concepts"].update(_KINDS["concepts"])
-DATA["rules"][:0] = [{"need": k["need"], "ask": k["ask"]} for k in _KINDS["types"]]
+DATA["rules"][:0] = [{"need": k["need"], "ask": k["ask"], "unless": k.get("unless_ideas", [])}
+                    for k in _KINDS["types"]]
 DATA["replies"].update({k["id"]: k["rom"] for k in _KINDS["types"]})
 SCRIPT.update({k["id"]: k["ks"] for k in _KINDS["types"]})
 # the voice needs phone numbers spelled out; the screen needs digits

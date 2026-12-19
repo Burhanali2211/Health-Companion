@@ -8,7 +8,9 @@
   "v_backhead": [
    "pathkin",
    "pata kin",
-   "پتھ کنہ"
+   "پتھ کنہ",
+   "pati kun",
+   "pati kanas"
   ],
   "v_phone": [
    "phone",
@@ -118,6 +120,169 @@
    "peshabas",
    "peshaab",
    "پیشابس"
+  ],
+  "m_snore": [
+   "khurr",
+   "kharrate",
+   "snore",
+   "خۄر",
+   "خَر خَر",
+   "nindir khor",
+   "nindri manz khor"
+  ],
+  "m_nail": [
+   "nam",
+   "nakhun",
+   "nails",
+   "نَم"
+  ],
+  "m_chapun": [
+   "tsapaan",
+   "tsapun",
+   "chapaan",
+   "ژَپان"
+  ],
+  "m_tea": [
+   "chai",
+   "chay",
+   "چاے"
+  ],
+  "m_toomuch": [
+   "zyaad",
+   "ziyaad",
+   "seth",
+   "زیادٕ",
+   "سؠٹھاہ"
+  ],
+  "m_drink": [
+   "chawaan",
+   "chyavaan",
+   "cheywaan",
+   "چھُس چوان",
+   "چوان"
+  ],
+  "m_heel": [
+   "khurel",
+   "tali",
+   "ediyan",
+   "کھُرؠ",
+   "تَلہِ"
+  ],
+  "m_crack": [
+   "phatan",
+   "phatmitch",
+   "phaatun",
+   "پھٹان"
+  ],
+  "m_smell": [
+   "badboo",
+   "bod",
+   "mushk",
+   "بدبو"
+  ],
+  "m_mouth": [
+   "aes",
+   "aesi",
+   "aas",
+   "ٲس"
+  ],
+  "m_phone": [
+   "phone",
+   "mobile",
+   "فون"
+  ],
+  "m_night": [
+   "raat",
+   "raath",
+   "ratas",
+   "راتھ",
+   "راتَس"
+  ],
+  "m_wake": [
+   "wothun",
+   "wathun",
+   "wothnuk",
+   "وۄتھُن"
+  ],
+  "m_early": [
+   "subhan",
+   "sulli",
+   "jaldi",
+   "صُبحٲے",
+   "سُلہِ"
+  ],
+  "m_hair_wet": [
+   "odur",
+   "odre",
+   "اۆدُر"
+  ],
+  "m_head": [
+   "kalas",
+   "kala",
+   "کَلَس"
+  ],
+  "m_old": [
+   "budh",
+   "budis",
+   "bujurg",
+   "بُڈِس",
+   "بُزرگ"
+  ],
+  "m_fall": [
+   "pyon",
+   "wasun",
+   "pyeth",
+   "پؠنہٕ"
+  ],
+  "m_cold": [
+   "turun",
+   "turan",
+   "yakh",
+   "tur",
+   "تُرُن",
+   "یَخ"
+  ],
+  "m_feet": [
+   "khor",
+   "khoran",
+   "کھۄر",
+   "کھۄرَن"
+  ],
+  "posture_w": [
+   "posture",
+   "پوسچر"
+  ],
+  "m_stamina": [
+   "stamina",
+   "سٹیمنا"
+  ],
+  "m_nervous": [
+   "interview",
+   "انٹرویو"
+  ],
+  "m_noon": [
+   "dupahar",
+   "dupahras",
+   "دُپہر"
+  ],
+  "m_skip": [
+   "traavun",
+   "travun",
+   "ترٛاوُن"
+  ],
+  "m_shongun": [
+   "shongun",
+   "shongaan",
+   "شۆنگُن"
+  ],
+  "m_hands": [
+   "athan",
+   "atha",
+   "athi",
+   "athas",
+   "اتھن",
+   "اَتھَن",
+   "اتھ"
   ]
  },
  "types": [
@@ -1245,6 +1410,565 @@
     "me chu peshaabas dod"
    ],
    "ex": null
+  },
+  {
+   "id": "snoring",
+   "match": [
+    [
+     "snore",
+     "snoring",
+     "snores",
+     "kharrate",
+     "kharate",
+     "kharraate",
+     "खर्राटे"
+    ]
+   ],
+   "en": "Sleep on your side, keep your head a little raised, avoid heavy food late at night and do not smoke. If you stop breathing or choke in sleep, or feel very sleepy by day, see a doctor.",
+   "hi": "Karwat le kar soyein, sar thoda ooncha rakhein, raat ko bhaari khana na khayein aur cigarette na piyein. Neend mein saans rukti ho ya din bhar neend aaye to doctor ko dikhayein.",
+   "speech": "करवट लेकर सोएँ, सिर थोड़ा ऊँचा रखें, रात को भारी खाना न खाएँ और सिगरेट न पिएँ। नींद में साँस रुकती हो या दिन भर नींद आए तो डॉक्टर को दिखाएँ।",
+   "ks": "اکہِ طرفہٕ شۆنگِو، کَلہٕ تھٲوِو ہنا تھۆد، تہٕ راتَس مہٕ کھیٚیِو گۄب کھٮ۪ن۔ اگر نِندرِ منٛز شاہ بند گژھہِ، ڈاکٹرَس ہاوِو۔",
+   "rom": "Aki tarfi shongiv, kalai thaaviv hana thod, ti ratas ma khyiv gob khyon. Agar nindri manz shah band gatshi, doctoras haaviv.",
+   "need": [
+    "m_snore"
+   ],
+   "ask": "how do i stop snoring",
+   "q": [
+    "how do i stop snoring",
+    "kharrate kaise band karein",
+    "me chu nindri manz khurr gatshan"
+   ],
+   "ex": null
+  },
+  {
+   "id": "after_meal_sleepy",
+   "match": [
+    [
+     "after lunch",
+     "after food",
+     "after eating",
+     "after meals",
+     "khana khane ke baad",
+     "khane ke baad"
+    ],
+    [
+     "sleepy",
+     "sleep",
+     "tired",
+     "neend",
+     "susti",
+     "drowsy",
+     "नींद"
+    ]
+   ],
+   "en": "Feeling sleepy after a meal is common when the meal is heavy. Eat a smaller lunch with less rice, add vegetables, drink water and walk for ten minutes. If you are sleepy all day, check your sugar.",
+   "hi": "Bhaari khane ke baad neend aana aam hai. Chawal thoda kam karein, sabzi zyada lein, paani piyein aur das minute chalein. Din bhar neend aaye to sugar check karwayein.",
+   "speech": "भारी खाने के बाद नींद आना आम है। चावल थोड़ा कम करें, सब्ज़ी ज़्यादा लें, पानी पिएँ और दस मिनट चलें। दिन भर नींद आए तो शुगर जाँच करवाएँ।",
+   "ks": "گۄب کھٮ۪ن کھٮ۪نہٕ پَتہٕ چھےٚ نِندٕر یِوان۔ بَتہٕ کھیٚیِو کم، سبزی زیادٕ، تہٕ دَہ مِنَٹ پَکِو۔",
+   "rom": "Gob khyon khyini pati chhi nindar yiwan. Bati khyiv kam, sabzi zyaad, ti dah minute pakiv.",
+   "need": [
+    "eat",
+    "after",
+    "sleep"
+   ],
+   "ask": "why do i feel sleepy after lunch",
+   "q": [
+    "why do i feel sleepy after lunch",
+    "khana khane ke baad neend kyun aati hai",
+    "bati khyon pati chu nindar yiwan"
+   ],
+   "ex": null
+  },
+  {
+   "id": "posture",
+   "match": [
+    [
+     "posture",
+     "sit straight",
+     "stand straight",
+     "jhuk kar",
+     "slouch",
+     "slouching"
+    ]
+   ],
+   "en": "Sit with your back supported, feet flat and the screen or book near eye level. Stand with shoulders relaxed, and get up and stretch every half hour.",
+   "hi": "Peeth ko sahara de kar baithein, pair zameen par rakhein aur screen ya kitaab aankhon ke barabar rakhein. Har aadhe ghante mein uth kar angdaai lein.",
+   "speech": "पीठ को सहारा देकर बैठें, पैर ज़मीन पर रखें और स्क्रीन या किताब आँखों के बराबर रखें। हर आधे घंटे में उठकर अंगड़ाई लें।",
+   "ks": "تھَرِ دِتھ سہارٕ بِہِو، کھۄر تھٲوِو زٔمینَس پٮ۪ٹھ، تہٕ پرٛٮ۪تھ اَڑِ گنٹہٕ وۄتھِتھ تھَر سیوٚد کٔرِو۔",
+   "rom": "Thari dith sahaar bihiv, khor thaaviv zameenas peth, ti preth adi ganta wothith thar syod kariv.",
+   "need": [
+    "posture_w"
+   ],
+   "ask": "how can i improve my posture",
+   "q": [
+    "how can i improve my posture",
+    "seedha baithne ki aadat kaise banayein posture",
+    "syod posture kithi paathi thaavav"
+   ],
+   "ex": null
+  },
+  {
+   "id": "nail_biting",
+   "match": [
+    [
+     "biting my nails",
+     "bite my nails",
+     "nail biting",
+     "nails biting",
+     "biting nails",
+     "nakhun chabata",
+     "nakhun chabati",
+     "nakhun chabane",
+     "nakhoon chaba",
+     "nail chabane"
+    ]
+   ],
+   "en": "Keep nails short, notice when you do it, such as when worried or bored, and give your hands something else to hold. Wash your hands often and be patient with yourself.",
+   "hi": "Nakhun chhote rakhein, dhyan dein ki kab chabate hain, jaise pareshani mein, aur haathon ko kisi aur kaam mein lagayein. Haath dhote rahein aur sabr rakhein.",
+   "speech": "नाखून छोटे रखें, ध्यान दें कि कब चबाते हैं, जैसे परेशानी में, और हाथों को किसी और काम में लगाएँ। हाथ धोते रहें और सब्र रखें।",
+   "ks": "نَم تھٲوِو ژھۄٹ، وُچھِو زِ کَر چھِو ژَپان، تہٕ اَتھَن دِیِو بیٛاکھ کٲم۔ اَتھہٕ چھَلان روٗزِو۔",
+   "rom": "Nam thaaviv tshot, vuchiv zi kar chiv tsapaan, ti athan diyiv byakh kaem. Athi chalaan roziv.",
+   "need": [
+    "m_nail",
+    "m_chapun"
+   ],
+   "ask": "how can i stop biting my nails",
+   "q": [
+    "how can i stop biting my nails",
+    "nakhun chabane ki aadat kaise chhodein",
+    "bi chus nam tsapaan"
+   ],
+   "ex": null
+  },
+  {
+   "id": "too_much_tea",
+   "match": [
+    [
+     "too much tea",
+     "drink less tea",
+     "reduce tea",
+     "quit tea",
+     "zyada chai",
+     "chai zyada",
+     "chai kam kaise",
+     "चाय ज़्यादा"
+    ]
+   ],
+   "en": "Cut down slowly, one cup less each few days, and do not take tea with meals or near bedtime. Too much tea can disturb sleep and cause acidity. Drink warm water in between.",
+   "hi": "Dheere dheere kam karein, har kuch din mein ek cup kam, aur khane ke saath ya sone se pehle chai na piyein. Zyada chai se neend kharab aur acidity ho sakti hai. Beech mein garam paani piyein.",
+   "speech": "धीरे-धीरे कम करें, हर कुछ दिन में एक कप कम, और खाने के साथ या सोने से पहले चाय न पिएँ। ज़्यादा चाय से नींद खराब और एसिडिटी हो सकती है। बीच में गरम पानी पिएँ।",
+   "ks": "لٔتِ لٔتِ کٔرِو کم، تہٕ شۆنگنہٕ برٛونٛٹھ مہٕ چیٚیِو چاے۔ زیادٕ چاے چھےٚ نِندٕر خراب کَران تہٕ سینَس زَلُن اَنان۔",
+   "rom": "Lati lati kariv kam, ti shongni bronth ma cheyiv chai. Zyaad chai chhi nindar kharaab karaan ti seenas zalun anaan.",
+   "need": [
+    "m_tea",
+    "m_toomuch",
+    "m_drink"
+   ],
+   "ask": "how can i quit drinking too much tea",
+   "q": [
+    "how can i quit drinking too much tea",
+    "zyada chai peena kaisa hai",
+    "bi chus seth zyaad chai chawaan"
+   ],
+   "ex": null
+  },
+  {
+   "id": "breathless_stairs",
+   "match": [
+    [
+     "out of breath",
+     "breathless",
+     "short of breath",
+     "saans phool",
+     "saans phul",
+     "saans phoolti",
+     "saans phoolta",
+     "saans phulti",
+     "सांस फूल"
+    ],
+    [
+     "stairs",
+     "climbing",
+     "climb",
+     "walking",
+     "walk",
+     "seedhi",
+     "seedhiyan",
+     "sidhi",
+     "chadhte",
+     "chadhne",
+     "chalne",
+     "सीढ़ी"
+    ]
+   ],
+   "en": "Getting breathless on stairs can come from low fitness, weight, low blood, or the heart or lungs, so get it checked by a doctor. Climb slowly and rest. If it comes with chest pain or at rest, call 108.",
+   "hi": "Seedhi par saans phoolna kamzori, wazan, khoon ki kami, ya dil aur phephdon se ho sakta hai, isliye doctor se check karwayein. Aahista chadhein. Seene mein dard ho ya baithe hue bhi ho to 108 par call karein.",
+   "speech": "सीढ़ी पर साँस फूलना कमज़ोरी, वज़न, खून की कमी, या दिल और फेफड़ों से हो सकता है, इसलिए डॉक्टर से जाँच करवाएँ। आहिस्ता चढ़ें। सीने में दर्द हो या बैठे हुए भी हो तो एक सौ आठ पर कॉल करें।",
+   "ks": "ہیٚرِ کھَسان شاہ پھۄلُن ہیٚکہِ کمزوری، وزن، خوٗنٕچ کمی، یا دِلَس سٟتۍ ٲستھ۔ ڈاکٹرَس ہاوِو۔ اگر سینَس دود آسہِ، 108 پٮ۪ٹھ فون کٔرِو۔",
+   "rom": "Heri khasaan shah pholun hyaki kamzori, wazan, khooni kami, ya dilas saet aasith. Doctoras haaviv. Agar seenas dod aasi, 108 peth phone kariv.",
+   "need": [
+    "v_stairs",
+    "breath"
+   ],
+   "ask": "i get out of breath climbing stairs",
+   "q": [
+    "i get out of breath climbing stairs",
+    "seedhi chadhte saans phoolti hai",
+    "heri khasan chum shah pholan"
+   ],
+   "ex": null
+  },
+  {
+   "id": "cracked_heels",
+   "match": [
+    [
+     "cracked heels",
+     "heels are cracked",
+     "heels cracked",
+     "cracked heel",
+     "ediyan",
+     "ediyon",
+     "edi phat",
+     "एड़ी",
+     "एड़ियाँ"
+    ]
+   ],
+   "en": "Soak your feet in warm water, gently rub off hard skin, then apply mustard oil or petroleum jelly and wear cotton socks overnight. See a doctor if they bleed or you have diabetes.",
+   "hi": "Pairon ko garam paani mein bhigoyein, sakht chamdi halke se ragdein, phir sarson ka tel ya vaseline lagakar raat ko suti moze pehnein. Khoon aaye ya sugar ho to doctor ko dikhayein.",
+   "speech": "पैरों को गरम पानी में भिगोएँ, सख्त चमड़ी हल्के से रगड़ें, फिर सरसों का तेल या वैसलीन लगाकर रात को सूती मोज़े पहनें। खून आए या शुगर हो तो डॉक्टर को दिखाएँ।",
+   "ks": "کھۄر تھٲوِو گرم آبَس منٛز، پَتہٕ مَلِو تیٖل یا ویسلین، تہٕ راتَس لٲگِو موزہٕ۔ اگر رَتھ یِیہِ یا شوگر آسہِ، ڈاکٹرَس ہاوِو۔",
+   "rom": "Khor thaaviv garam aabas manz, pati maliv teel ya vaseline, ti ratas laagiv moza. Agar rath yiyi ya sugar aasi, doctoras haaviv.",
+   "need": [
+    "m_heel",
+    "m_crack"
+   ],
+   "ask": "my heels are cracked",
+   "q": [
+    "my heels are cracked",
+    "pair ki ediyan phat rahi hain",
+    "me chi khurel phatan"
+   ],
+   "ex": null
+  },
+  {
+   "id": "bad_breath",
+   "match": [
+    [
+     "bad breath",
+     "mouth smell",
+     "mouth smells",
+     "smelly mouth",
+     "mouth odor",
+     "mouth odour",
+     "muh se badboo",
+     "muh se bad boo",
+     "munh se badboo",
+     "मुंह से बदबू"
+    ]
+   ],
+   "en": "Brush twice a day, clean your tongue, rinse after meals and drink enough water. If it stays for more than two weeks, or gums bleed, see a dentist.",
+   "hi": "Din mein do baar brush karein, zubaan saaf karein, khane ke baad kulli karein aur paani piyein. Do hafte se zyada rahe ya masoodon se khoon aaye to dentist ko dikhayein.",
+   "speech": "दिन में दो बार ब्रश करें, ज़ुबान साफ़ करें, खाने के बाद कुल्ली करें और पानी पिएँ। दो हफ्ते से ज़्यादा रहे या मसूड़ों से खून आए तो डेंटिस्ट को दिखाएँ।",
+   "ks": "دۄہَس دۄیہِ لَٹہِ کٔرِو دَنٛد صاف، زٮ۪و تہِ کٔرِو صاف، تہٕ آب چیٚیِو۔ اگر دۄن ہَفتَن پَتہٕ تہِ روزِ، دَنٛدَن ہٕنٛدِس ڈاکٹرَس ہاوِو۔",
+   "rom": "Dohas doyi lati kariv dand saaf, zyav ti kariv saaf, ti aab cheyiv. Agar don haftan pati ti rozi, dandan hindis doctoras haaviv.",
+   "need": [
+    "m_mouth",
+    "m_smell"
+   ],
+   "ask": "why do i have bad breath",
+   "q": [
+    "why do i have bad breath",
+    "muh se badboo aati hai",
+    "me chu aesi badboo yiwan"
+   ],
+   "ex": null
+  },
+  {
+   "id": "stamina",
+   "match": [
+    [
+     "stamina",
+     "get tired quickly",
+     "jaldi thak"
+    ]
+   ],
+   "en": "Walk every day and add a few minutes each week, do light strength moves twice a week, sleep well and eat dal, eggs, vegetables and fruit. If you tire suddenly, see a doctor.",
+   "hi": "Roz paidal chalein aur har hafte kuch minute badhayein, hafte mein do din halki kasrat karein, poori neend lein aur daal, anda, sabzi aur phal khayein. Achanak thakan ho to doctor ko dikhayein.",
+   "speech": "रोज़ पैदल चलें और हर हफ्ते कुछ मिनट बढ़ाएँ, हफ्ते में दो दिन हल्की कसरत करें, पूरी नींद लें और दाल, अंडा, सब्ज़ी और फल खाएँ। अचानक थकान हो तो डॉक्टर को दिखाएँ।",
+   "ks": "پرٛٮ۪تھ دۄہ پَکِو تہٕ وار وار بَڑٲوِو، نِندٕر کٔرِو پوٗرٕ، تہٕ دال، ٹھوٗل، سبزی تہٕ مٮ۪وٕ کھیٚیِو۔",
+   "rom": "Preth doh pakiv ti vaar vaar badaaviv, nindar kariv poori, ti dal, thool, sabzi ti mewi khyiv.",
+   "need": [
+    "m_stamina"
+   ],
+   "ask": "how do i improve my stamina",
+   "q": [
+    "how do i improve my stamina",
+    "stamina kaise badhayein",
+    "me chu stamina badaavun"
+   ],
+   "ex": null
+  },
+  {
+   "id": "nervous",
+   "match": [
+    [
+     "nervous",
+     "interview",
+     "stage fright",
+     "butterflies in"
+    ]
+   ],
+   "en": "Breathe in for four counts and out for six, five times. Practise aloud, sleep well the night before, eat something light and sip water. Feeling nervous is normal.",
+   "hi": "Char tak ginte hue saans andar lein aur chhe tak bahar chhodein, paanch baar. Zor se bol kar practice karein, raat ko poori neend lein aur halka khayein. Ghabrahat aam baat hai.",
+   "speech": "चार तक गिनते हुए साँस अंदर लें और छह तक बाहर छोड़ें, पाँच बार। ज़ोर से बोलकर प्रैक्टिस करें, रात को पूरी नींद लें और हल्का खाएँ। घबराहट आम बात है।",
+   "ks": "ژۄن تام گَنٛزرِتھ شاہ نِیِو اَندَر، شٮ۪ن تام نیٚبَر، پانٛژِ لَٹہِ۔ راتَس کٔرِو پوٗرٕ نِندٕر۔ گھابرُن چھُ عام کَتھ۔",
+   "rom": "Tson taam ganzrith shah niyiv andar, shen taam nebar, paantsi lati. Ratas kariv poori nindar. Ghaabrun chu aam kath.",
+   "need": [
+    "m_nervous"
+   ],
+   "ask": "how do i calm down before an interview",
+   "q": [
+    "how do i calm down before an interview",
+    "interview se pehle ghabrahat ho rahi hai",
+    "me chu interview khooch"
+   ],
+   "ex": null
+  },
+  {
+   "id": "phone_night",
+   "match": [
+    [
+     "at night",
+     "raat ko",
+     "before bed",
+     "रात को"
+    ],
+    [
+     "phone",
+     "mobile",
+     "screen",
+     "फोन",
+     "मोबाइल"
+    ]
+   ],
+   "en": "Using the phone late at night keeps the mind awake and strains the eyes. Put it away one hour before sleep, keep it outside the bed and dim the light.",
+   "hi": "Raat ko der tak mobile dekhne se neend udd jaati hai aur aankhein thakti hain. Sone se ek ghanta pehle rakh dein, bistar se door rakhein aur roshni kam karein.",
+   "speech": "रात को देर तक मोबाइल देखने से नींद उड़ जाती है और आँखें थकती हैं। सोने से एक घंटा पहले रख दें, बिस्तर से दूर रखें और रोशनी कम करें।",
+   "ks": "راتَس فون وُچھنہٕ سٟتۍ چھےٚ نِندٕر ژَلان تہٕ أچھ تھَکان۔ شۆنگنہٕ برٛونٛٹھ اَکھ گنٹہٕ تھٲوِو فون دوٗر۔",
+   "rom": "Ratas phone vuchni saet chhi nindar tsalaan ti achh thakaan. Shongni bronth akh ganta thaaviv phone door.",
+   "need": [
+    "m_phone",
+    "m_night"
+   ],
+   "ask": "is it bad to use the phone at night",
+   "q": [
+    "is it bad to use the phone at night",
+    "raat ko mobile dekhna kaisa hai",
+    "raath ko phone vuchun"
+   ],
+   "ex": null
+  },
+  {
+   "id": "nap",
+   "match": [
+    [
+     "afternoon nap",
+     "nap in the afternoon",
+     "sleep in the afternoon",
+     "sleep in the day",
+     "daytime sleep",
+     "dopahar mein sona",
+     "dopahar ko sona",
+     "din mein sona",
+     "दोपहर में सोना"
+    ]
+   ],
+   "en": "A short nap of twenty to thirty minutes after lunch is fine. Longer or late naps can spoil night sleep. If you sleep a lot by day, check with a doctor.",
+   "hi": "Dopahar mein bees se tees minute ki jhapki theek hai. Lambi ya der se neend raat ki neend kharab karti hai. Din mein bahut neend aaye to doctor se poochein.",
+   "speech": "दोपहर में बीस से तीस मिनट की झपकी ठीक है। लंबी या देर से नींद रात की नींद खराब करती है। दिन में बहुत नींद आए तो डॉक्टर से पूछें।",
+   "ks": "دُپہرَس وُہ پؠٹھہٕ ترٕٛہ مِنَٹ شۆنگُن چھُ ٹھیٖک۔ زیادٕ شۆنگنہٕ سٟتۍ چھےٚ راتٕچ نِندٕر خراب گژھان۔",
+   "rom": "Dupahras vuh pethi trah minute shongun chu theek. Zyaad shongni saet chhi raatich nindar kharaab gatshan.",
+   "need": [
+    "m_noon",
+    "m_shongun"
+   ],
+   "ask": "is it okay to sleep in the afternoon",
+   "q": [
+    "is it okay to sleep in the afternoon",
+    "dopahar mein sona theek hai kya",
+    "dupahar shongun chha theek"
+   ],
+   "ex": null
+  },
+  {
+   "id": "wake_early",
+   "match": [
+    [
+     "wake up early",
+     "waking up early",
+     "get up early",
+     "jaldi uthne",
+     "subah uthne",
+     "जल्दी उठने"
+    ]
+   ],
+   "en": "Sleep at the same time each night, move your wake time earlier by fifteen minutes every few days, keep the phone away from bed and get up into light.",
+   "hi": "Roz ek hi waqt par soyein, har kuch din mein uthne ka waqt pandrah minute pehle karein, phone bistar se door rakhein aur uthte hi roshni mein jayein.",
+   "speech": "रोज़ एक ही वक़्त पर सोएँ, हर कुछ दिन में उठने का वक़्त पंद्रह मिनट पहले करें, फोन बिस्तर से दूर रखें और उठते ही रोशनी में जाएँ।",
+   "ks": "پرٛٮ۪تھ دۄہ اَکِس وَقتَس پٮ۪ٹھ شۆنگِو، وار وار وۄتھِو جلدی، تہٕ فون تھٲوِو بِسترٕ نِشہٕ دوٗر۔",
+   "rom": "Preth doh akis waqtas peth shongiv, vaar vaar wothiv jaldi, ti phone thaaviv bistari nishi door.",
+   "need": [
+    "m_wake",
+    "m_early"
+   ],
+   "ask": "how can i wake up early",
+   "q": [
+    "how can i wake up early",
+    "subah jaldi uthne ki aadat kaise daalein",
+    "subhan jaldi wothun"
+   ],
+   "ex": null
+  },
+  {
+   "id": "skip_meal",
+   "match": [
+    [
+     "skip dinner",
+     "skipping dinner",
+     "skip breakfast",
+     "skipping breakfast",
+     "skip lunch",
+     "skip meals",
+     "khana chhodna",
+     "khana chhod",
+     "nashta na karna",
+     "nashta chhod"
+    ]
+   ],
+   "en": "It is better not to skip meals. Eat a light dinner two hours before sleep and do not miss breakfast. People with diabetes or on medicines should not skip food without asking a doctor.",
+   "hi": "Khana chhodna behtar nahi. Sone se do ghante pehle halka khana khayein aur nashta zaroor karein. Sugar wale ya dawai lene wale doctor se pooche bina khana na chhodein.",
+   "speech": "खाना छोड़ना बेहतर नहीं। सोने से दो घंटे पहले हल्का खाना खाएँ और नाश्ता ज़रूर करें। शुगर वाले या दवाई लेने वाले डॉक्टर से पूछे बिना खाना न छोड़ें।",
+   "ks": "کھٮ۪ن ترٛاوُن چھُنہٕ جان۔ شۆنگنہٕ برٛونٛٹھ کھیٚیِو لۆت کھٮ۪ن، تہٕ ناشتہٕ کٔرِو ضروٗر۔",
+   "rom": "Khyon traavun chhuni jaan. Shongni bronth khyiv lot khyon, ti nashta kariv zaroor.",
+   "need": [
+    "m_skip",
+    "eat"
+   ],
+   "ask": "is it healthy to skip dinner",
+   "q": [
+    "is it healthy to skip dinner",
+    "raat ka khana chhodna theek hai",
+    "khyon traavun chha jaan"
+   ],
+   "ex": null
+  },
+  {
+   "id": "wet_head",
+   "match": [
+    [
+     "wet head",
+     "wet hair",
+     "geele baal",
+     "geele sir",
+     "गीले बाल"
+    ]
+   ],
+   "en": "Dry your hair well before sleeping or going out in the cold. A wet head makes you feel chilly and can irritate the scalp, and it is best avoided in Chillai Kalan.",
+   "hi": "Sone ya thand mein bahar jaane se pehle baal achhe se sukha lein. Geele sar se thand lagti hai, isliye Chillai Kalan mein isse bachein.",
+   "speech": "सोने या ठंड में बाहर जाने से पहले बाल अच्छे से सुखा लें। गीले सिर से ठंड लगती है, इसलिए चिल्लई कलां में इससे बचें।",
+   "ks": "شۆنگنہٕ یا تُرنہِ منٛز نیرنہٕ برٛونٛٹھ کٔرِو مَس ہۄکھ۔ اۆدُر کَلہٕ چھُ تُرُن لَگان۔",
+   "rom": "Shongni ya turni manz nerni bronth kariv mas hokh. Odur kalai chu turun lagaan.",
+   "need": [
+    "m_hair_wet",
+    "m_head"
+   ],
+   "ask": "is it bad to sleep with a wet head",
+   "q": [
+    "is it bad to sleep with a wet head",
+    "geele baal ke saath sona theek hai",
+    "odur kalas saet shongun"
+   ],
+   "ex": null
+  },
+  {
+   "id": "elder_falls",
+   "match": [
+    [
+     "balance",
+     "stop from falling",
+     "prevent falls",
+     "girne se",
+     "गिरने से"
+    ],
+    [
+     "old",
+     "elder",
+     "elderly",
+     "bujurg",
+     "budhe",
+     "boodhe",
+     "grandfather",
+     "grandmother",
+     "dada",
+     "dadi",
+     "बुजुर्ग"
+    ]
+   ],
+   "en": "Keep floors dry and clear, use a night light and grip mats, give shoes that do not slip and a stick if needed, and practise standing on one leg while holding a chair.",
+   "hi": "Farsh sookha aur khaali rakhein, raat ko halki roshni aur na phisalne wali chatai rakhein, achhe joote aur zarurat ho to lathi dein, aur kursi pakad kar ek pair par khade hone ki mashq karayein.",
+   "speech": "फ़र्श सूखा और खाली रखें, रात को हल्की रोशनी और न फिसलने वाली चटाई रखें, अच्छे जूते और ज़रूरत हो तो लाठी दें, और कुर्सी पकड़कर एक पैर पर खड़े होने की मश्क कराएँ।",
+   "ks": "فرش تھٲوِو ہۄکھ، راتَس تھٲوِو گاش، بُڈِس دِیِو لۄرِ تہٕ نہٕ ڈَلَن وٲلۍ بوٗٹھ۔",
+   "rom": "Farsh thaaviv hokh, ratas thaaviv gaash, budis diyiv lori ti ni dalan vael boot.",
+   "need": [
+    "m_old",
+    "m_fall"
+   ],
+   "ask": "how can an old person keep their balance",
+   "q": [
+    "how can an old person keep their balance",
+    "bujurg ko girne se kaise bachayein",
+    "budis pyon nishi kithi bachaavav"
+   ],
+   "ex": null
+  },
+  {
+   "id": "cold_feet",
+   "match": [
+    [
+     "cold feet",
+     "feet are cold",
+     "feet are always cold",
+     "feet always cold",
+     "feet stay cold",
+     "feet stay cold",
+     "pair thande",
+     "pairon ko garam",
+     "पैर ठंडे"
+    ]
+   ],
+   "en": "Wear dry woollen socks and warm footwear, move your toes and ankles often, and soak feet in warm, not hot, water. See a doctor if a foot turns pale, blue or numb.",
+   "hi": "Sookhe oon ke moze aur garam joote pehnein, ungliyan aur takhne hilate rahein, aur gungune paani mein pair rakhein, bahut garam nahi. Pair peela, neela ya sunn ho to doctor ko dikhayein.",
+   "speech": "सूखे ऊन के मोज़े और गरम जूते पहनें, उँगलियाँ और टखने हिलाते रहें, और गुनगुने पानी में पैर रखें, बहुत गरम नहीं। पैर पीला, नीला या सुन्न हो तो डॉक्टर को दिखाएँ।",
+   "ks": "ہۄکھ اوٗنۍ موزہٕ تہٕ گرم بوٗٹھ لٲگِو، کھۄرَن ہٕنٛزِ اونٛگجہٕ ہِلٲوِو، تہٕ کوٚسُم آبَس منٛز تھٲوِو کھۄر۔",
+   "rom": "Hokh ooni moza ti garam boot laagiv, khoran hinzi ongji hilaaviv, ti kosum aabas manz thaaviv khor.",
+   "need": [
+    "m_feet",
+    "m_cold"
+   ],
+   "ask": "my feet are always cold",
+   "q": [
+    "my feet are always cold",
+    "mere pair thande rehte hain",
+    "me chi khor turan"
+   ],
+   "ex": null,
+   "unless_ideas": [
+    "m_hands"
+   ],
+   "unless": [
+    "hands",
+    "haath"
+   ]
   }
  ]
 }

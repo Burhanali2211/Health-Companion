@@ -162,8 +162,12 @@ def warm_up(tries: int = 90) -> None:
             for _ in _pieces(_messages("नमस्ते", "hi", []), lambda: False, {}, tokens=1):
                 pass
             return
-        except urllib.error.HTTPError:  # the service answered: waiting will not help
-            raise
+        except urllib.error.HTTPError as error:
+            # The Pi has no clock battery: when the time jumps forward after boot, the model service
+            # thinks loading timed out and answers 500. Trying again works.
+            if error.code < 500 or attempt >= min(tries, 6):
+                raise
+            time.sleep(5)
         except urllib.error.URLError:
             if attempt == tries:
                 raise

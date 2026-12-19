@@ -68,11 +68,19 @@ climbing lift lifting bleeds bleeding brushing menstrual cramps discharge prosta
 fits epilepsy paralysis stroke fracture sprained bruise bruised bite sting poison smoke fumes hypothermia frostbite
 akdan jakdan sujan chakar ulti kamjori saans bhookh pyas mitli peshaab thakaan neendh
 puffy swell chalne chalna dikkat mushkil uthne baithne sunn pareshan pareshani tension udaas akela gussa yaad kasrat bachcha bacha budhe bujurg motapa vazan wazan
-tabeeyat takleef taklif problem feel feeling""".split()
+tabeeyat takleef taklif problem feel feeling
+nail nails nakhun nakhoon biting calm nervous interview stamina energy focus mood mind relax relaxed
+dhoop sunlight sun khich kharash kharish kharrate badboo smell smelly odour odor mouth muh munh
+sona soyein soti sota jagna uthna nap heel heels ediyan edi phat balance fall falls falling girne girna gir
+hiccup dopahar neend yaad susti kamar ghutne nazar chashma aankhein hazma haazma badhazmi motions potty latrine
+toilet stool bowel weight height haddi haddiyan nas nabz saans dum ghabrahat ghabra bechaini chinta
+hangover sunburn burp burping belching lips ulcer corn wart mole scar lump gaanth pimple ringworm lice
+snore sneezing motion sickness vertigo sinus tonsil tonsils voice hoarse awaz aawaz""".split()
 _HEALTH_HINDI = """दर्द बुखार खांसी जुकाम सर्दी ठंड सिर पेट गला सांस उल्टी दस्त कब्ज नींद थकान कमजोरी चक्कर घुटन कमर पीठ
 गर्दन कंधे आंख कान दांत हाथ पैर सूजन खुजली चोट जलन खून पेशाब प्यास भूख खाना खाऊं खाएं पीना पानी दूध चाय नमक
 गर्म गरम बीमार तबीयत सेहत इलाज दवा परेशान तनाव उदास अकेल गुस्सा याद कसरत व्यायाम बच्च बुजुर्ग वजन तकलीफ
-अकड़ सुन्न चलने दिक्कत फट शुगर बीपी दिल डॉक्टर अस्पताल बदन शरीर त्वचा होंठ नाक""".split()
+अकड़ सुन्न चलने दिक्कत फट शुगर बीपी दिल डॉक्टर अस्पताल बदन शरीर त्वचा होंठ नाक
+एड़ी बदबू मुंह खर्राट धूप खिच घबराहट बेचैन हज़म नाखून साँस""".split()
 
 # short follow-ups that only make sense after a health question
 _FOLLOW = re.compile(r"^ (why|how|what else|what should|what can|and|then|tell me more|more|is it|can i|should i|"

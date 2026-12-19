@@ -2,7 +2,10 @@
  "blocked_nose": [
   "nose is blocked",
   "nose blocked",
-  "blocked nose"
+  "blocked nose",
+  "naak band",
+  "naak baar baar band",
+  "nose gets blocked"
  ],
  "hot_weather": [
   "very hot",
@@ -56,12 +59,22 @@
   "do not feel hungry",
   "don t feel hungry",
   "not feeling hungry",
-  "no appetite"
+  "no appetite",
+  "bachcha khana nahi khata",
+  "bachcha khana nahi khati",
+  "child does not eat"
  ],
  "digestion": [
   "food does not digest",
   "not digesting",
-  "khana hazam"
+  "khana hazam",
+  "pet bhaari",
+  "heavy stomach",
+  "pet phool",
+  "pet phul",
+  "pet fool",
+  "bloated after",
+  "bloating after"
  ],
  "sweating": [
   "paseena aata",
@@ -74,7 +87,10 @@
  ],
  "weakness": [
   "feel weak",
-  "feeling weak"
+  "feeling weak",
+  "thakan rehti",
+  "always tired",
+  "feel tired all"
  ],
  "heart_health": [
   "heart healthy",
@@ -104,7 +120,9 @@
  "diet": [
   "eat to stay healthy",
   "sehat ke liye kya khay",
-  "sehat ke liye kya khayein"
+  "sehat ke liye kya khayein",
+  "immunity kaise badha",
+  "boost my immunity"
  ],
  "feeling_good": [
   "i am feeling good",
@@ -118,7 +136,10 @@
   "baitha rehta",
   "baithi rehti",
   "sit all day",
-  "bi chus saarsi dohas behith"
+  "bi chus saarsi dohas behith",
+  "zyada der baithne",
+  "sitting for long",
+  "sit for long"
  ],
  "tea_empty": [
   "khaali pet chai",
@@ -179,7 +200,10 @@
  ],
  "child_care": [
   "keep children safe",
-  "bachon ka khayal"
+  "bachon ka khayal",
+  "bachche ko sardi se",
+  "bachon ko sardi se",
+  "bachche ko thand se"
  ],
  "winter_walk": [
   "walk in winter",
@@ -218,5 +242,28 @@
  ],
  "medicine": [
   "kus davaa khyimai"
+ ],
+ "vitamin_d": [
+  "dhoop na mile",
+  "dhoop nahi milti",
+  "no sunlight"
+ ],
+ "sore_throat": [
+  "khich khich",
+  "gale mein kharish"
+ ],
+ "diabetes": [
+  "diabetes wale",
+  "sugar wale",
+  "sugar mein kaunsa",
+  "diabetes mein kaunsa"
+ ],
+ "shoulder": [
+  "kandhe akad",
+  "kandha akad",
+  "shoulders get stiff"
+ ],
+ "water_winter": [
+  "kitna paani pilana"
  ]
 }
