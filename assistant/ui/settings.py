@@ -171,7 +171,7 @@ class Settings(QWidget):
         if len(self.data["people"]) > 1:
             self.people_row.addWidget(self._button(words["remove"], self._remove))
         self.people_row.addStretch()
-        if self.name.text() != who["name"]:
+        if self.name.text().strip() != who["name"]:  # a space being typed must stay
             self.name.setText(who["name"])
         self.name.setPlaceholderText(words["name"])
         self.age_label.setText(words["age"])
@@ -232,6 +232,7 @@ class Settings(QWidget):
         self._save()
 
     def leave(self):
+        self.window_.keyboard.hide()
         self.hide()
         self.window_.apply_settings()
 

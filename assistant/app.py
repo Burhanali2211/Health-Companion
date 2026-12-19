@@ -9,7 +9,7 @@ import time
 from pathlib import Path
 
 import qtawesome as qta
-from PyQt6.QtCore import QEvent, QLockFile, QObject, QSize, Qt, pyqtSignal
+from PyQt6.QtCore import QTimer, QEvent, QLockFile, QObject, QSize, Qt, pyqtSignal
 from PyQt6.QtGui import QIcon, QKeySequence, QShortcut
 from PyQt6.QtWidgets import (QApplication, QGridLayout, QHBoxLayout, QLabel, QLineEdit, QMainWindow,
                              QPushButton, QScrollArea, QScroller, QSizePolicy, QStackedWidget, QToolButton, QVBoxLayout,
@@ -26,7 +26,8 @@ from .ui.intro import Intro
 from .ui.scene import Scene
 from .brain import profile
 from .ui.settings import Settings
-from .ui.words import HINTS_KS, home, season_line
+from .ui.keyboard import Keyboard, OpenOnTap
+from .ui.words import HINTS_KS, NO_MIC, home, season_line
 from .ui.widgets import ALERT, Bubble, DEEP, Feature, INK, LAKE, LISTEN, PRIMARY, SKY, STYLE, TalkButton, Tile, VIOLET, load_fonts, arabic
 
 log = logging.getLogger("sehat")
@@ -104,6 +105,7 @@ class Window(QMainWindow):
         self.state = "loading"
         self.listening_since = 0.0
         self.mic_live = False
+        self.has_mic = recorder.connected()
         self.ready = False  # nothing may unlock the talk button before models load
         self.history: list[dict] = []
         self.store = history.Store()
@@ -324,6 +326,12 @@ class Window(QMainWindow):
         layout.addWidget(dock)
         self.coach = Coach(self, self.speaker, self.left_coach)
         self.settings = Settings(self)
+        self.keyboard = Keyboard(self)
+        for box in (self.input, self.settings.name):
+            OpenOnTap(self.keyboard, box)
+        self.mic_watch = QTimer(self)
+        self.mic_watch.timeout.connect(self.check_mic)
+        self.mic_watch.start(2000)
         self.intro = Intro(self)  # over everything; opened by the launcher
         QShortcut(QKeySequence("Escape"), self, self.escape)
 
@@ -388,11 +396,13 @@ class Window(QMainWindow):
 
     def open_settings(self):
         self.stop()
+        self.keyboard.hide()
         self.settings.open()
 
     # ── exercise ──
     def open_coach(self, routine: str = "", language: str = ""):
         self.stop()  # one voice at a time
+        self.keyboard.hide()
         self.setFocus()
         language = language or ("ks" if self.only_koshur or self.spoke == "ks" else self.reply_style)
         self.coach.open(language, routine)
@@ -404,10 +414,13 @@ class Window(QMainWindow):
 
     def show_guide(self):
         self.stop()
+        self.keyboard.hide()
         self.intro.tour()
 
     def escape(self):
-        if not self.settings.isHidden():
+        if not self.keyboard.isHidden():
+            self.keyboard.hide()
+        elif not self.settings.isHidden():
             self.settings.leave()
         elif not self.intro.isHidden():
             self.intro.finish()
@@ -517,6 +530,8 @@ class Window(QMainWindow):
         super().resizeEvent(event)
         self.coach.setGeometry(self.rect())
         self.settings.setGeometry(self.rect())
+        if not self.keyboard.isHidden():
+            self.keyboard.place()
         self.intro.setGeometry(self.rect())
         self.adapt()
 
@@ -552,11 +567,12 @@ class Window(QMainWindow):
         if not self.ready:
             state = "loading"
         self.state = state
+        self.talk_button.muted = not self.has_mic
         self.talk_button.set_state(state)
         spoken = self.koshur and state == "listening"
         ks = self.only_koshur
         self.hint.setText(HINTS_KS[state] if ks else KOSHUR_HINTS[state] if spoken else HINTS[state])
-        self.koshur_button.setEnabled(state in ("idle", "speaking") or spoken)
+        self.koshur_button.setEnabled((state in ("idle", "speaking") and self.has_mic) or spoken)
         self.stop_button.setText(home(self.language())["cancel" if state == "listening" else "stop"])
         self.stop_button.setEnabled(state in ("listening", "thinking", "speaking"))
         self.repeat_button.setEnabled(state == "idle" and bool(self.last))
@@ -566,6 +582,12 @@ class Window(QMainWindow):
         self.stop_button.setVisible(self.stop_button.isEnabled())
         self.repeat_button.setVisible(self.repeat_button.isEnabled())
         self.hint.setVisible(state != "idle")
+        if not self.has_mic and state in ("idle", "speaking"):
+            self.hint.setText(NO_MIC[self.language()])
+            self.hint.setVisible(True)
+        self.koshur_button.setMinimumWidth(76 if self.has_mic else 112)  # room for the muted icon
+        self.koshur_button.setIcon(qta.icon("mdi6.microphone-off", color="#8A94A3", color_disabled="#8A94A3")
+                                   if not self.has_mic else QIcon())
 
     # ── signals from worker threads ──
     def on_state(self, turn: int, state: str):
@@ -640,8 +662,21 @@ class Window(QMainWindow):
         self.bot_bubble = None
         return self.turn, self.cancel
 
+    def check_mic(self):
+        found = recorder.connected()
+        if found == self.has_mic:
+            return
+        self.has_mic = found
+        if not found and self.state == "listening":
+            self.stop()  # what was being recorded is not worth guessing at
+        else:
+            self.set_state(self.state)
+
     def talk_koshur(self):
         """Speaking Kashmiri chooses Kashmiri: it stays until another language is picked."""
+        self.check_mic()
+        if not self.has_mic:
+            return
         if self.ready and self.state in ("idle", "speaking") and not self.only_koshur:
             self.auto, self.only_koshur = False, True
             self.adapt()
@@ -655,6 +690,11 @@ class Window(QMainWindow):
             return
         if self.state == "thinking":
             return
+        self.check_mic()  # it may have been pulled out a moment ago
+        if not self.has_mic:
+            self.set_state(self.state)
+            return
+        self.keyboard.hide()
         self.pages.setCurrentWidget(self.scroll)
         turn, cancel = self._new_turn()
         self.listening_since = time.monotonic()

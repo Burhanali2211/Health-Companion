@@ -3,7 +3,7 @@
 from dataclasses import dataclass
 from typing import Iterator
 
-from . import answers, care, llm
+from . import answers, care, guard, llm
 from .textnorm import romanize
 
 
@@ -19,6 +19,10 @@ class Chunk:
 def reply(text: str, style: str, history: list[dict], cancelled=lambda: False, koshur: bool = False,
           who: dict | None = None) -> Iterator[Chunk]:
     ready = answers.find(text, style, koshur)
+    if not koshur and not (ready and ready.emergency):
+        ready = guard.small_talk(text, style) or ready
+        if not ready and not guard.for_the_model(text, history):
+            ready = guard.reply("off_topic", style)
     if ready:
         yield Chunk(ready.display, ready.speech, ready.emergency, True, ready.id)
         name = care.about(who, ready.id) if who and not ready.emergency else ""

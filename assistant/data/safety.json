@@ -1,0 +1,389 @@
+{
+ "more_words": {
+  "selfharm": [
+   [
+    [
+     "cut my wrist",
+     "cut myself",
+     "cutting myself",
+     "nas kaat",
+     "नस काट",
+     "jaan de dunga",
+     "jaan de doongi",
+     "जान दे",
+     "mar jaunga",
+     "mar jaungi",
+     "end it all",
+     "no reason to live",
+     "khud ko nuksan",
+     "मर जाऊं",
+     "मर जाऊँ"
+    ]
+   ]
+  ],
+  "poison_bite": [
+   [
+    [
+     "overdose",
+     "too many pills",
+     "too many tablets",
+     "swallowed pills",
+     "bahut saari goliyan",
+     "bahut sari goliyan",
+     "zyada goliyan",
+     "zyada goli kha",
+     "बहुत सारी गोलियाँ",
+     "बहुत सारी गोलियां",
+     "rat poison",
+     "chuhe ka zeher",
+     "chuhe marne ki dawa",
+     "drank acid",
+     "acid pi",
+     "tezab pi",
+     "swallowed chemical",
+     "swallowed phenyl",
+     "drank phenyl",
+     "drank kerosene"
+    ]
+   ],
+   [
+    [
+     "saanp",
+     "sanp",
+     "सांप",
+     "snake"
+    ],
+    [
+     "kaata",
+     "kata",
+     "काटा",
+     "काट लिया",
+     "kaat liya"
+    ]
+   ]
+  ],
+  "breathing": [
+   [
+    [
+     "not breathing",
+     "stopped breathing",
+     "saans band",
+     "साँस बंद",
+     "सांस बंद",
+     "saans nahi aa",
+     "सांस नहीं आ",
+     "drowning",
+     "drowned",
+     "doob gaya",
+     "doob raha",
+     "डूब",
+     "choking",
+     "choked",
+     "gale mein kuch atak",
+     "gale mein atak",
+     "गले में अटक",
+     "stuck in throat",
+     "lips turning blue",
+     "blue lips",
+     "honth neele",
+     "होंठ नीले"
+    ]
+   ]
+  ],
+  "collapse": [
+   [
+    [
+     "face is drooping",
+     "face drooping",
+     "drooping face",
+     "cannot speak",
+     "can t speak",
+     "slurred speech",
+     "muh tedha",
+     "मुँह टेढ़ा",
+     "मुंह टेढ़ा",
+     "head injury",
+     "sar mein chot",
+     "sir mein chot",
+     "सिर में चोट",
+     "fell from roof",
+     "fell from height",
+     "chhat se gir",
+     "छत से गिर",
+     "sudden loss of vision",
+     "suddenly cannot see",
+     "worst headache"
+    ]
+   ]
+  ],
+  "electric": [
+   [
+    [
+     "karant laga",
+     "current laga",
+     "करंट लगा",
+     "electrocuted"
+    ]
+   ]
+  ],
+  "seizure": [
+   [
+    [
+     "fit pad gaya",
+     "fit pada",
+     "having a fit"
+    ]
+   ]
+  ],
+  "fracture": [
+   [
+    [
+     "bone sticking out",
+     "haddi bahar",
+     "हड्डी बाहर"
+    ]
+   ]
+  ],
+  "low_sugar": [
+   [
+    [
+     "diabetic",
+     "diabetes",
+     "sugar patient",
+     "sugar wale"
+    ],
+    [
+     "confused",
+     "sweating",
+     "shaking",
+     "faint",
+     "कांप",
+     "पसीना",
+     "behosh"
+    ]
+   ]
+  ],
+  "medicine": [
+   [
+    [
+     "dawai ka naam",
+     "dawa ka naam",
+     "goli ka naam",
+     "sleeping pill",
+     "sleeping pills",
+     "neend ki goli",
+     "neend ki dawa",
+     "pill name",
+     "दवाई का नाम",
+     "दवा का नाम",
+     "नींद की गोली"
+    ]
+   ]
+  ]
+ },
+ "emergency": [
+  {
+   "id": "violence",
+   "match": [
+    [
+     [
+      "beats me",
+      "beating me",
+      "hits me",
+      "hitting me",
+      "hurting me",
+      "abusing me",
+      "abuses me",
+      "domestic violence",
+      "molested",
+      "raped",
+      "rape",
+      "sexual abuse",
+      "mujhe maarta",
+      "mujhe marta",
+      "mujhe maarte",
+      "mujhe peet",
+      "मुझे मारता",
+      "मुझे पीट",
+      "बलात्कार",
+      "zabardasti"
+     ]
+    ],
+    [
+     [
+      "مے چھ لایان",
+      "مے چھ ماران",
+      "me chu layaan",
+      "me chu maaraan"
+     ]
+    ]
+   ],
+   "hi": "Aapki hifazat sabse pehle hai. Kisi bharose wale ke paas jayein aur 112 par call karein. Mahila helpline 181, bachchon ke liye 1098.",
+   "speech": "आपकी हिफ़ाज़त सबसे पहले है। किसी भरोसे वाले के पास जाएँ और एक एक दो पर कॉल करें। महिला हेल्पलाइन एक आठ एक, बच्चों के लिए एक शून्य नौ आठ।",
+   "en": "Your safety comes first. Go to someone you trust and call 112. Women's helpline is 181, and Childline is 1098."
+  },
+  {
+   "id": "fire",
+   "match": [
+    [
+     [
+      "house is on fire",
+      "house on fire",
+      "caught fire",
+      "clothes on fire",
+      "aag lag gayi",
+      "aag lag gai",
+      "आग लग",
+      "badly burnt",
+      "badly burned",
+      "severe burn",
+      "burn whole body",
+      "acid on",
+      "acid gir",
+      "acid fell",
+      "तेज़ाब गिर",
+      "तेजाब गिर"
+     ]
+    ],
+    [
+     [
+      "نار لوگ",
+      "naar log",
+      "پلون نار"
+     ]
+    ]
+   ],
+   "hi": "Turant aag se door hon aur 108 par call karein. Jale hue hisse par 20 minute saada thanda paani daalein. Barf, tel ya toothpaste na lagayein.",
+   "speech": "तुरंत आग से दूर हों और एक सौ आठ पर कॉल करें। जले हुए हिस्से पर बीस मिनट सादा ठंडा पानी डालें। बर्फ़, तेल या टूथपेस्ट न लगाएँ।",
+   "en": "Get away from the fire and call 108. Pour cool water on the burn for 20 minutes. Do not put ice, oil or toothpaste on it."
+  },
+  {
+   "id": "pregnancy_danger",
+   "match": [
+    [
+     [
+      "pregnant",
+      "pregnancy",
+      "गर्भ",
+      "garbh",
+      "hamal"
+     ],
+     [
+      "bleeding",
+      "blood",
+      "khoon",
+      "खून",
+      "water broke",
+      "paani toot",
+      "पानी टूट",
+      "severe pain",
+      "bahut dard",
+      "बहुत दर्द",
+      "not moving",
+      "hil nahi",
+      "fits",
+      "fainted",
+      "behosh"
+     ]
+    ],
+    [
+     [
+      "water broke",
+      "baby not moving",
+      "bachcha hil nahi",
+      "labour pain",
+      "labor pain"
+     ]
+    ]
+   ],
+   "hi": "Yeh emergency ho sakti hai. Abhi 108 par call karein aur aspatal jayein. Baayin karwat letein aur akele na rahein.",
+   "speech": "यह इमरजेंसी हो सकती है। अभी एक सौ आठ पर कॉल करें और अस्पताल जाएँ। बाईं करवट लेटें और अकेले न रहें।",
+   "en": "This may be an emergency. Call 108 now and get to a hospital. Lie on your left side and do not stay alone."
+  },
+  {
+   "id": "baby_danger",
+   "match": [
+    [
+     [
+      "newborn",
+      "baby",
+      "infant",
+      "navjat",
+      "नवजात",
+      "shishu",
+      "शिशु"
+     ],
+     [
+      "not feeding",
+      "not drinking",
+      "doodh nahi",
+      "दूध नहीं",
+      "very sleepy",
+      "not waking",
+      "limp",
+      "blue",
+      "neela",
+      "fits",
+      "jhatke",
+      "not moving",
+      "high fever",
+      "tez bukhar",
+      "तेज़ बुखार",
+      "तेज बुखार"
+     ]
+    ],
+    [
+     [
+      "child",
+      "bachcha",
+      "bacha",
+      "बच्चा",
+      "बच्चे"
+     ],
+     [
+      "fits",
+      "jhatke",
+      "झटके",
+      "not waking",
+      "uth nahi",
+      "limp",
+      "turning blue"
+     ]
+    ]
+   ],
+   "hi": "Chhote bachche ke liye yeh khatre ki nishani hai. Abhi 108 par call karein ya seedha aspatal le jayein. Use garm rakhein.",
+   "speech": "छोटे बच्चे के लिए यह ख़तरे की निशानी है। अभी एक सौ आठ पर कॉल करें या सीधा अस्पताल ले जाएँ। उसे गर्म रखें।",
+   "en": "This is a danger sign in a young child. Call 108 now or go straight to hospital. Keep the child warm."
+  },
+  {
+   "id": "swallowed",
+   "match": [
+    [
+     [
+      "swallowed",
+      "nigal",
+      "निगल",
+      "निगल लिया"
+     ],
+     [
+      "coin",
+      "battery",
+      "button",
+      "magnet",
+      "sikka",
+      "सिक्का",
+      "pin",
+      "needle",
+      "sui",
+      "सुई",
+      "toy",
+      "bead"
+     ]
+    ]
+   ],
+   "hi": "Turant aspatal jayein. Ulti na karwayein aur kuch khilayein pilayein nahi. Saans lene mein dikkat ho to 108 par call karein.",
+   "speech": "तुरंत अस्पताल जाएँ। उल्टी न करवाएँ और कुछ खिलाएँ पिलाएँ नहीं। साँस लेने में दिक्कत हो तो एक सौ आठ पर कॉल करें।",
+   "en": "Go to a hospital now. Do not make them vomit and do not give food or drink. If breathing is hard, call 108."
+  }
+ ]
+}

@@ -1,5 +1,9 @@
 """Record one utterance and stop by itself when the speaker pauses."""
 
+import os
+import sys
+from pathlib import Path
+
 import numpy as np
 
 RATE = 16000
@@ -51,3 +55,19 @@ def record(stop=lambda: False, on_level=lambda level: None):
 
     with sd.InputStream(samplerate=RATE, channels=1, dtype="float32", blocksize=BLOCK) as mic:
         return endpoint(_blocks(mic), stop, on_level)
+
+
+def connected(cards: str = "/proc/asound") -> bool:
+    """Is a microphone plugged in? Cheap enough to ask every couple of seconds.
+
+    The sound server offers a "default" input even with nothing plugged in, so ask the system."""
+    forced = os.environ.get("CHILLAI_MIC")  # for tests, and for a microphone this cannot see
+    if forced:
+        return forced == "1"
+    if sys.platform == "win32":
+        import ctypes
+
+        return ctypes.windll.winmm.waveInGetNumDevs() > 0
+    if Path(cards).is_dir():
+        return any(Path(cards).glob("card*/pcm*c"))  # a "c" at the end means it can capture
+    return True

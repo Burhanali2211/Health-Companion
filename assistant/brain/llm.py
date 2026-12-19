@@ -106,6 +106,27 @@ def _messages(text: str, style: str, history: list[dict], about: str = "") -> li
 _DOCTOR = re.compile(r"doctor|hospital|डॉक्टर|डाक्टर|अस्पताल", re.I)
 
 
+# The model is told not to give medicines or doses; this makes sure none get through.
+_MEDICINE = re.compile(r"\b\d+\s?(mg|mcg|ml)\b|paracetamol|ibuprofen|aspirin|antibiotic|crocin|dolo\b|combiflam|"
+                       r"\btablets?\b|\bpills?\b|पैरासिटामोल|आइबुप्रोफेन|एंटीबायोटिक|मिलीग्राम|गोली|गोलियां|गोलियाँ", re.I)
+_PICTURES = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200D]")
+_NO_MEDICINE = {"hi": "दवाई के बारे में डॉक्टर या फ़ार्मासिस्ट से पूछें।",
+                "en": "For medicines, ask a doctor or pharmacist."}
+
+
+def safe(sentences: Iterator[str], style: str) -> Iterator[str]:
+    """Drop pictures, which the voice cannot say, and any sentence that names a medicine or a dose."""
+    dropped = False
+    for sentence in sentences:
+        sentence = _PICTURES.sub("", sentence).strip()
+        if _MEDICINE.search(sentence):
+            dropped = True
+        elif re.search(r"\w", sentence):
+            yield sentence
+    if dropped:
+        yield _NO_MEDICINE[style]
+
+
 def once_about_the_doctor(sentences, history: list[dict]):
     """The small model likes to send everyone to a doctor. Say it at most once in a conversation."""
     said = any(m["role"] == "assistant" and _DOCTOR.search(m["content"]) for m in history)
@@ -128,7 +149,7 @@ def stream(text: str, style: str, history: list[dict], cancelled=lambda: False, 
     finish: dict = {}
     pieces = _pieces(messages, cancelled, finish)
     whole = split_sentences(pieces, lambda: finish.get("reason") != "length")
-    for sentence in limit(once_about_the_doctor(whole, history), MAX_SENTENCES):
+    for sentence in safe(limit(once_about_the_doctor(whole, history), MAX_SENTENCES), style):
         yield sentence.replace("*", "").replace("#", "").strip()
 
 

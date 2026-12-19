@@ -19,7 +19,7 @@ class Store:
         draft.write_text(json.dumps(messages, ensure_ascii=False), encoding="utf-8")
         draft.replace(path)  # a power cut cannot leave half a chat
         for old in sorted(self.folder.glob("*.json"))[:-_KEEP]:
-            old.unlink()
+            old.unlink(missing_ok=True)
         return chat
 
     def load(self, chat: str) -> list[list[str]]:

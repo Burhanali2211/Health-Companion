@@ -369,11 +369,13 @@ class TalkButton(QAbstractButton):
         "listening": ("Done — send", "check", LISTEN),
         "thinking": ("Thinking…", "timer-sand", BUSY),
         "speaking": ("Ask again", "microphone", SKY),
+        "nomic": ("Mic not connected", "microphone-off", "#8A94A3"),
     }
 
     def __init__(self):
         super().__init__()
         self.state, self.level, self._phase = "loading", 0.0, 0
+        self.muted = False
         self.setFixedSize(60, 60)
         self.setCursor(Qt.CursorShape.PointingHandCursor)
         self.setFocusPolicy(Qt.FocusPolicy.TabFocus)
@@ -383,6 +385,8 @@ class TalkButton(QAbstractButton):
                        for state, (_, icon, _) in self.LOOKS.items()}
 
     def set_state(self, state: str):
+        if self.muted and state in ("idle", "speaking"):
+            state = "nomic"  # with no microphone there is nothing a tap could record
         self.state, self.level, self._phase = state, 0.0, 0
         self.setText(self.LOOKS[state][0])
         self.setEnabled(state not in ("loading", "thinking"))  # a tap must not throw the question away

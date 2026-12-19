@@ -45,6 +45,11 @@ Write the correct wording in the last column.
 | pheran | Pheran is Kashmir's loose warm garment. | Pheran chu Kasheeri hund kuhul ti garam poshaakh. | |
 | koshur_unknown | I did not understand. Ask in short words. | Mey tor ne yi savaal fikri. Byaakh paeth, lokut lafzan manz prichhiv. | |
 | _other | Your answer is below: | Yuhund jawab chu bonn kani: | |
+| violence | new emergency reply | Tuhnz hifaazat chi saarivey brontth. Kaansi panni-sis nish gatshiv ti 112 phone kariv. | |
+| fire | new emergency reply | Naarich nish duur roziv ti 108 phone kariv. Dodmutis jaayi thand aab traviv. | |
+| pregnancy_danger | new emergency reply | Yi hyaki emergency aasith. Vunkyan 108 phone kariv ti haspataal gatshiv. Kunuy ma roziv. | |
+| baby_danger | new emergency reply | Lokut bachas khaatri chi yi khatrich nishaani. Vunkyan 108 phone kariv ya haspataal niyiv. | |
+| swallowed | new emergency reply | Vunkyan haspataal gatshiv. Kenh ma khyaaviv. Shah heneyn mushkil gatshi ti 108 phone kariv. | |
 | thirst | Frequent thirst can be a sign of sugar; get a test; call 108 if very drowsy. | Baar baar treish lagun hyaki sugar hinz alaamat aasith, sugar test karaviv jaldi. Aab ma karyiv band. Agar sakht susti ya behoshi aasi, fauran 108 phone kariv. | |
 | diabetes | Eat less sweet, walk, get sugar checked. | Myuth kam khyiv, pakiv, ti sugar check karaviv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv. | |
 | high_bp | Less salt, check BP. | Noon kam khyiv ti BP check karaviv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv. | |

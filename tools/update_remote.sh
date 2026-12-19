@@ -13,7 +13,7 @@ put_back() { mkdir "$aside/new"; mv assistant tools "$aside/new"/ 2>/dev/null; m
 tar -xzf ~/hc-update.tar.gz || { put_back; echo "Copy was damaged. Previous version kept."; exit 1; }
 
 echo "Testing on the Pi..."
-tests="assistant.tests.test_care assistant.tests.test_profile assistant.tests.test_timer assistant.tests.test_window assistant.tests.test_advice assistant.tests.test_phrasing assistant.tests.test_mic assistant.tests.test_intro assistant.tests.test_exercise assistant.tests.test_startup assistant.tests.test_kvoice assistant.tests.test_language assistant.tests.test_kspeech assistant.tests.test_judge assistant.tests.test_koshur_cases assistant.tests.test_koshur assistant.tests.test_kashmir assistant.tests.test_core"
+tests="assistant.tests.test_guard assistant.tests.test_keyboard assistant.tests.test_care assistant.tests.test_profile assistant.tests.test_timer assistant.tests.test_window assistant.tests.test_advice assistant.tests.test_phrasing assistant.tests.test_mic assistant.tests.test_intro assistant.tests.test_exercise assistant.tests.test_startup assistant.tests.test_kvoice assistant.tests.test_language assistant.tests.test_kspeech assistant.tests.test_judge assistant.tests.test_koshur_cases assistant.tests.test_koshur assistant.tests.test_kashmir assistant.tests.test_core"
 if ! QT_QPA_PLATFORM=offscreen PYTHONDONTWRITEBYTECODE=1 nice backend/venv/bin/python -m unittest $tests > /tmp/update-tests.log 2>&1; then
     tail -20 /tmp/update-tests.log
     put_back

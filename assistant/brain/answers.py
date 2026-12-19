@@ -15,6 +15,16 @@ _DATA = json.loads((Path(__file__).parents[1] / "data" / "answers.json").read_te
 _KASHMIR = json.loads((Path(__file__).parents[1] / "data" / "kashmir.json").read_text(encoding="utf-8"))
 
 
+# more ways people report a danger, and dangers added later
+_SAFETY = json.loads((Path(__file__).parents[1] / "data" / "safety.json").read_text(encoding="utf-8"))
+for _entry in _KASHMIR["emergency"] + _DATA["emergency"] + _DATA["common"]:
+    _more = _SAFETY["more_words"].get(_entry["id"])
+    if _more:
+        _match = _entry["match"]
+        _entry["match"] = (_match if isinstance(_match[0][0], list) else [_match]) + _more
+_DATA["emergency"] = _DATA["emergency"] + _SAFETY["emergency"]
+
+
 @dataclass
 class Answer:
     display: str

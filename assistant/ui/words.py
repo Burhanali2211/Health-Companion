@@ -24,6 +24,9 @@ HOME = {
 }
 HOME["hi"] = {**HOME["en"], "type": "Likhiye, ya mic dabayein", "history": "Purani baatein",
               "empty": "Abhi koi baat nahi. Sawal poochiye."}
+NO_MIC = {"en": "Mic is not connected. Plug it in, or type your question.",
+          "hi": "Mic juda nahi hai. Mic lagayein, ya likh kar poochein.",
+          "ks": plain_script("مایک چھُنہٕ لَگِتھ۔ مایک لَگٲوِو، یا لیٖکھِتھ پرٛژھِو۔")}
 HINTS_KS = {"loading": "تیار گژھان…", "idle": "", "listening": "وَنِو، پَتہٕ دبٲوِو مایک", "thinking": "جواب ژھاران…",
             "speaking": "جواب", "opening": "مایک کھُلان… اَکھ مِنٹ"}
 
