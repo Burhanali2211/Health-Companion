@@ -15,10 +15,10 @@ Only the font and the generated Kashmiri clips are stored in this repository; yo
 | Bolbosh (GAASH-Lab), built on Matcha-TTS | Made the Kashmiri clips | MIT | github.com/gaash-lab/Bolbosh |
 | Piper (piper-tts) | Hindi and English speech | GPL v3 | github.com/OHF-Voice/piper1-gpl |
 | Piper voice hi_IN priyamvada | Hindi voice | CC BY-NC-SA 4.0 (non-commercial) | huggingface.co/rhasspy/piper-voices |
-| Piper voice en_US lessac | English voice | Blizzard 2013 Lessac licence (restricted) | huggingface.co/rhasspy/piper-voices |
+| Piper voice en_US ljspeech | English voice | Public domain | huggingface.co/rhasspy/piper-voices |
 | Ollama | Runs the AI model | MIT | github.com/ollama/ollama |
 | Gemma 2 2B | AI answers | Gemma Terms of Use | ai.google.dev/gemma/terms |
 | Noto Nastaliq Urdu | Kashmiri lettering | SIL OFL 1.1 (`assistant/data/fonts/OFL.txt`) | github.com/google/fonts |
 
 Two things to sort out before any commercial or closed distribution: PyQt6 and Piper are GPL, and the
-two Piper voices do not allow unrestricted commercial use.
+Hindi voice is for non-commercial use only.

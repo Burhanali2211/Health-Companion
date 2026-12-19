@@ -8,7 +8,7 @@ None of these are trained here. They are public models, run as they are.
 | Vosk small Hindi 0.22 | Hindi speech to text | 80 MB |
 | Vosk small Indian English 0.4 | English speech to text | 55 MB |
 | Gemma 2 2B (Ollama `gemma2:2b`) | Answers questions with no ready reply | 1.6 GB |
-| Piper priyamvada, lessac (medium) | Hindi and English speech | 60 MB each |
+| Piper priyamvada, ljspeech (medium) | Hindi and English speech | 60 MB each |
 | Bolbosh, speaker 423 | Kashmiri speech, **on the laptop only** | 300 MB |
 
 ## Kashmiri voice

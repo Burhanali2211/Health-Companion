@@ -32,7 +32,7 @@ for f in config.json vocab.txt model.int8.onnx; do
 done
 cd ~/Documents/Health-Companion
 backend/venv/bin/python -m piper.download_voices --data-dir ~/assistant-models/piper \
-  hi_IN-priyamvada-medium en_US-lessac-medium
+  hi_IN-priyamvada-medium en_US-ljspeech-medium
 ```
 
 The AI model (install Ollama from [ollama.com](https://ollama.com) first):

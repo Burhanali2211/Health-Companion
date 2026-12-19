@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
-_VOICES = {"hi": "hi_IN-priyamvada-medium", "en": "en_US-lessac-medium"}
+_VOICES = {"hi": "hi_IN-priyamvada-medium", "en": "en_US-ljspeech-medium"}
 _DIR = Path.home() / "assistant-models" / "piper"
 # Kashmiri has no Piper voice: each Kashmiri reply is a ready sound file, named after its answer.
 CLIPS = Path(__file__).parents[1] / "data" / "voice_ks"
