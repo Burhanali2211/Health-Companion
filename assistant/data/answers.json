@@ -974,7 +974,8 @@
    "speech": "पूरी नींद लें, रोज़ चलें, अखरोट और सब्ज़ी खाएं और दिमाग वाले काम करते रहें, जैसे पढ़ना या खेल। भूलने की आदत अचानक बढ़े तो डॉक्टर को दिखाएं।",
    "en": "Sleep well, walk daily, eat walnuts and vegetables and keep your mind busy with reading or games. See a doctor if forgetfulness rises suddenly."
   },
-  {
+  {"id": "thirst", "match": [["pyaas", "pyas", "प्यास", "thirsty", "thirst"], ["baar", "bar bar", "बार", "बार-बार", "zyada", "ज़्यादा", "ज्यादा", "bahut", "बहुत", "lagti", "लगती", "thirsty", "frequent", "often", "always", "raat", "रात", "night"]], "unless": ["nahi", "nahin", "नहीं", "not", "no"], "hi": "Baar baar pyaas lagna sugar (diabetes) ki nishani ho sakti hai, isliye jaldi blood sugar test karwayein. Paani band na karein; bahut susti, uljhan ya behoshi ho to turant 108 par call karein.", "speech": "बार बार प्यास लगना शुगर की निशानी हो सकती है, इसलिए जल्दी ब्लड शुगर टेस्ट करवाएं। पानी बंद न करें; बहुत सुस्ती, उलझन या बेहोशी हो तो तुरंत एक सौ आठ पर कॉल करें।", "en": "Being thirsty again and again can be a sign of high blood sugar (diabetes), so get a sugar test soon. Do not stop water; if there is heavy drowsiness, confusion or fainting, call 108 at once."},
+    {
    "id": "night_urine",
    "match": [
     [

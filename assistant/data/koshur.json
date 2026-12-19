@@ -628,7 +628,8 @@
    "arakh",
    "pasina"
   ],
-  "water": [
+  "thirst": ["treish lag", "tresh lag", "treish lagaan", "tresh lagaan", "treish lagan", "ترٮ۪ش لگان", "تریش لگان", "treish chum", "chum treish", "treish chi", "chi treish", "ترٮ۪ش لگ", "تریش لگ", "ترٮ۪ش چھ"],
+    "water": [
    "aab",
    "treish",
    "tresh"
@@ -1281,6 +1282,7 @@
    ],
    "ask": "sardi mein kya khayein"
   },
+  {"need": ["thirst"], "ask": "bar bar pyaas lagti hai"},
   {
    "need": [
     "winter",
@@ -2138,7 +2140,8 @@
   "pheran": "Pheran chu Kasheeri hund kuhul ti garam poshaakh.",
   "koshur_unknown": "Mey tor ne yi savaal fikri. Byaakh paeth, lokut lafzan manz prichhiv.",
   "_other": "Yuhund jawab chu bonn kani:",
-  "diabetes": "Myuth kam khyiv, pakiv, ti sugar check karaviv. Sabzi, daal ti mewa khyiv. Pratth doh trih mint pakiv. Davaa vaktas pyath khyiv, ti doctoras prichhnay ma traviv. Sugar ti BP check karaviv.",
+  "thirst": "Baar baar treish lagun hyaki sugar hinz alaamat aasith, sugar test karaviv jaldi. Aab ma karyiv band. Agar sakht susti ya behoshi aasi, fauran 108 phone kariv.",
+    "diabetes": "Myuth kam khyiv, pakiv, ti sugar check karaviv. Sabzi, daal ti mewa khyiv. Pratth doh trih mint pakiv. Davaa vaktas pyath khyiv, ti doctoras prichhnay ma traviv. Sugar ti BP check karaviv.",
   "high_bp": "Noon kam khyiv ti BP check karaviv. Pratth doh trih mint pakiv. Tal'mut ti martsi vaal khyon kam khyiv. Davaa vaktas pyath khyiv, ti doctoras prichhnay ma traviv. Seenas dod gatshi ti 108 phone kariv.",
   "thyroid": "Davaa vaktas pyath khyiv. Davaa vaktas pyath khyiv, ti doctoras prichhnay ma traviv. Khoon jaanch karaviv.",
   "asthma": "Dih ti turi nish bachiv. Inhaler seeth thaviv. Dih, gard ti turi nish bachiv. Panun paan garam thaviv. Shah heneyn mushkil gatshi ti 108 phone kariv.",

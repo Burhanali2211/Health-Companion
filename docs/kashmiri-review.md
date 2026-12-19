@@ -45,6 +45,7 @@ Write the correct wording in the last column.
 | pheran | Pheran is Kashmir's loose warm garment. | Pheran chu Kasheeri hund kuhul ti garam poshaakh. | |
 | koshur_unknown | I did not understand. Ask in short words. | Mey tor ne yi savaal fikri. Byaakh paeth, lokut lafzan manz prichhiv. | |
 | _other | Your answer is below: | Yuhund jawab chu bonn kani: | |
+| thirst | Frequent thirst can be a sign of sugar; get a test; call 108 if very drowsy. | Baar baar treish lagun hyaki sugar hinz alaamat aasith, sugar test karaviv jaldi. Aab ma karyiv band. Agar sakht susti ya behoshi aasi, fauran 108 phone kariv. | |
 | diabetes | Eat less sweet, walk, get sugar checked. | Myuth kam khyiv, pakiv, ti sugar check karaviv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv. | |
 | high_bp | Less salt, check BP. | Noon kam khyiv ti BP check karaviv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv. | |
 | thyroid | Take the medicine on time. | Davaa vaktas pyath khyiv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv. | |

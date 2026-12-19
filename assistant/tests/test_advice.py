@@ -43,3 +43,22 @@ class CalmStomachReplies(unittest.TestCase):
 
         for said in ("there is blood in my stool", "vomiting blood", "stool me khoon aa raha hai"):
             self.assertEqual(answers.find(said, "en").id, "blood_seen", said)
+
+
+from assistant.brain import answers  # noqa: E402
+
+
+class Thirst(unittest.TestCase):
+    """Frequent thirst can be diabetes, so it must not be left to the small model."""
+
+    def test_asked_in_each_language(self):
+        for text, style in (("daadi ko raat mein baar baar pyaas lagti hai", "hi"),
+                            ("दादी को रात में बार बार प्यास लगती है, क्यों?", "hi"),
+                            ("why is my grandmother so thirsty at night", "en"),
+                            ("me chi baar baar treish lagaan", "hi")):
+            found = answers.find(text, style)
+            self.assertEqual(found.id, "thirst", text)
+
+    def test_no_thirst_is_something_else(self):
+        found = answers.find("mujhe pyaas nahi lagti", "hi")
+        self.assertNotEqual(found and found.id, "thirst")
