@@ -1,0 +1,1039 @@
+{
+ "topics": [
+  {
+   "id": "heating",
+   "match": [
+    [
+     "bukhari",
+     "बुखारी",
+     "heater",
+     "हीटर",
+     "angithi",
+     "अंगीठी",
+     "gas heater"
+    ],
+    [
+     "safe",
+     "mehfooz",
+     "theek",
+     "chala",
+     "chalana",
+     "chalayein",
+     "jalana",
+     "सुरक्षित",
+     "चलाना",
+     "ठीक"
+    ]
+   ],
+   "hi": "Raat ko band kamre mein bukhari, gas heater ya angithi jala kar na soyein. Inse carbon monoxide gas ban sakti hai, jiski na boo hoti hai na rang. Khidki thodi khuli rakhein. Sar dard, chakkar ya ulti ho to foran bahar jaayein aur 108 par call karein.",
+   "speech": "रात को बंद कमरे में बुखारी, गैस हीटर या अंगीठी जला कर न सोएं। इनसे कार्बन मोनोऑक्साइड गैस बन सकती है, जिसकी न बू होती है न रंग। खिड़की थोड़ी खुली रखें। सर दर्द, चक्कर या उल्टी हो तो फ़ौरन बाहर जाएं और एक सौ आठ पर कॉल करें।",
+   "en": "Do not sleep in a closed room with a bukhari, gas heater or charcoal fire burning. They can give off carbon monoxide, which has no smell or colour. Keep some ventilation. With headache, dizziness or vomiting, get outside and call 108.",
+   "before_emergency": true,
+   "unless": [
+    "chakkar",
+    "dizzy",
+    "ulti",
+    "vomit",
+    "vomiting",
+    "behosh",
+    "boo",
+    "leak",
+    "dhuan",
+    "dhuen",
+    "smoke",
+    "sar",
+    "headache",
+    "चक्कर",
+    "उल्टी",
+    "धुआं",
+    "बेहोश"
+   ]
+  },
+  {
+   "id": "heart_winter",
+   "match": [
+    [
+     "heart attack",
+     "heart attacks",
+     "dil ka daura",
+     "दिल का दौरा"
+    ],
+    [
+     "sardi",
+     "sardiyon",
+     "सर्दी",
+     "सर्दियों",
+     "winter",
+     "cold",
+     "thand",
+     "ठंड",
+     "chillai kalan"
+    ],
+    [
+     "why",
+     "kyun",
+     "kyon",
+     "kyu",
+     "common",
+     "क्यों"
+    ]
+   ],
+   "hi": "Thand mein khoon ki naliyan sikudti hain, blood pressure badhta hai aur dil par zyada zor padta hai. Garam rahein, subah ki sakht thand mein bhaari kaam na karein aur BP ki dawa na chhodein. Seene mein dard ho to foran 108 par call karein.",
+   "speech": "ठंड में खून की नलियां सिकुड़ती हैं, ब्लड प्रेशर बढ़ता है और दिल पर ज़्यादा ज़ोर पड़ता है। गरम रहें, सुबह की सख़्त ठंड में भारी काम न करें और बीपी की दवा न छोड़ें। सीने में दर्द हो तो फ़ौरन एक सौ आठ पर कॉल करें।",
+   "en": "Cold narrows the blood vessels, raises blood pressure and makes the heart work harder. Keep warm, avoid heavy work such as snow clearing in the bitter morning, and keep taking blood pressure medicine. Call 108 for chest pain.",
+   "before_emergency": true,
+   "unless": [
+    "chest",
+    "pain",
+    "dard",
+    "seene",
+    "chati",
+    "दर्द",
+    "सीने",
+    "i am",
+    "mujhe",
+    "my",
+    "मुझे"
+   ]
+  },
+  {
+   "id": "chillai_after",
+   "match": [
+    [
+     "chillai khurd",
+     "chilla khurd",
+     "chillai bachha",
+     "chillai bacha",
+     "चिल्लई खुर्द",
+     "चिल्लई बच्चा"
+    ]
+   ],
+   "hi": "Chillai Kalan ke baad bees din ka Chillai Khurd aata hai, 30 January se 18 February tak. Phir das din ka Chillai Bachha, February ke aakhir tak. Yaani bada, chhota aur baccha, teenon milkar Kashmir ki sardi poori karte hain.",
+   "speech": "चिल्लई कलां के बाद बीस दिन का चिल्लई खुर्द आता है, तीस जनवरी से अठारह फ़रवरी तक। फिर दस दिन का चिल्लई बच्चा, फ़रवरी के आख़िर तक। यानी बड़ा, छोटा और बच्चा, तीनों मिलकर कश्मीर की सर्दी पूरी करते हैं।",
+   "en": "After Chillai Kalan comes the 20 day Chillai Khurd, the small cold, from 30 January to 18 February. Then the 10 day Chillai Bachha, the baby cold, to the end of February."
+  },
+  {
+   "id": "chillai_after",
+   "match": [
+    [
+     "chillai kalan",
+     "chilla kalan",
+     "chille kalan",
+     "चिल्लई कलां",
+     "चिल्ला कलां",
+     "चिल्ले कलां"
+    ],
+    [
+     "after",
+     "ke baad",
+     "के बाद",
+     "comes next"
+    ]
+   ],
+   "hi": "Chillai Kalan ke baad bees din ka Chillai Khurd aata hai, 30 January se 18 February tak. Phir das din ka Chillai Bachha, February ke aakhir tak. Yaani bada, chhota aur baccha, teenon milkar Kashmir ki sardi poori karte hain.",
+   "speech": "चिल्लई कलां के बाद बीस दिन का चिल्लई खुर्द आता है, तीस जनवरी से अठारह फ़रवरी तक। फिर दस दिन का चिल्लई बच्चा, फ़रवरी के आख़िर तक। यानी बड़ा, छोटा और बच्चा, तीनों मिलकर कश्मीर की सर्दी पूरी करते हैं।",
+   "en": "After Chillai Kalan comes the 20 day Chillai Khurd, the small cold, from 30 January to 18 February. Then the 10 day Chillai Bachha, the baby cold, to the end of February."
+  },
+  {
+   "id": "chillai_dates",
+   "match": [
+    [
+     "chillai kalan",
+     "chilla kalan",
+     "chille kalan",
+     "चिल्लई कलां",
+     "चिल्ला कलां",
+     "चिल्ले कलां"
+    ],
+    [
+     "when",
+     "kab",
+     "start",
+     "starts",
+     "shuru",
+     "date",
+     "dates",
+     "how long",
+     "kitne din",
+     "कब",
+     "शुरू",
+     "कितने दिन"
+    ]
+   ],
+   "hi": "Chillai Kalan chalees din ka hota hai, 21 December se 29 January tak. Yeh Kashmir ki sardi ka sabse sakht daur hai.",
+   "speech": "चिल्लई कलां चालीस दिन का होता है, इक्कीस दिसंबर से उनतीस जनवरी तक। यह कश्मीर की सर्दी का सबसे सख़्त दौर है।",
+   "en": "Chillai Kalan lasts 40 days, from 21 December to 29 January. It is the harshest part of the Kashmiri winter.",
+   "countdown": true
+  },
+  {
+   "id": "kangri_skin",
+   "match": [
+    [
+     "kangri",
+     "kanger",
+     "कांगड़ी",
+     "कांगरी"
+    ],
+    [
+     "cancer",
+     "कैंसर",
+     "jal",
+     "burn",
+     "daag",
+     "skin",
+     "nishan"
+    ]
+   ],
+   "hi": "Haan. Kangri ko lambe waqt tak jild se laga kar rakhne se pet aur raan par kaale jaal jaise nishan padte hain, aur baaz logon mein Kangri cancer ho sakta hai, jo Kashmir mein dekha jaata hai. Kapde ki parat beech mein rakhein. Nishan ya zakhm ho to doctor ko dikhayein.",
+   "speech": "हां। कांगड़ी को लंबे वक़्त तक जिल्द से लगा कर रखने से पेट और रान पर काले जाल जैसे निशान पड़ते हैं, और बाज़ लोगों में कांगड़ी कैंसर हो सकता है, जो कश्मीर में देखा जाता है। कपड़े की परत बीच में रखें। निशान या ज़ख़्म हो तो डॉक्टर को दिखाएं।",
+   "en": "Yes. Long contact with a kangri can leave dark net-like marks on the belly and thighs, and in rare cases causes Kangri cancer, a skin cancer seen in Kashmir. Keep cloth between it and your skin, and show any mark or sore to a doctor."
+  },
+  {
+   "id": "kangri",
+   "match": [
+    [
+     "kangri",
+     "kanger",
+     "kangir",
+     "कांगड़ी",
+     "कांगरी"
+    ]
+   ],
+   "hi": "Kangri mitti ka bartan hai jise tokri mein buna jaata hai aur andar garam koyle hote hain. Ise pheran ke andar rakhte hain. Jild se door rakhein, bachchon se bachayein, aur bistar mein le kar na soyein.",
+   "speech": "कांगड़ी मिट्टी का बर्तन है जिसे टोकरी में बुना जाता है और अंदर गरम कोयले होते हैं। इसे फ़ेरन के अंदर रखते हैं। जिल्द से दूर रखें, बच्चों से बचाएं, और बिस्तर में ले कर न सोएं।",
+   "en": "A kangri is a clay pot of hot embers inside a woven wicker basket, carried under the pheran. Keep it off your skin, keep it away from small children, and never sleep with it in bed."
+  },
+  {
+   "id": "pheran_day",
+   "match": [
+    [
+     "pheran day",
+     "phiran day",
+     "फेरन डे"
+    ]
+   ],
+   "hi": "Pheran Day har saal 21 December ko manaya jaata hai, jis din Chillai Kalan shuru hota hai. Is din log pheran pehen kar apni tehzeeb aur sardi ki is poshaak ko yaad karte hain.",
+   "speech": "फ़ेरन डे हर साल इक्कीस दिसंबर को मनाया जाता है, जिस दिन चिल्लई कलां शुरू होता है।",
+   "en": "Pheran Day is marked every 21 December, the day Chillai Kalan begins. People wear the pheran to celebrate this winter tradition."
+  },
+  {
+   "id": "saffron",
+   "match": [
+    [
+     "saffron",
+     "kesar",
+     "zafran",
+     "zaafraan",
+     "केसर",
+     "ज़ाफ़रान"
+    ]
+   ],
+   "hi": "Kashmir ka kesar, jise Kashmiri mein kong kehte hain, khaas taur par Pampore mein ugta hai. October aur November mein phool haath se chune jaate hain. Kashmiri kesar ko 2020 mein GI tag mila.",
+   "speech": "कश्मीर का केसर, जिसे कश्मीरी में कोंग कहते हैं, ख़ास तौर पर पाम्पोर में उगता है। अक्तूबर और नवंबर में फूल हाथ से चुने जाते हैं।",
+   "en": "Kashmir's saffron, called kong in Kashmiri, grows mainly in Pampore. The flowers are picked by hand in October and November, and Kashmir saffron received a GI tag in 2020."
+  },
+  {
+   "id": "wular",
+   "match": [
+    [
+     "wular",
+     "wular lake",
+     "वुलर"
+    ]
+   ],
+   "hi": "Wular jheel Bandipora ke paas hai. Yeh Indian subcontinent ki sabse badi meethe paani ki jheelon mein se ek hai, Jhelum se paani leti hai aur Ramsar wetland hai.",
+   "speech": "वुलर झील बांदीपोरा के पास है। यह भारतीय उपमहाद्वीप की सबसे बड़ी मीठे पानी की झीलों में से एक है।",
+   "en": "Wular Lake, near Bandipora, is one of the largest freshwater lakes in the Indian subcontinent. It is fed by the Jhelum and is a Ramsar wetland."
+  },
+  {
+   "id": "chinar",
+   "match": [
+    [
+     "chinar",
+     "booen",
+     "boonyi",
+     "चिनार"
+    ]
+   ],
+   "hi": "Chinar, jise Kashmiri mein booen kehte hain, Kashmir ki pehchaan hai. Yeh bahut bada saayedaar ped hai aur patjhad mein iske patte surkh aur sunehre ho jaate hain.",
+   "speech": "चिनार, जिसे कश्मीरी में बून्य कहते हैं, कश्मीर की पहचान है। पतझड़ में इसके पत्ते सुर्ख़ और सुनहरे हो जाते हैं।",
+   "en": "The chinar, booen in Kashmiri, is a symbol of Kashmir: a huge shade tree whose leaves turn red and gold in autumn."
+  },
+  {
+   "id": "tulip",
+   "match": [
+    [
+     "tulip",
+     "tulip garden",
+     "ट्यूलिप"
+    ]
+   ],
+   "hi": "Srinagar ka Indira Gandhi Memorial Tulip Garden Asia ka sabse bada tulip baagh hai. Yeh 2007 mein khula, Zabarwan pahadiyon ke daaman mein, Dal jheel ke saamne. Bahaar mein yahan tulip mela hota hai.",
+   "speech": "श्रीनगर का ट्यूलिप गार्डन एशिया का सबसे बड़ा ट्यूलिप बाग़ है। बहार में यहां ट्यूलिप मेला होता है।",
+   "en": "Srinagar's Indira Gandhi Memorial Tulip Garden is the largest in Asia. It opened in 2007 below the Zabarwan hills and holds a tulip festival in spring."
+  },
+  {
+   "id": "haakh_batta",
+   "match": [
+    [
+     "haakh batta",
+     "haak batta",
+     "haakh bhat"
+    ]
+   ],
+   "hi": "Haakh-batta yaani haak saag aur chawal. Kashmiri mein yeh lafz roz ki roti ke liye bola jaata hai, jaise angrezi mein bread and butter.",
+   "speech": "हाक बत्ता यानी हाक साग और चावल। कश्मीरी में यह लफ़्ज़ रोज़ की रोटी के लिए बोला जाता है।",
+   "en": "Haakh-batte, greens and rice, is the Kashmiri way of saying one's bread and butter: the everyday meal."
+  },
+  {
+   "id": "kandur",
+   "match": [
+    [
+     "kandur",
+     "tsochvor",
+     "kashmiri bread",
+     "kashmiri roti",
+     "lavasa bread"
+    ]
+   ],
+   "hi": "Kandur Kashmir ke naanwai hain. Subah unke tandoor se girda, lavasa aur tsochvor milte hain, jinke saath noon chai pee jaati hai. Tsochvor gol roti hai jis par til ya khashkhash hoti hai.",
+   "speech": "कांदुर कश्मीर के नानवाई हैं। सुबह उनके तंदूर से गिरदा, लवासा और चोचवोर मिलते हैं।",
+   "en": "The kandur is Kashmir's baker. Mornings bring girda, lavas and tsochvor, a small ring of bread topped with sesame or poppy seeds, eaten with noon chai."
+  },
+  {
+   "id": "wazwan_dishes",
+   "match": [
+    [
+     "rogan josh",
+     "goshtaba",
+     "gushtaba",
+     "rista",
+     "गोश्ताबा",
+     "रोगन जोश"
+    ]
+   ],
+   "hi": "Rogan josh, rista aur goshtaba wazwan ke mashhoor pakwan hain. Goshtaba aam taur par aakhir mein aata hai. Yeh bhaari khana hai, isliye kam miqdar mein aur aahista khayein, khaas kar BP ya dil ke mareez.",
+   "speech": "रोगन जोश, रिस्ता और गोश्ताबा वाज़वान के मशहूर पकवान हैं। यह भारी खाना है, इसलिए कम खाएं।",
+   "en": "Rogan josh, rista and goshtaba are famous wazwan dishes, with goshtaba usually served last. They are rich, so eat modestly, especially with blood pressure or heart trouble."
+  },
+  {
+   "id": "samovar",
+   "match": [
+    [
+     "samovar",
+     "samavar",
+     "समावार"
+    ]
+   ],
+   "hi": "Samovar taambe ya peetal ka bartan hai jiske beech mein garam koyle rehte hain. Is mein kahwa aur noon chai der tak garam rehti hai.",
+   "speech": "समावार तांबे या पीतल का बर्तन है जिसके बीच में गरम कोयले रहते हैं। इसमें कहवा देर तक गरम रहता है।",
+   "en": "A samovar is a copper or brass kettle with live coals in a central pipe, keeping kahwa and noon chai hot."
+  },
+  {
+   "id": "shikara",
+   "match": [
+    [
+     "shikara",
+     "shikaar",
+     "houseboat",
+     "शिकारा"
+    ]
+   ],
+   "hi": "Shikara lakdi ki halki kashti hai jo Dal par sawari aur saaman le jaati hai. Houseboat paani par bane lakdi ke ghar hain jahan sayyah thehrte hain.",
+   "speech": "शिकारा लकड़ी की हल्की कश्ती है जो डल पर चलती है। हाउसबोट पानी पर बने लकड़ी के घर हैं।",
+   "en": "A shikara is a light wooden boat used on the Dal. Houseboats are wooden homes on the water where visitors stay."
+  },
+  {
+   "id": "koshur_language",
+   "match": [
+    [
+     "kashmiri language",
+     "koshur language",
+     "कश्मीरी ज़बान",
+     "कश्मीरी भाषा"
+    ]
+   ],
+   "hi": "Kashmiri, yaani Koshur, Dardic khandaan ki zabaan hai jise taqreeban sattar lakh log bolte hain. Yeh Bharat ke aayeen ki scheduled zabanon mein shaamil hai, aur Perso-Arabic aur Devanagari mein likhi jaati hai.",
+   "speech": "कश्मीरी, यानी कॉशुर, दर्द ख़ानदान की ज़बान है जिसे तक़रीबन सत्तर लाख लोग बोलते हैं।",
+   "en": "Kashmiri, or Koshur, is a Dardic language spoken by about seven million people. It is one of India's scheduled languages, written in Perso-Arabic and Devanagari scripts."
+  },
+  {
+   "id": "herath",
+   "match": [
+    [
+     "herath",
+     "हेरथ"
+    ]
+   ],
+   "hi": "Herath Kashmiri Pandits ka Shivratri ka tehwaar hai, jo Phalgun mein, aam taur par February ya March mein aata hai. Akhrot aur chawal ki rotiyan iska khaas hissa hain.",
+   "speech": "हेरथ कश्मीरी पंडितों का शिवरात्रि का त्योहार है, जो आम तौर पर फ़रवरी या मार्च में आता है।",
+   "en": "Herath is the Kashmiri Pandit celebration of Shivratri, usually in February or March, with soaked walnuts and rice bread as part of it."
+  },
+  {
+   "id": "isband",
+   "match": [
+    [
+     "isband",
+     "espand",
+     "इसबंद"
+    ]
+   ],
+   "hi": "Isband ek beej hai jise shaadi aur khushi ke mauqon par jalaya jaata hai, taake buri nazar door rahe. Iska dhuan saans mein na lein, khaas kar dama wale aur bachche.",
+   "speech": "इसबंद एक बीज है जिसे शादी और ख़ुशी के मौक़ों पर जलाया जाता है। इसका धुआं सांस में न लें।",
+   "en": "Isband seeds are burnt at weddings and happy occasions to ward off the evil eye. Avoid breathing the smoke, especially with asthma, and keep children away from it."
+  },
+  {
+   "id": "kashmir_lake",
+   "match": [
+    [
+     "kashmir lake legend",
+     "kashmir jheel tha"
+    ]
+   ],
+   "hi": "Riwayat hai ke Kashmir ki waadi kabhi ek bahut badi jheel thi, aur paani nikalne ke baad log yahan base. Zameen mein purane jheel ke nishaan bhi milte hain.",
+   "speech": "रिवायत है कि कश्मीर की वादी कभी एक बहुत बड़ी झील थी, और पानी निकलने के बाद लोग यहां बसे।",
+   "en": "Legend says the Kashmir valley was once a vast mountain lake, drained so that people could settle. Old lake deposits are found in the soil."
+  },
+  {
+   "id": "less_snow",
+   "match": [
+    [
+     "kam barf",
+     "less snow",
+     "barf kam kyun"
+    ]
+   ],
+   "hi": "Haal ke saalon mein Chillai Kalan mein kai baar barf kam giri hai. Mahireen ise mausam ke badalne aur garmi badhne se bhi jodte hain. Barf kam ho to garmiyon mein paani ki kami ho sakti hai.",
+   "speech": "हाल के सालों में चिल्लई कलां में कई बार बर्फ़ कम गिरी है। माहिरीन इसे बदलते मौसम से भी जोड़ते हैं।",
+   "en": "In recent years Chillai Kalan has sometimes brought little snow, which researchers link partly to a warming climate. Less snow can mean less water in summer."
+  },
+  {
+   "id": "frozen_pipes",
+   "match": [
+    [
+     "pipe jam",
+     "frozen pipe",
+     "frozen pipes",
+     "nalka jam",
+     "पाइप जम"
+    ]
+   ],
+   "hi": "Jame hue pipe par aag ya blow torch na lagayein, pipe phat sakta hai. Garam kapda lapetein ya halka garam paani dheere daalein. Raat ko pipe ko dhak kar rakhein aur peene ka paani bhar lein.",
+   "speech": "जमे हुए पाइप पर आग न लगाएं, पाइप फट सकता है। गरम कपड़ा लपेटें या हल्का गरम पानी धीरे डालें।",
+   "en": "Never put a flame on a frozen pipe; it can burst. Wrap it in warm cloth or pour warm water gently, insulate it at night and store drinking water."
+  },
+  {
+   "id": "snow_work",
+   "match": [
+    [
+     "barf hatana",
+     "shovel snow",
+     "clearing snow",
+     "barf saaf karna"
+    ]
+   ],
+   "hi": "Barf hataane se pehle thoda warm up karein, garam kapde aur achhi pakad wale joote pehnein, chhote chhote bojh uthayein aur beech mein aaram karein. Seene mein dard ya saans phoole to foran rukein aur 108 par call karein.",
+   "speech": "बर्फ़ हटाने से पहले थोड़ा वार्म अप करें, छोटे बोझ उठाएं और बीच में आराम करें। सीने में दर्द हो तो फ़ौरन रुकें।",
+   "en": "Before clearing snow, warm up, dress warmly with good grip, lift small loads and rest often. Stop and call 108 for chest pain or breathlessness."
+  },
+  {
+   "id": "gulmarg",
+   "match": [
+    [
+     "gulmarg",
+     "गुलमर्ग"
+    ]
+   ],
+   "hi": "Gulmarg Kashmir ka mashhoor hill station hai, sardiyon mein barf aur skiing ke liye jaana jaata hai. Garam tehein, waterproof joote aur dhoop ka chashma saath rakhein.",
+   "speech": "गुलमर्ग कश्मीर का मशहूर हिल स्टेशन है, सर्दियों में बर्फ़ और स्कीइंग के लिए जाना जाता है।",
+   "en": "Gulmarg is Kashmir's well-known hill resort, famous in winter for snow and skiing. Wear warm layers, waterproof boots and sunglasses."
+  },
+  {
+   "id": "abilities",
+   "match": [
+    [
+     "what can you do",
+     "tum kya kar sakte",
+     "aap kya kar sakte",
+     "तुम क्या कर सकते",
+     "आप क्या कर सकते"
+    ]
+   ],
+   "hi": "Main aam sehat ke sawaalon, sardi mein hifazat, Kashmir aur Chillai Kalan ki baaton ka jawab deta hoon, exercise karwata hoon, aur khatre mein 108 yaad dilata hoon. Aap Kashmiri mein type bhi kar sakte hain.",
+   "speech": "मैं सेहत के आम सवालों और चिल्लई कलां की बातों का जवाब देता हूँ, एक्सरसाइज़ करवाता हूँ, और ख़तरे में एक सौ आठ याद दिलाता हूँ।",
+   "en": "I answer everyday health questions, winter safety and things about Kashmir and Chillai Kalan, guide exercises, and point to 108 in danger. You can type to me in Kashmiri."
+  },
+  {
+   "id": "offline",
+   "match": [
+    [
+     "internet ke bina",
+     "without internet",
+     "need internet",
+     "internet zaroori",
+     "work offline"
+    ]
+   ],
+   "hi": "Nahin, mujhe internet ki zaroorat nahin. Main isi device par chalta hoon, isliye barf mein network band ho tab bhi kaam karta hoon.",
+   "speech": "नहीं, मुझे इंटरनेट की ज़रूरत नहीं। मैं इसी डिवाइस पर चलता हूँ।",
+   "en": "No internet is needed. I run on this device itself, so I keep working when snow takes the network down."
+  },
+  {
+   "id": "not_doctor",
+   "match": [
+    [
+     "are you a doctor",
+     "tum doctor ho",
+     "aap doctor ho",
+     "क्या तुम डॉक्टर",
+     "क्या आप डॉक्टर"
+    ]
+   ],
+   "hi": "Nahin, main doctor nahin hoon. Main aam maloomat aur ehtiyaat batata hoon. Bimari ki pehchaan aur dawai ke liye doctor se milein, aur khatre mein 108 par call karein.",
+   "speech": "नहीं, मैं डॉक्टर नहीं हूँ। बीमारी और दवाई के लिए डॉक्टर से मिलें, और ख़तरे में एक सौ आठ पर कॉल करें।",
+   "en": "No, I am not a doctor. I share general care advice. See a doctor for diagnosis and medicines, and call 108 in danger."
+  },
+  {
+   "id": "elder_care",
+   "match": [
+    [
+     "buzurgon ka khayal",
+     "elderly care in winter",
+     "buzurg sardi"
+    ]
+   ],
+   "hi": "Sardi mein buzurgon ko garam kamre mein rakhein, kai tehein pehnayein, garam paani aur khana dete rahein, BP aur sugar ki dawa na chhootne dein, aur phisalne se bachayein. Behki baatein ya bahut sustI ho to 108 par call karein.",
+   "speech": "सर्दी में बुज़ुर्गों को गरम रखें, गरम पानी और खाना देते रहें, दवा न छूटने दें, और फिसलने से बचाएं।",
+   "en": "In winter keep elders warm in layers, offer warm drinks and food, do not let medicines lapse and prevent slips. Call 108 for confusion or unusual drowsiness."
+  },
+  {
+   "id": "child_care",
+   "match": [
+    [
+     "bachon ka khayal",
+     "child care in winter",
+     "bachay sardi"
+    ]
+   ],
+   "hi": "Sardi mein bachon ko sar, haath aur paer dhak kar rakhein, geele kapde foran badlein, kangri se door rakhein aur garam khana dein. Saans tez ya mushkil ho, ya bachcha doodh na piye, to foran doctor ke paas jaayein.",
+   "speech": "सर्दी में बच्चों का सर, हाथ और पैर ढक कर रखें, गीले कपड़े फ़ौरन बदलें और कांगड़ी से दूर रखें।",
+   "en": "In winter cover a child's head, hands and feet, change wet clothes at once, keep them away from the kangri and give warm food. Fast or hard breathing needs a doctor at once."
+  },
+  {
+   "id": "winter_walk",
+   "match": [
+    [
+     "sardi mein subah sair",
+     "morning walk in winter",
+     "winter morning walk"
+    ]
+   ],
+   "hi": "Chillai Kalan mein subah bahut sawere ki sakht thand se bachein. Dhoop nikalne ke baad sair karein, garam tehein aur achhi pakad wale joote pehnein. Dil ya saans ke mareez ghar ke andar chalein.",
+   "speech": "चिल्लई कलां में सुबह बहुत सवेरे की सख़्त ठंड से बचें। धूप निकलने के बाद सैर करें।",
+   "en": "In Chillai Kalan avoid the bitter early morning. Walk once the sun is up, in warm layers and boots with grip; with heart or breathing trouble, walk indoors."
+  },
+  {
+   "id": "pheran",
+   "match": [
+    [
+     "pheran",
+     "phiran",
+     "फेरन",
+     "फ़ेरन",
+     "फिरन"
+    ]
+   ],
+   "hi": "Pheran Kashmir ka lamba, dheela oonee choga hai. Iske andar garmi band rehti hai aur kangri bhi aa jaati hai. 21 December, Chillai Kalan ke pehle din, Pheran Day manaya jaata hai.",
+   "speech": "फ़ेरन कश्मीर का लंबा, ढीला ऊनी चोगा है। इसके अंदर गर्मी बंद रहती है और कांगड़ी भी आ जाती है। इक्कीस दिसंबर, चिल्लई कलां के पहले दिन, फ़ेरन डे मनाया जाता है।",
+   "en": "The pheran is Kashmir's long, loose woollen cloak. It traps warmth and has room for a kangri underneath. 21 December, the first day of Chillai Kalan, is celebrated as Pheran Day."
+  },
+  {
+   "id": "harissa",
+   "match": [
+    [
+     "harissa",
+     "harisa",
+     "हरीसा",
+     "हरिसा"
+    ]
+   ],
+   "hi": "Harissa Kashmir ki sardiyon ka khaas pakwan hai. Gosht aur chawal ke aate ko dheemi aanch par der tak pakate hain aur girda ke saath khate hain. Srinagar ka Downtown iske liye mashhoor hai. Bhaari hota hai, isliye dil ya cholesterol ke mareez thoda khayein.",
+   "speech": "हरीसा कश्मीर की सर्दियों का ख़ास पकवान है। गोश्त और चावल के आटे को धीमी आंच पर देर तक पकाते हैं और गिर्दा के साथ खाते हैं। श्रीनगर का डाउनटाउन इसके लिए मशहूर है। भारी होता है, इसलिए दिल या कोलेस्ट्रॉल के मरीज़ थोड़ा खाएं।",
+   "en": "Harissa is a Kashmiri winter dish: mutton and rice flour slow cooked for hours and eaten with girda bread. Downtown Srinagar is famous for it. It is rich, so go easy if you have heart trouble or high cholesterol."
+  },
+  {
+   "id": "noon_chai",
+   "match": [
+    [
+     "noon chai",
+     "nun chai",
+     "sheer chai",
+     "shir chai",
+     "namkeen chai",
+     "pink tea",
+     "gulabi chai",
+     "kashmiri chai",
+     "नून चाय",
+     "शीर चाय",
+     "नमकीन चाय"
+    ]
+   ],
+   "hi": "Noon chai hari patti, doodh, namak aur meethe soda se banti hai; soda hi use gulabi rang deta hai. Noon ka matlab namak hai. Namak ki wajah se blood pressure ke mareez kam piyein aur namak kam dalein.",
+   "speech": "नून चाय हरी पत्ती, दूध, नमक और मीठे सोडे से बनती है; सोडा ही उसे गुलाबी रंग देता है। नून का मतलब नमक है। नमक की वजह से ब्लड प्रेशर के मरीज़ कम पिएं और नमक कम डालें।",
+   "en": "Noon chai is made from green tea leaves, milk, salt and baking soda; the soda gives the pink colour, and noon means salt. Because of the salt, people with high blood pressure should drink less of it."
+  },
+  {
+   "id": "kahwa",
+   "match": [
+    [
+     "kahwa",
+     "kehwa",
+     "qahwa",
+     "kahva",
+     "कहवा",
+     "क़हवा"
+    ]
+   ],
+   "hi": "Kahwa hari chai hai jisme ilaichi, daalchini aur aksar kesar aur badaam dalte hain. Sardi mein garmi deta hai aur gale ko sukoon. Cheeni kam rakhein. Yeh khaansi zukam ka ilaaj nahi hai.",
+   "speech": "कहवा हरी चाय है जिसमें इलायची, दालचीनी और अक्सर केसर और बादाम डालते हैं। सर्दी में गर्मी देता है और गले को सुकून। चीनी कम रखें। यह खांसी ज़ुकाम का इलाज नहीं है।",
+   "en": "Kahwa is green tea brewed with cardamom, cinnamon and often saffron and almonds. It is warming and soothes the throat. Go light on sugar; it is not a cure for a cold."
+  },
+  {
+   "id": "dried_veg",
+   "match": [
+    [
+     "hokh syun",
+     "hokh suin",
+     "hokhsyun",
+     "sukhi sabzi",
+     "sukhi sabziyan",
+     "dried vegetable",
+     "dried vegetables",
+     "सूखी सब्ज़ी",
+     "सूखी सब्ज़ियां"
+    ]
+   ],
+   "hi": "Hokh syun yaani sukhai hui sabziyan, jaise tamatar, methi aur nadru, jo garmiyon mein dhoop mein sukha kar sardiyon ke liye rakhte hain. Pakane se pehle achhi tarah dhoyein, aur saath mein taaza saag aur phal bhi khayein.",
+   "speech": "होख स्यून यानी सुखाई हुई सब्ज़ियां, जैसे टमाटर, मेथी और नदरू, जो गर्मियों में धूप में सुखा कर सर्दियों के लिए रखते हैं। पकाने से पहले अच्छी तरह धोएं, और साथ में ताज़ा साग और फल भी खाएं।",
+   "en": "Hokh syun are vegetables sun dried in summer for winter, such as tomatoes, fenugreek and lotus stem. Wash them well before cooking and keep eating fresh greens and fruit too."
+  },
+  {
+   "id": "hamam",
+   "match": [
+    [
+     "hamam",
+     "hammam",
+     "हमाम"
+    ]
+   ],
+   "hi": "Kashmiri hamam patthar ke farsh wala kamra hai jise neeche aag jala kar garam karte hain. Gharon aur masjidon mein hota hai. Dhuan nikalne ka raasta saaf rakhein, aur garam hamam se seedha sakht thand mein na jaayein.",
+   "speech": "कश्मीरी हमाम पत्थर के फ़र्श वाला कमरा है जिसे नीचे आग जला कर गरम करते हैं। घरों और मस्जिदों में होता है। धुआं निकलने का रास्ता साफ़ रखें, और गरम हमाम से सीधा सख़्त ठंड में न जाएं।",
+   "en": "A Kashmiri hamam is a room with a stone floor heated by a fire underneath, found in homes and mosques. Keep its flue clear, and do not step straight from its heat into the freezing air."
+  },
+  {
+   "id": "freeze",
+   "match": [
+    [
+     "dal lake",
+     "dal jheel",
+     "डल झील"
+    ],
+    [
+     "freeze",
+     "freezes",
+     "frozen",
+     "jam",
+     "jamti",
+     "jamta",
+     "जम"
+    ]
+   ],
+   "hi": "Haan, sakht sardi mein Dal Lake jam sakti hai, jab paara manfi gyarah degree tak gir jaata hai. Lekin jami hui barf par chalna khatarnaak hai, woh toot sakti hai.",
+   "speech": "हां, सख़्त सर्दी में डल झील जम सकती है, जब पारा मनफ़ी ग्यारह डिग्री तक गिर जाता है। लेकिन जमी हुई बर्फ़ पर चलना ख़तरनाक है, वह टूट सकती है।",
+   "en": "Yes, in severe winters Dal Lake can freeze, with temperatures falling to about minus 11 degrees. Do not walk on the ice; it can break."
+  },
+  {
+   "id": "dal",
+   "match": [
+    [
+     "dal lake",
+     "dal jheel",
+     "डल झील"
+    ]
+   ],
+   "hi": "Dal jheel Srinagar mein hai. Is par shikare aur houseboat chalte hain, paani par tairte baagh hain jinhein raad kehte hain, aur sakht sardi mein yeh jam bhi sakti hai.",
+   "speech": "डल झील श्रीनगर में है। इस पर शिकारे और हाउसबोट चलते हैं, और सख़्त सर्दी में यह जम भी सकती है।",
+   "en": "Dal Lake is in Srinagar, known for shikaras, houseboats and floating gardens called raad. In severe winters it can freeze."
+  },
+  {
+   "id": "icicles",
+   "match": [
+    [
+     "shishargaant",
+     "shishirgaant",
+     "shishar gant",
+     "icicle",
+     "icicles",
+     "शिशरगांठ"
+    ]
+   ],
+   "hi": "Shishargaant Kashmiri mein chhaton se latakti barf ki salaakhon ko kehte hain. Yeh girein to chot lag sakti hai, isliye unke neeche khade na hon.",
+   "speech": "शिशरगांठ कश्मीरी में छतों से लटकती बर्फ़ की सलाख़ों को कहते हैं। यह गिरें तो चोट लग सकती है, इसलिए उनके नीचे खड़े न हों।",
+   "en": "Shishargaant is the Kashmiri word for the icicles that hang from roofs. They can injure when they fall, so do not stand under them."
+  },
+  {
+   "id": "vitamin_d",
+   "match": [
+    [
+     "vitamin d",
+     "विटामिन डी",
+     "no sunlight",
+     "dhoop nahi"
+    ]
+   ],
+   "hi": "Sardiyon mein dhoop kam milti hai, isliye vitamin D ki kami ho sakti hai. Dhoop nikle to thodi der baithein, doodh, anda aur machhli khayein. Doctor se test aur supplement ke baare mein poochhein.",
+   "speech": "सर्दियों में धूप कम मिलती है, इसलिए विटामिन डी की कमी हो सकती है। धूप निकले तो थोड़ी देर बैठें, दूध, अंडा और मछली खाएं। डॉक्टर से टेस्ट और सप्लीमेंट के बारे में पूछें।",
+   "en": "With little winter sun, you can run low on vitamin D. Sit in the sun when it comes out, eat eggs, fish and milk, and ask a doctor about a test and a supplement."
+  },
+  {
+   "id": "dry_skin",
+   "match": [
+    [
+     "skin",
+     "jild",
+     "त्वचा",
+     "जिल्द"
+    ],
+    [
+     "dry",
+     "khushk",
+     "rookhi",
+     "sookhi",
+     "रूखी",
+     "ख़ुश्क"
+    ]
+   ],
+   "hi": "Nahane ke foran baad nam jild par tel ya moisturizer lagayein. Paani neem garam rakhein, bahut garam nahi. Paani peete rahein. Khoon nikle ya khujli barhe to doctor ko dikhayein.",
+   "speech": "नहाने के फ़ौरन बाद नम जिल्द पर तेल या मॉइश्चराइज़र लगाएं। पानी नीम गरम रखें, बहुत गरम नहीं। पानी पीते रहें। खून निकले या खुजली बढ़े तो डॉक्टर को दिखाएं।",
+   "en": "Put oil or moisturiser on damp skin straight after washing, use lukewarm rather than hot water, and keep drinking water. See a doctor if it bleeds or itches badly."
+  },
+  {
+   "id": "lips",
+   "match": [
+    [
+     "hont",
+     "honth",
+     "lips",
+     "होंठ"
+    ],
+    [
+     "phat",
+     "phate",
+     "dry",
+     "cracked",
+     "chapped",
+     "फट",
+     "फटे"
+    ]
+   ],
+   "hi": "Din mein kai baar vaseline ya ghee lagayein aur honton par zabaan na phirayein, us se woh aur phatte hain. Paani peete rahein.",
+   "speech": "दिन में कई बार वैसलीन या घी लगाएं और होंठों पर ज़बान न फिराएं, उससे वह और फटते हैं। पानी पीते रहें।",
+   "en": "Use lip balm or petroleum jelly several times a day, do not lick your lips, and keep drinking water."
+  },
+  {
+   "id": "slip",
+   "match": [
+    [
+     "slip",
+     "slipping",
+     "phisal",
+     "phisalne",
+     "फिसल"
+    ],
+    [
+     "snow",
+     "ice",
+     "barf",
+     "बर्फ़",
+     "बर्फ"
+    ]
+   ],
+   "hi": "Chhote kadam lein, haath jebon se bahar rakhein aur grip wale joote pehnein. Buzurg lathi ka sahara lein. Girne ke baad wazan na daal sakein to X-ray karwayein.",
+   "speech": "छोटे क़दम लें, हाथ जेबों से बाहर रखें और ग्रिप वाले जूते पहनें। बुज़ुर्ग लाठी का सहारा लें। गिरने के बाद वज़न न डाल सकें तो एक्स-रे करवाएं।",
+   "en": "Take short steps, keep your hands out of your pockets and wear shoes with grip. Older people should use a stick. Get an X-ray if you cannot put weight on a limb after a fall."
+  },
+  {
+   "id": "water_winter",
+   "match": [
+    [
+     "paani",
+     "pani",
+     "पानी",
+     "water"
+    ],
+    [
+     "sardi",
+     "sardiyon",
+     "सर्दी",
+     "सर्दियों",
+     "winter",
+     "chillai kalan"
+    ]
+   ],
+   "hi": "Sardi mein pyaas kam lagti hai, magar jism ko paani ki zaroorat rehti hai. Din mein 6 se 8 glass garam paani thoda thoda piyein. Dil ya gurde ke mareez doctor ki batayi miqdaar rakhein.",
+   "speech": "सर्दी में प्यास कम लगती है, मगर जिस्म को पानी की ज़रूरत रहती है। दिन में छह से आठ गिलास गरम पानी थोड़ा थोड़ा पिएं। दिल या गुर्दे के मरीज़ डॉक्टर की बताई मिक़दार रखें।",
+   "en": "You feel less thirsty in the cold but still need water. Sip 6 to 8 glasses of warm water through the day. With heart or kidney disease, keep to the amount your doctor gave."
+  },
+  {
+   "id": "mood",
+   "match": [
+    [
+     "sardi",
+     "sardiyon",
+     "सर्दी",
+     "सर्दियों",
+     "winter",
+     "cold",
+     "thand",
+     "ठंड",
+     "chillai kalan"
+    ],
+    [
+     "udaas",
+     "udas",
+     "mood",
+     "sad",
+     "depressed",
+     "उदास",
+     "dil nahi lagta"
+    ]
+   ],
+   "hi": "Lambi sardi aur kam dhoop se mann udaas ho sakta hai. Din ki roshni mein baahar niklein, ghar walon se baat karein aur thoda chalein. Do hafte se zyada aisa rahe to Tele MANAS 14416 par baat karein.",
+   "speech": "लंबी सर्दी और कम धूप से मन उदास हो सकता है। दिन की रोशनी में बाहर निकलें, घर वालों से बात करें और थोड़ा चलें। दो हफ़्ते से ज़्यादा ऐसा रहे तो टेली मानस एक चार चार एक छह पर बात करें।",
+   "en": "Long dark winters can lower your mood. Get daylight, talk with family and keep moving. If it lasts more than two weeks, call Tele MANAS on 14416."
+  },
+  {
+   "id": "frostbite",
+   "match": [
+    [
+     "frostbite",
+     "frost bite",
+     "ungli sun",
+     "ungliyan sun",
+     "उंगली सुन्न",
+     "fingers numb",
+     "toes numb"
+    ]
+   ],
+   "hi": "Foran garam jagah par jaayein aur geele kapde utarein. Hissa neem garam paani mein garam karein, ragdein nahi aur aag ya heater se na sekein. Chamdi safed, sakht ya kaali ho ya chhale hon to 108 par call karein.",
+   "speech": "फ़ौरन गरम जगह पर जाएं और गीले कपड़े उतारें। हिस्सा नीम गरम पानी में गरम करें, रगड़ें नहीं और आग या हीटर से न सेकें। चमड़ी सफ़ेद, सख़्त या काली हो या छाले हों तो एक सौ आठ पर कॉल करें।",
+   "en": "Get somewhere warm and take off wet clothing. Warm the part in lukewarm water; do not rub it or hold it to a fire. Call 108 if the skin is hard, white or black, or blistered."
+  },
+  {
+   "id": "shuh",
+   "match": [
+    [
+     "shuh",
+     "शुह"
+    ]
+   ],
+   "hi": "Shuh thand se ungliyon par hone wali soojan aur khujli hai. Haath pair garam aur sookhe rakhein, heater par seedha na sekein aur khujayein nahi. Pas pade ya sugar ho to doctor ko dikhayein.",
+   "speech": "शुह ठंड से उंगलियों पर होने वाली सूजन और खुजली है। हाथ पैर गरम और सूखे रखें, हीटर पर सीधा न सेकें और खुजाएं नहीं। पस पड़े या शुगर हो तो डॉक्टर को दिखाएं।",
+   "en": "Shuh is the Kashmiri name for chilblains, itchy swellings on fingers and toes after cold. Keep them warm and dry, do not heat them directly or scratch, and see a doctor if there is pus or you have diabetes."
+  },
+  {
+   "id": "wazwan",
+   "match": [
+    [
+     "wazwan",
+     "वाज़वान",
+     "وازوان"
+    ]
+   ],
+   "hi": "Wazwan Kashmir ki kai course wali dawat hai, zyada tar gosht ki. Chaar mehmaan ek badi taambe ki thali, traem, se saath khaate hain, aur aakhir mein gushtaba aata hai. Sehat ke liye: aahista khaayein, chikni gravy kam lein, aur BP ya sugar ho to hisse chhote rakhein.",
+   "speech": "वाज़वान कश्मीर की कई कोर्स वाली दावत है, ज़्यादातर गोश्त की। चार मेहमान एक बड़ी तांबे की थाली से साथ खाते हैं, और आख़िर में गुश्ताबा आता है। आहिस्ता खाइए, चिकनी ग्रेवी कम लीजिए।",
+   "en": "Wazwan is Kashmir's multi-course feast, mostly meat. Four guests share one large copper plate, the traem, and gushtaba ends the main course. For your health, eat slowly, go light on the rich gravies, and keep portions small if you have high BP or diabetes."
+  },
+  {
+   "id": "nadru",
+   "match": [
+    [
+     "nadru",
+     "nadur",
+     "nadroo",
+     "lotus stem",
+     "नदरू",
+     "کمل ڈنڈی",
+     "ندرُ",
+     "ندرو"
+    ]
+   ],
+   "hi": "Nadru kamal ki dandi hai, jo Dal jaisi jheelon se nikalti hai. Ismein fibre achha hota hai, jo pet saaf rakhne mein madad karta hai. Ise achhi tarah dho kar aur poora paka kar khaayein.",
+   "speech": "नदरू कमल की डंडी है, जो डल जैसी झीलों से निकलती है। इसमें फ़ाइबर अच्छा होता है। इसे अच्छी तरह धो कर और पूरा पका कर खाइए।",
+   "en": "Nadru is lotus stem, gathered from lakes such as the Dal. It is a good source of fibre, which helps digestion. Wash it well and cook it through."
+  },
+  {
+   "id": "haakh",
+   "match": [
+    [
+     "haakh",
+     "haak",
+     "हाक",
+     "ہاکھ"
+    ]
+   ],
+   "hi": "Haakh Kashmir ka roz ka saag hai, halke masale mein paani ke saath pakta hai. Hari sabzi se fibre, vitamin aur iron milta hai. Agar khoon patla karne ki dawa lete hain, to hari pattiyan achanak bahut zyada ya kam na karein.",
+   "speech": "हाक कश्मीर का रोज़ का साग है। हरी सब्ज़ी से फ़ाइबर, विटामिन और आयरन मिलता है। अगर ख़ून पतला करने की दवा लेते हैं, तो हरी पत्तियाँ अचानक बहुत ज़्यादा या कम न करें।",
+   "en": "Haakh is Kashmir's everyday greens, simmered lightly in water and spices. Leafy greens give fibre, vitamins and iron. If you take a blood thinner, do not suddenly eat much more or much less of them."
+  },
+  {
+   "id": "chillai_what",
+   "match": [
+    [
+     "chillai kalan",
+     "chilla kalan",
+     "chille kalan",
+     "चिल्लई कलां",
+     "चिल्ला कलां",
+     "चिल्ले कलां"
+    ]
+   ],
+   "hi": "Chillai Kalan Kashmir ki sardi ke sabse sakht chalees din hain, 21 December se. Naam Farsi se aaya hai, matlab bada chilla. Paaip jam jaate hain, pheran aur kangri saathi bante hain, aur is waqt ki barf garmiyon mein paani deti hai.",
+   "speech": "चिल्लई कलां कश्मीर की सर्दी के सबसे सख़्त चालीस दिन हैं, इक्कीस दिसंबर से। नाम फ़ारसी से आया है, मतलब बड़ा चिल्ला। पाइप जम जाते हैं, फ़ेरन और कांगड़ी साथी बनते हैं, और इस वक़्त की बर्फ़ गर्मियों में पानी देती है।",
+   "en": "Chillai Kalan is the harshest 40 days of the Kashmiri winter, starting 21 December. The name is Persian for the great forty. Water pipes freeze, the pheran and kangri come into their own, and its snow feeds the rivers in summer."
+  }
+ ],
+ "emergency": [
+  {
+   "id": "hypothermia",
+   "match": [
+    [
+     [
+      "shivering",
+      "shiver",
+      "kaanp",
+      "kaamp",
+      "कांप"
+     ],
+     [
+      "confused",
+      "confusion",
+      "behki",
+      "slurred",
+      "sleepy",
+      "drowsy",
+      "बहकी"
+     ]
+    ],
+    [
+     [
+      "hypothermia"
+     ]
+    ]
+   ],
+   "hi": "Yeh khatarnaak thand ho sakti hai. Foran 108 par call karein. Garam kamre mein le jaayein, geele kapde utarein, kambal se sar samet dhakein. Haath pair na ragdein aur heater ya garam paani se seedha na sekein.",
+   "speech": "यह ख़तरनाक ठंड हो सकती है। फ़ौरन एक सौ आठ पर कॉल करें। गरम कमरे में ले जाएं, गीले कपड़े उतारें, कंबल से सर समेत ढकें। हाथ पैर न रगड़ें और हीटर या गरम पानी से सीधा न सेकें।",
+   "en": "This may be hypothermia. Call 108 now. Get them indoors, remove wet clothes and cover them, head included, with blankets. Do not rub their limbs or use a heater or hot water on them."
+  },
+  {
+   "id": "co",
+   "match": [
+    [
+     [
+      "bukhari",
+      "बुखारी",
+      "heater",
+      "हीटर",
+      "angithi",
+      "अंगीठी",
+      "hamam",
+      "हमाम",
+      "kangri",
+      "कांगड़ी",
+      "coal",
+      "koyla"
+     ],
+     [
+      "chakkar",
+      "dizzy",
+      "sar ghoom",
+      "ulti",
+      "vomit",
+      "vomiting",
+      "behosh",
+      "faint",
+      "smoke",
+      "dhuan",
+      "dhuen",
+      "चक्कर",
+      "उल्टी",
+      "बेहोश",
+      "धुआं"
+     ]
+    ]
+   ],
+   "hi": "Yeh carbon monoxide gas ho sakti hai. Foran sab ko bahar khuli hawa mein le jaayein aur 108 par call karein. Wapas andar na jaayein.",
+   "speech": "यह कार्बन मोनोऑक्साइड गैस हो सकती है। फ़ौरन सब को बाहर खुली हवा में ले जाएं और एक सौ आठ पर कॉल करें। वापस अंदर न जाएं।",
+   "en": "This may be carbon monoxide. Get everyone outside into fresh air now and call 108. Do not go back in."
+  }
+ ],
+ "facts": [
+  {
+   "hi": "Kya aap jaante hain? Chillai Kalan Farsi lafz hai, matlab bada chilla. Iske baad Chillai Khurd yaani chhota, aur Chillai Bachha yaani baccha aata hai.",
+   "speech": "क्या आप जानते हैं? चिल्लई कलां फ़ारसी लफ़्ज़ है, मतलब बड़ा चिल्ला। इसके बाद चिल्लई खुर्द यानी छोटा, और चिल्लई बच्चा यानी बच्चा आता है।",
+   "en": "Did you know? Chillai Kalan is Persian for the great forty. It is followed by the small one, Chillai Khurd, and the baby one, Chillai Bachha."
+  },
+  {
+   "hi": "Kya aap jaante hain? Kangri ki garmi taqreeban chhiyasath degree tak ja sakti hai. Isliye use jild se seedha na lagayein.",
+   "speech": "क्या आप जानते हैं? कांगड़ी की गर्मी तक़रीबन छियासठ डिग्री तक जा सकती है। इसलिए उसे जिल्द से सीधा न लगाएं।",
+   "en": "Did you know? A kangri can reach about 66 degrees Celsius. That is why it should never rest on bare skin."
+  },
+  {
+   "hi": "Kya aap jaante hain? Chillai Kalan mein girne wali barf der tak jami rehti hai aur garmiyon mein nadiyon aur kheton ko paani deti hai.",
+   "speech": "क्या आप जानते हैं? चिल्लई कलां में गिरने वाली बर्फ़ देर तक जमी रहती है और गर्मियों में नदियों और खेतों को पानी देती है।",
+   "en": "Did you know? Snow that falls in Chillai Kalan lasts, and feeds Kashmir's rivers and fields in summer."
+  },
+  {
+   "hi": "Kya aap jaante hain? Noon chai ka gulabi rang meethe soda se aata hai, aur noon ka matlab namak hai.",
+   "speech": "क्या आप जानते हैं? नून चाय का गुलाबी रंग मीठे सोडे से आता है, और नून का मतलब नमक है।",
+   "en": "Did you know? Noon chai turns pink because of baking soda, and noon means salt."
+  },
+  {
+   "hi": "Kya aap jaante hain? 21 December, Chillai Kalan ka pehla din, Pheran Day ke taur par manaya jaata hai.",
+   "speech": "क्या आप जानते हैं? इक्कीस दिसंबर, चिल्लई कलां का पहला दिन, फ़ेरन डे के तौर पर मनाया जाता है।",
+   "en": "Did you know? 21 December, the first day of Chillai Kalan, is marked as Pheran Day."
+  },
+  {
+   "hi": "Kya aap jaante hain? Kashmiri garmiyon mein sabziyan sukha kar rakhte hain, jinhein hokh syun kehte hain, taake sardiyon mein bhi sabzi mile.",
+   "speech": "क्या आप जानते हैं? कश्मीरी गर्मियों में सब्ज़ियां सुखा कर रखते हैं, जिन्हें होख स्यून कहते हैं, ताकि सर्दियों में भी सब्ज़ी मिले।",
+   "en": "Did you know? Kashmiris dry summer vegetables, called hokh syun, so there is food through the snowbound winter."
+  }
+ ],
+ "fact_match": [
+  [
+   "interesting",
+   "fun fact",
+   "did you know",
+   "dilchasp",
+   "koi baat batao",
+   "kuch naya",
+   "दिलचस्प"
+  ]
+ ],
+ "fallback": {
+  "id": "kashmir_unknown",
+  "match": [
+   [
+    "kashmir",
+    "kashmiri",
+    "srinagar",
+    "कश्मीर",
+    "कश्मीरी",
+    "श्रीनगर"
+   ]
+  ],
+  "hi": "Is baare mein mere paas tasdeeq shuda maloomat nahi hai. Aap mujh se Chillai Kalan, kangri, pheran, harissa, noon chai, kahwa ya sardi mein sehat ke baare mein poochh sakte hain.",
+  "speech": "इस बारे में मेरे पास तस्दीक़ शुदा मालूमात नहीं है। आप मुझसे चिल्लई कलां, कांगड़ी, फ़ेरन, हरीसा, नून चाय, कहवा या सर्दी में सेहत के बारे में पूछ सकते हैं।",
+  "en": "I do not have checked information on that. You can ask me about Chillai Kalan, the kangri, the pheran, harissa, noon chai, kahwa or staying well in the cold."
+ }
+}

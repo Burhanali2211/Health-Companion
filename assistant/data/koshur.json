@@ -1,0 +1,2271 @@
+{
+ "markers": [
+  "treish",
+  "chum",
+  "chuy",
+  "kithpaeth",
+  "kithpaet",
+  "kyah gov",
+  "me gov",
+  "kya haal chu",
+  "chu",
+  "chuh",
+  "chhu",
+  "chhus",
+  "chus",
+  "chukh",
+  "chuk",
+  "chiv",
+  "chi na",
+  "kyazi",
+  "kyaazi",
+  "gatshi",
+  "gatshaan",
+  "yivaan",
+  "yiwaan",
+  "yivan",
+  "yiwan",
+  "yiwan chu",
+  "waray",
+  "vaarey",
+  "dod",
+  "kalas",
+  "kothen",
+  "wachhas",
+  "seenas",
+  "chhe ne",
+  "cha na",
+  "me chi",
+  "mye chi",
+  "me chhi",
+  "me chhe",
+  "mye chhe",
+  "छु",
+  "छुस",
+  "छुख",
+  "क्याह",
+  "दोद",
+  "कलस",
+  "چھ",
+  "چھس",
+  "چھکھ",
+  "چھنہ",
+  "کیاہ",
+  "دود",
+  "کلس",
+  "وارے",
+  "chim",
+  "chem",
+  "chum ne",
+  "gomut",
+  "karnas",
+  "karav",
+  "khyimai",
+  "vandas",
+  "chyon",
+  "bi chas",
+  "be chas",
+  "bi chus",
+  "cha jan",
+  "cha faida",
+  "cha theek",
+  "cha nuksaan",
+  "krehni",
+  "achan talh",
+  "mokli",
+  "mokalun",
+  "bachas",
+  "myaanis",
+  "myaani",
+  "moji",
+  "thokmut",
+  "khotsaan",
+  "me khyov",
+  "turi nish",
+  "gas mushuk",
+  "tatyomut",
+  "vaswaas",
+  "bedaar",
+  "saruph",
+  "vothaan",
+  "zuv marnuk",
+  "laj tsop",
+  "kati chu",
+  "kati chi",
+  "chu wopdaan",
+  "kar chi",
+  "kar chu",
+  "kus gov",
+  "hekakh",
+  "aes saras",
+  "peyvaan",
+  "yakh gomut",
+  "kadnas",
+  "koshur zabaan",
+  "kaeshur",
+  "chukha",
+  "chha zaroori",
+  "doh kar",
+  "sheen kam",
+  "shurin",
+  "hinz",
+  "dekhbaal kithpaeth",
+  "subhas sair",
+  "tsi doctor",
+  "bujan",
+  "khyaal thaviv",
+  "sheen kyazi",
+  "sheen kyah",
+  "dal kati",
+  "kyah chi",
+  "kyah chu",
+  "bi pyos",
+  "subah bakhair",
+  "subhuk salaam",
+  "subhuk salam",
+  "shab bakhair",
+  "shab khair",
+  "shabakhair",
+  "khodahafiz",
+  "khoda hafiz",
+  "صبح بخیر",
+  "صُبحک سلام",
+  "شب بخیر",
+  "شب خیر",
+  "خدا حافظ",
+  "خۄدا حافظ"
+ ],
+ "concepts": {
+  "head": [
+   "kalas",
+   "kalus",
+   "kali",
+   "kal",
+   "kala",
+   "कलस",
+   "कल",
+   "کلس",
+   "کل",
+   "کلہ"
+  ],
+  "pain": [
+   "dod",
+   "dodh",
+   "daad",
+   "दोद",
+   "دود",
+   "دوٚد",
+   "درد",
+   "دگ"
+  ],
+  "fever": [
+   "tap",
+   "taph",
+   "taaph",
+   "tapph",
+   "तप",
+   "تپھ",
+   "تپ",
+   "tatyomut"
+  ],
+  "cough": [
+   "tsaas",
+   "chaas",
+   "chas",
+   "tsas",
+   "zukam",
+   "zukaam",
+   "ژاس",
+   "زکام"
+  ],
+  "throat": [
+   "hotis",
+   "hotas",
+   "hot dod"
+  ],
+  "snow": [
+   "sheen",
+   "sheenas",
+   "शीन",
+   "شین"
+  ],
+  "walk": [
+   "pakav",
+   "pakun",
+   "pakan",
+   "pakas"
+  ],
+  "stomach": [
+   "yad",
+   "yadd",
+   "yed",
+   "yedd",
+   "yeds",
+   "yadas",
+   "य़ड",
+   "یڈ",
+   "یڈس"
+  ],
+  "asleep": [
+   "shongith",
+   "shongun",
+   "shong"
+  ],
+  "sleep": [
+   "nindir",
+   "nendar",
+   "neendar",
+   "nindar",
+   "nindr",
+   "نیندر",
+   "ننٛدٕر"
+  ],
+  "no": [
+   "ne",
+   "na",
+   "chune",
+   "chuna",
+   "chusne",
+   "chane",
+   "chena",
+   "nai",
+   "न",
+   "چھنہ",
+   "چھس نہ",
+   "نہ"
+  ],
+  "coming": [
+   "yivaan",
+   "yivan",
+   "yiwan",
+   "yiwaan",
+   "یوان"
+  ],
+  "knee": [
+   "kothyan",
+   "kothen",
+   "kwothis",
+   "koth",
+   "kothis",
+   "kwoth",
+   "kothan",
+   "کوٹھین",
+   "کوٹھس"
+  ],
+  "back": [
+   "thar",
+   "thari",
+   "tharr",
+   "तھر",
+   "تھر",
+   "تھرِ",
+   "kambar",
+   "kambaras",
+   "pushtas",
+   "pusht",
+   "پشتس"
+  ],
+  "tooth": [
+   "dand",
+   "dandas",
+   "dandan",
+   "دندس",
+   "دند"
+  ],
+  "ear": [
+   "kan",
+   "kanas",
+   "کنس",
+   "کن",
+   "kanan"
+  ],
+  "eye": [
+   "ach",
+   "achen",
+   "achh",
+   "achan",
+   "اچھ",
+   "اچھن"
+  ],
+  "giddy": [
+   "chakar",
+   "chakkar",
+   "chakka"
+  ],
+  "spinning": [
+   "pheraan",
+   "pheran chu",
+   "pheran chum",
+   "feraan",
+   "phiraan",
+   "پھیران"
+  ],
+  "tired": [
+   "thakun",
+   "thakith",
+   "thakawath",
+   "kamzori",
+   "kamzoor",
+   "تھکُن",
+   "کمزوری",
+   "thokmut",
+   "thakmut",
+   "thukmut"
+  ],
+  "vomit": [
+   "vamun",
+   "vamun yivaan",
+   "ulti",
+   "वमुन",
+   "وۄمُن",
+   "ومن"
+  ],
+  "loose": [
+   "dast",
+   "loose motion",
+   "دست"
+  ],
+  "worry": [
+   "pareshan",
+   "pareshaan",
+   "fikir",
+   "tension",
+   "udaas",
+   "پریشان",
+   "ghabraan",
+   "ghabrahat",
+   "khotsaan",
+   "khotsun",
+   "vasvas",
+   "vaswaas"
+  ],
+  "breath": [
+   "shah",
+   "saah",
+   "shaah",
+   "शाह",
+   "شاہ"
+  ],
+  "hard": [
+   "mushkil",
+   "bandh",
+   "band",
+   "رُک",
+   "مشکل",
+   "atkaan",
+   "atkith"
+  ],
+  "chest": [
+   "seenas",
+   "sinas",
+   "wachhas",
+   "vachhas",
+   "waches",
+   "dilas",
+   "वछस",
+   "سینس",
+   "وچھس",
+   "دلس",
+   "seeni",
+   "seena"
+  ],
+  "unconscious": [
+   "behosh",
+   "besud",
+   "بےہوش"
+  ],
+  "blood": [
+   "rath",
+   "rat chu",
+   "khoon",
+   "रथ",
+   "رتھ",
+   "خون"
+  ],
+  "not_stopping": [
+   "band gatshaan",
+   "rukaan",
+   "thamaan",
+   "بند گژھان"
+  ],
+  "die": [
+   "marun",
+   "maran yatshaan",
+   "khudkushi",
+   "مرُن",
+   "خودکشی"
+  ],
+  "live": [
+   "zinda",
+   "zuvun",
+   "زندہ"
+  ],
+  "want": [
+   "yatshaan",
+   "yachaan",
+   "yatshan",
+   "یژھان"
+  ],
+  "snake": [
+   "saruph",
+   "sarup",
+   "sorf",
+   "सरुफ",
+   "سرُپھ"
+  ],
+  "bite": [
+   "tsop",
+   "chop",
+   "tsoph",
+   "ژۄپ",
+   "laj tsop"
+  ],
+  "smoke": [
+   "dih",
+   "duh",
+   "dhuan",
+   "dhuh",
+   "دہہ",
+   "دٕہ"
+  ],
+  "stove": [
+   "kangri",
+   "kanger",
+   "bukhari",
+   "heater",
+   "hamam",
+   "kanger",
+   "کانگر",
+   "کانگرِ",
+   "بخاری"
+  ],
+  "kalan": [
+   "chillai kalan",
+   "chilai kalan",
+   "chille kalan",
+   "chillay kalan",
+   "चिल्लई कलां",
+   "چلہ کلان",
+   "چلی کلان",
+   "chillai klan",
+   "chilai klan",
+   "chillaikalan",
+   "chilaikalan"
+  ],
+  "what": [
+   "kyah",
+   "kya",
+   "gov kyah",
+   "کیاہ",
+   "क्याह"
+  ],
+  "when": [
+   "kar",
+   "kab",
+   "کر"
+  ],
+  "after": [
+   "pati",
+   "pata",
+   "patu",
+   "پتہ"
+  ],
+  "danger": [
+   "khatra",
+   "khatar",
+   "nuksaan",
+   "jal",
+   "skin",
+   "daag",
+   "cancer",
+   "خطرہ"
+  ],
+  "kangri": [
+   "kangri",
+   "kanger",
+   "कांगड़ी",
+   "کانگر",
+   "کانگرِ",
+   "kangir"
+  ],
+  "harissa": [
+   "harissa",
+   "harisa",
+   "हरीसा",
+   "ہریسہ"
+  ],
+  "noonchai": [
+   "noon chai",
+   "nun chai",
+   "noon chay",
+   "sheer chai",
+   "نون چائے"
+  ],
+  "wazwan": [
+   "wazwan",
+   "وازوان"
+  ],
+  "nadru": [
+   "nadru",
+   "nadur",
+   "nadroo",
+   "ندرُ",
+   "ندرو"
+  ],
+  "haakh": [
+   "haakh",
+   "haak",
+   "ہاکھ"
+  ],
+  "kahwa": [
+   "kahwa",
+   "kehwa",
+   "qahwa",
+   "kahva",
+   "قہوہ"
+  ],
+  "pheran": [
+   "pheran",
+   "phiran",
+   "फेरन",
+   "پھیرن",
+   "feran"
+  ],
+  "hello": [
+   "kya haal chu",
+   "waray",
+   "vaarey",
+   "asalam",
+   "assalam",
+   "salaam",
+   "adaab",
+   "namaskar",
+   "وارے",
+   "اسلام"
+  ],
+  "thanks": [
+   "shukriya",
+   "meharbani",
+   "shukria",
+   "شکریہ",
+   "مہربانی"
+  ],
+  "who": [
+   "kus chukh",
+   "kus chiv",
+   "naav kyah",
+   "کُس چھکھ"
+  ],
+  "sugar": [
+   "sugar",
+   "shugar",
+   "diabetes"
+  ],
+  "bp": [
+   "bp",
+   "blood pressure"
+  ],
+  "thyroid": [
+   "thyroid"
+  ],
+  "asthma": [
+   "dama",
+   "asthma"
+  ],
+  "anaemia": [
+   "khoon kami",
+   "rath kami",
+   "khoon hinz kami"
+  ],
+  "constipation": [
+   "kabz",
+   "qabz"
+  ],
+  "urine": [
+   "peshab",
+   "peshaab",
+   "pishab"
+  ],
+  "often": [
+   "baar baar",
+   "bar bar",
+   "ghari ghari"
+  ],
+  "stones": [
+   "pathri"
+  ],
+  "periods": [
+   "mahwari",
+   "maahvaari",
+   "periods"
+  ],
+  "pregnancy": [
+   "hamila",
+   "hamil",
+   "pregnant",
+   "hamal"
+  ],
+  "memory": [
+   "yaad rozaan",
+   "yaad chu ne",
+   "yaad chune",
+   "mashith gatshaan",
+   "mashaan"
+  ],
+  "appetite": [
+   "boch",
+   "bochi",
+   "bochh",
+   "bhookh"
+  ],
+  "digestion": [
+   "hazam",
+   "hazum"
+  ],
+  "sweat": [
+   "aarak",
+   "aarakh",
+   "arakh",
+   "pasina"
+  ],
+  "water": [
+   "aab",
+   "treish",
+   "tresh"
+  ],
+  "howmuch": [
+   "kotah",
+   "kotaah",
+   "kaetis"
+  ],
+  "weight": [
+   "vazan",
+   "wazan",
+   "weight"
+  ],
+  "less": [
+   "kam",
+   "ghata"
+  ],
+  "cholesterol": [
+   "cholesterol"
+  ],
+  "burn": [
+   "dodmut",
+   "zolmut",
+   "dazith",
+   "dazun",
+   "dozum",
+   "zaalith"
+  ],
+  "wound": [
+   "zakhm",
+   "chot"
+  ],
+  "nose": [
+   "nas",
+   "nasti",
+   "nastas",
+   "nastis",
+   "nas manz"
+  ],
+  "itch": [
+   "kash",
+   "kharash",
+   "khash",
+   "daane",
+   "dane"
+  ],
+  "cold_limbs": [
+   "athan khoran",
+   "khoran chu turun",
+   "athan chu turun",
+   "atha khor",
+   "athan turun",
+   "khoran turun"
+  ],
+  "vaccine": [
+   "teeka",
+   "tika",
+   "vaccine"
+  ],
+  "hair": [
+   "mas chum",
+   "mas chu",
+   "mas kyazi",
+   "mas vasaan",
+   "mas pavaan",
+   "baal"
+  ],
+  "diet": [
+   "sehat khaatri",
+   "sehat khatra khyon",
+   "kyah khyon sehat",
+   "rut khyon"
+  ],
+  "exercise": [
+   "kasrat",
+   "varzish",
+   "exercise",
+   "yoga"
+  ],
+  "smoking": [
+   "cigarette",
+   "tamok",
+   "tambaku",
+   "sigret"
+  ],
+  "jaundice": [
+   "yarqaan",
+   "yarkaan",
+   "peeliya",
+   "یرقان"
+  ],
+  "allergy": [
+   "allergy"
+  ],
+  "anger": [
+   "tsakh",
+   "tsakha",
+   "gussa"
+  ],
+  "dark": [
+   "krehni",
+   "krihni",
+   "kale daag"
+  ],
+  "milk": [
+   "dwad",
+   "doadh",
+   "dodhuk"
+  ],
+  "egg": [
+   "thool",
+   "thul",
+   "anda"
+  ],
+  "banana": [
+   "kela",
+   "kele"
+  ],
+  "fruit": [
+   "tsoonth",
+   "tsunth",
+   "mewa",
+   "phal",
+   "fruit",
+   "seb"
+  ],
+  "salt": [
+   "noon",
+   "namak",
+   "salt"
+  ],
+  "walk_good": [
+   "pakanuk",
+   "pakunuk",
+   "walking"
+  ],
+  "bath": [
+   "shraan",
+   "shran"
+  ],
+  "fasting": [
+   "roza",
+   "rozay"
+  ],
+  "heater": [
+   "bukhari",
+   "heater"
+  ],
+  "safe": [
+   "theek",
+   "mehfooz"
+  ],
+  "hamam": [
+   "hamam",
+   "hammam"
+  ],
+  "dried_veg": [
+   "hokh syun",
+   "hokh suen"
+  ],
+  "icicle": [
+   "shishargaant",
+   "shishirgaant",
+   "shishar gant"
+  ],
+  "lake": [
+   "dal lake",
+   "dal jheel",
+   "dal"
+  ],
+  "freeze": [
+   "yakh",
+   "yakh gatshaan",
+   "freeze"
+  ],
+  "lips": [
+   "vuth",
+   "vuthan",
+   "wuth",
+   "wuthan"
+  ],
+  "cracked": [
+   "phataan",
+   "phatith",
+   "phat",
+   "hokh"
+  ],
+  "skin": [
+   "badan",
+   "badnas",
+   "tsam",
+   "tsaman",
+   "skin"
+  ],
+  "dry": [
+   "hokh",
+   "khushk"
+  ],
+  "slip": [
+   "dalaan",
+   "dalun",
+   "phisal",
+   "slip"
+  ],
+  "mood": [
+   "dil udaas",
+   "udaas"
+  ],
+  "khurd": [
+   "chillai khurd",
+   "chillai bachha",
+   "chillai bacha"
+  ],
+  "shuh": [
+   "shuh"
+  ],
+  "shikam": [
+   "shikas",
+   "shikam"
+  ],
+  "kalan_end": [
+   "mokli",
+   "mokalun",
+   "khatam"
+  ],
+  "winter": [
+   "vandas",
+   "vandan",
+   "vande",
+   "turi"
+  ],
+  "throat_bad": [
+   "hot kharab",
+   "hotis kharab",
+   "hotas kharab",
+   "hot chum zalaan",
+   "hot chu zalaan",
+   "hotis zalan"
+  ],
+  "nose_block": [
+   "nas bandh",
+   "nas chu bandh",
+   "nasti bandh",
+   "nas chum vasaan",
+   "nas chu vasaan",
+   "nasti aab"
+  ],
+  "limbs": [
+   "zangan",
+   "zang",
+   "narren",
+   "naren",
+   "nalan",
+   "athas",
+   "khoras"
+  ],
+  "wear": [
+   "lagun",
+   "lagav",
+   "palav"
+  ],
+  "eat": [
+   "khyon",
+   "khyov",
+   "khyimav"
+  ],
+  "guard": [
+   "bachav",
+   "bachun"
+  ],
+  "chill": [
+   "turun lagaan",
+   "tur lagaan"
+  ],
+  "poison": [
+   "zahar",
+   "zehar"
+  ],
+  "swallowed": [
+   "khyov",
+   "kheyov",
+   "khyon gomut",
+   "cheyov"
+  ],
+  "gas": [
+   "gas"
+  ],
+  "smell": [
+   "mushuk",
+   "mushk",
+   "boo"
+  ],
+  "self_end": [
+   "paan marun",
+   "paanas maarun",
+   "marnuk khayal",
+   "marnuk khyaal"
+  ],
+  "bloated": [
+   "phulith"
+  ],
+  "awake": [
+   "bedaar"
+  ],
+  "heavy_head": [
+   "gobaan"
+  ],
+  "swelling": [
+   "suzith",
+   "soozith"
+  ],
+  "worm": [
+   "kyom"
+  ],
+  "eye_trouble": [
+   "aab vasaan",
+   "vozlith",
+   "vazul",
+   "zalan",
+   "lalit"
+  ],
+  "noise": [
+   "shor"
+  ],
+  "not_waking": [
+   "su chu ne vothaan",
+   "su chuna vothaan",
+   "ne hushyaar",
+   "ne kath karith"
+  ],
+  "bleeding_heavy": [
+   "rath chu seth",
+   "rath chu variyah vasaan",
+   "rath seth vasaan"
+  ],
+  "t_pheran_day": [
+   "pheran doh",
+   "pheran day"
+  ],
+  "t_saffron": [
+   "kong",
+   "zaafraan",
+   "zafran"
+  ],
+  "t_wular": [
+   "wular",
+   "volar"
+  ],
+  "t_dal": [
+   "dal lake",
+   "dal sar",
+   "dal kati",
+   "dal kyah"
+  ],
+  "t_chinar": [
+   "booen",
+   "chinar",
+   "boony"
+  ],
+  "t_tulip": [
+   "tulip"
+  ],
+  "t_haakh_batta": [
+   "haakh batta",
+   "haakh bati",
+   "haak batti"
+  ],
+  "t_kandur": [
+   "kandur",
+   "tsochvor",
+   "girda"
+  ],
+  "t_wazwan_dishes": [
+   "rogan josh",
+   "goshtaba",
+   "gushtaba",
+   "rista"
+  ],
+  "t_samovar": [
+   "samavar",
+   "samovar"
+  ],
+  "t_shikara": [
+   "shikaar",
+   "shikara",
+   "houseboat"
+  ],
+  "t_koshur_language": [
+   "koshur",
+   "kaeshur",
+   "koshir",
+   "kaashur"
+  ],
+  "t_herath": [
+   "herath"
+  ],
+  "t_isband": [
+   "isband"
+  ],
+  "t_kashmir_lake": [
+   "aes saras",
+   "os sar",
+   "saras"
+  ],
+  "t_less_snow": [
+   "sheen kam",
+   "kam sheen",
+   "sheen kyazi",
+   "kyazi sheen"
+  ],
+  "t_frozen_pipes": [
+   "nalka yakh",
+   "nalki yakh",
+   "pipe yakh",
+   "nalka chu yakh"
+  ],
+  "t_snow_work": [
+   "sheen kadnas",
+   "sheen kadun",
+   "sheen valun",
+   "sheen kadav",
+   "sheen kyah paethy kadav"
+  ],
+  "t_gulmarg": [
+   "gulmarg"
+  ],
+  "t_abilities": [
+   "hekakh karith",
+   "kyah hekakh",
+   "kya hekakh"
+  ],
+  "t_offline": [
+   "internet"
+  ],
+  "t_not_doctor": [
+   "chukha doctor",
+   "chiva doctor",
+   "chuk doctor",
+   "tsi doctor"
+  ],
+  "t_elder_care": [
+   "bujan",
+   "buzurg",
+   "bud baab"
+  ],
+  "t_child_care": [
+   "shurin hinz",
+   "shurin",
+   "bachan hinz"
+  ],
+  "t_winter_walk": [
+   "subhas sair",
+   "subhan sair",
+   "subhas pakun"
+  ],
+  "neck": [
+   "gardan",
+   "gardanas",
+   "گردن",
+   "گردنس"
+  ],
+  "stiff": [
+   "turun",
+   "tur lagaan",
+   "akad",
+   "thandith"
+  ],
+  "good_morning": [
+   "subah bakhair",
+   "subhuk salaam",
+   "subhuk salam",
+   "صبح بخیر",
+   "صُبحک سلام"
+  ],
+  "good_night": [
+   "shab bakhair",
+   "shab khair",
+   "shabakhair",
+   "شب بخیر",
+   "شب خیر"
+  ],
+  "feeling_good": [
+   "bi chus theek",
+   "be chus theek",
+   "bi chas theek",
+   "bi chus waray",
+   "be chus waray",
+   "بہٕ چھُس وارے",
+   "بہٕ چھَس وارے",
+   "بہٕ چھُس ٹھیک"
+  ],
+  "goodbye": [
+   "khuda hafiz",
+   "khoda hafiz",
+   "khodahafiz",
+   "خدا حافظ",
+   "خۄدا حافظ"
+  ]
+ },
+ "rules": [
+  {
+   "need": [
+    "neck",
+    "pain"
+   ],
+   "ask": "gardan mein dard"
+  },
+  {
+   "need": [
+    "not_waking"
+   ],
+   "ask": "behosh"
+  },
+  {
+   "need": [
+    "bleeding_heavy"
+   ],
+   "ask": "khoon ruk nahi raha"
+  },
+  {
+   "need": [
+    "poison",
+    "swallowed"
+   ],
+   "ask": "zahar kha"
+  },
+  {
+   "need": [
+    "gas",
+    "smell"
+   ],
+   "ask": "gas leak"
+  },
+  {
+   "need": [
+    "self_end"
+   ],
+   "ask": "marna chahta"
+  },
+  {
+   "need": [
+    "mood",
+    "winter"
+   ],
+   "ask": "sardi udaas"
+  },
+  {
+   "need": [
+    "shikam",
+    "pain"
+   ],
+   "ask": "pet dard"
+  },
+  {
+   "need": [
+    "kalan",
+    "kalan_end"
+   ],
+   "ask": "chillai kalan kab khatam"
+  },
+  {
+   "need": [
+    "breath",
+    "no"
+   ],
+   "ask": "saans nahi aa rahi"
+  },
+  {
+   "need": [
+    "breath",
+    "hard"
+   ],
+   "ask": "saans lene mein dikkat"
+  },
+  {
+   "need": [
+    "chest",
+    "pain"
+   ],
+   "ask": "seene mein dard"
+  },
+  {
+   "need": [
+    "unconscious"
+   ],
+   "ask": "behosh"
+  },
+  {
+   "need": [
+    "blood",
+    "not_stopping"
+   ],
+   "ask": "khoon ruk nahi raha"
+  },
+  {
+   "need": [
+    "die",
+    "want"
+   ],
+   "ask": "marna chahta"
+  },
+  {
+   "need": [
+    "live",
+    "no",
+    "want"
+   ],
+   "ask": "jeena nahi chahta"
+  },
+  {
+   "need": [
+    "snake",
+    "bite"
+   ],
+   "ask": "saanp ne kaat liya"
+  },
+  {
+   "need": [
+    "stove",
+    "smoke"
+   ],
+   "ask": "kangri dhuan chakkar"
+  },
+  {
+   "need": [
+    "stove",
+    "spinning"
+   ],
+   "ask": "kangri se chakkar"
+  },
+  {
+   "need": [
+    "stove",
+    "vomit"
+   ],
+   "ask": "bukhari se ulti"
+  },
+  {
+   "need": [
+    "kalan",
+    "wear"
+   ],
+   "ask": "sardi mein kya pehnein"
+  },
+  {
+   "need": [
+    "kalan",
+    "eat"
+   ],
+   "ask": "sardi mein kya khayein"
+  },
+  {
+   "need": [
+    "winter",
+    "water"
+   ],
+   "ask": "sardi mein paani"
+  },
+  {
+   "need": [
+    "head",
+    "pain"
+   ],
+   "ask": "sar dard"
+  },
+  {
+   "need": [
+    "fever"
+   ],
+   "ask": "bukhar"
+  },
+  {
+   "need": [
+    "cough"
+   ],
+   "ask": "khansi zukam"
+  },
+  {
+   "need": [
+    "stomach",
+    "pain"
+   ],
+   "ask": "pet dard"
+  },
+  {
+   "need": [
+    "sleep",
+    "no"
+   ],
+   "ask": "neend nahi aati"
+  },
+  {
+   "need": [
+    "asleep",
+    "no"
+   ],
+   "ask": "neend nahi aati"
+  },
+  {
+   "need": [
+    "throat",
+    "pain"
+   ],
+   "ask": "gala kharab"
+  },
+  {
+   "need": [
+    "snow",
+    "walk"
+   ],
+   "ask": "slip barf"
+  },
+  {
+   "need": [
+    "knee",
+    "pain"
+   ],
+   "ask": "ghutne mein dard"
+  },
+  {
+   "need": [
+    "back",
+    "pain"
+   ],
+   "ask": "kamar dard"
+  },
+  {
+   "need": [
+    "tooth",
+    "pain"
+   ],
+   "ask": "daant mein dard"
+  },
+  {
+   "need": [
+    "ear",
+    "pain"
+   ],
+   "ask": "kaan mein dard"
+  },
+  {
+   "need": [
+    "eye",
+    "pain"
+   ],
+   "ask": "aankh mein dard"
+  },
+  {
+   "need": [
+    "head",
+    "spinning"
+   ],
+   "ask": "chakkar"
+  },
+  {
+   "need": [
+    "giddy"
+   ],
+   "ask": "chakkar"
+  },
+  {
+   "need": [
+    "tired"
+   ],
+   "ask": "kamzori thakaan"
+  },
+  {
+   "need": [
+    "vomit"
+   ],
+   "ask": "ulti"
+  },
+  {
+   "need": [
+    "loose"
+   ],
+   "ask": "dast"
+  },
+  {
+   "need": [
+    "worry"
+   ],
+   "ask": "tension"
+  },
+  {
+   "need": [
+    "t_pheran_day"
+   ],
+   "ask": "pheran day"
+  },
+  {
+   "need": [
+    "t_saffron"
+   ],
+   "ask": "saffron"
+  },
+  {
+   "need": [
+    "t_wular"
+   ],
+   "ask": "wular"
+  },
+  {
+   "need": [
+    "t_chinar"
+   ],
+   "ask": "chinar"
+  },
+  {
+   "need": [
+    "t_tulip"
+   ],
+   "ask": "tulip"
+  },
+  {
+   "need": [
+    "t_haakh_batta"
+   ],
+   "ask": "haakh batta"
+  },
+  {
+   "need": [
+    "t_kandur"
+   ],
+   "ask": "kandur"
+  },
+  {
+   "need": [
+    "t_wazwan_dishes"
+   ],
+   "ask": "rogan josh"
+  },
+  {
+   "need": [
+    "t_samovar"
+   ],
+   "ask": "samovar"
+  },
+  {
+   "need": [
+    "t_shikara"
+   ],
+   "ask": "shikara"
+  },
+  {
+   "need": [
+    "t_koshur_language"
+   ],
+   "ask": "kashmiri language"
+  },
+  {
+   "need": [
+    "t_herath"
+   ],
+   "ask": "herath"
+  },
+  {
+   "need": [
+    "t_isband"
+   ],
+   "ask": "isband"
+  },
+  {
+   "need": [
+    "t_kashmir_lake"
+   ],
+   "ask": "kashmir lake legend"
+  },
+  {
+   "need": [
+    "t_less_snow"
+   ],
+   "ask": "kam barf"
+  },
+  {
+   "need": [
+    "t_frozen_pipes"
+   ],
+   "ask": "pipe jam"
+  },
+  {
+   "need": [
+    "t_snow_work"
+   ],
+   "ask": "barf hatana"
+  },
+  {
+   "need": [
+    "t_gulmarg"
+   ],
+   "ask": "gulmarg"
+  },
+  {
+   "need": [
+    "t_abilities"
+   ],
+   "ask": "what can you do"
+  },
+  {
+   "need": [
+    "t_offline"
+   ],
+   "ask": "internet ke bina"
+  },
+  {
+   "need": [
+    "t_not_doctor"
+   ],
+   "ask": "are you a doctor"
+  },
+  {
+   "need": [
+    "t_elder_care"
+   ],
+   "ask": "buzurgon ka khayal"
+  },
+  {
+   "need": [
+    "t_child_care"
+   ],
+   "ask": "bachon ka khayal"
+  },
+  {
+   "need": [
+    "t_winter_walk"
+   ],
+   "ask": "sardi mein subah sair"
+  },
+  {
+   "need": [
+    "kalan",
+    "when"
+   ],
+   "ask": "chillai kalan kab shuru"
+  },
+  {
+   "need": [
+    "kalan",
+    "after"
+   ],
+   "ask": "chillai kalan ke baad"
+  },
+  {
+   "need": [
+    "kangri",
+    "danger"
+   ],
+   "ask": "kangri skin cancer"
+  },
+  {
+   "need": [
+    "kalan"
+   ],
+   "ask": "chillai kalan"
+  },
+  {
+   "need": [
+    "kangri"
+   ],
+   "ask": "kangri"
+  },
+  {
+   "need": [
+    "harissa"
+   ],
+   "ask": "harissa"
+  },
+  {
+   "need": [
+    "noonchai"
+   ],
+   "ask": "noon chai"
+  },
+  {
+   "need": [
+    "wazwan"
+   ],
+   "ask": "wazwan"
+  },
+  {
+   "need": [
+    "nadru"
+   ],
+   "ask": "nadru"
+  },
+  {
+   "need": [
+    "haakh"
+   ],
+   "ask": "haakh"
+  },
+  {
+   "need": [
+    "pheran"
+   ],
+   "ask": "pheran"
+  },
+  {
+   "need": [
+    "sugar"
+   ],
+   "ask": "diabetes"
+  },
+  {
+   "need": [
+    "bp"
+   ],
+   "ask": "blood pressure"
+  },
+  {
+   "need": [
+    "thyroid"
+   ],
+   "ask": "thyroid"
+  },
+  {
+   "need": [
+    "asthma"
+   ],
+   "ask": "asthma"
+  },
+  {
+   "need": [
+    "anaemia"
+   ],
+   "ask": "khoon ki kami"
+  },
+  {
+   "need": [
+    "constipation"
+   ],
+   "ask": "kabz"
+  },
+  {
+   "need": [
+    "urine",
+    "often"
+   ],
+   "ask": "peshab baar baar"
+  },
+  {
+   "need": [
+    "urine"
+   ],
+   "ask": "peshab"
+  },
+  {
+   "need": [
+    "stones"
+   ],
+   "ask": "pathri"
+  },
+  {
+   "need": [
+    "periods"
+   ],
+   "ask": "period"
+  },
+  {
+   "need": [
+    "pregnancy"
+   ],
+   "ask": "pregnancy"
+  },
+  {
+   "need": [
+    "memory"
+   ],
+   "ask": "yaaddasht"
+  },
+  {
+   "need": [
+    "appetite"
+   ],
+   "ask": "bhookh"
+  },
+  {
+   "need": [
+    "digestion"
+   ],
+   "ask": "hazma"
+  },
+  {
+   "need": [
+    "sweat"
+   ],
+   "ask": "pasina"
+  },
+  {
+   "need": [
+    "water",
+    "howmuch"
+   ],
+   "ask": "pani kitna"
+  },
+  {
+   "need": [
+    "weight",
+    "less"
+   ],
+   "ask": "wajan kam"
+  },
+  {
+   "need": [
+    "cholesterol"
+   ],
+   "ask": "cholesterol"
+  },
+  {
+   "need": [
+    "burn"
+   ],
+   "ask": "jal gaya"
+  },
+  {
+   "need": [
+    "wound"
+   ],
+   "ask": "zakhm"
+  },
+  {
+   "need": [
+    "nose",
+    "blood"
+   ],
+   "ask": "naak se khoon"
+  },
+  {
+   "need": [
+    "cold_limbs"
+   ],
+   "ask": "chilblains"
+  },
+  {
+   "need": [
+    "vaccine"
+   ],
+   "ask": "vaccine"
+  },
+  {
+   "need": [
+    "hair"
+   ],
+   "ask": "hair fall"
+  },
+  {
+   "need": [
+    "jaundice"
+   ],
+   "ask": "peeliya"
+  },
+  {
+   "need": [
+    "allergy"
+   ],
+   "ask": "allergy"
+  },
+  {
+   "need": [
+    "anger"
+   ],
+   "ask": "gussa"
+  },
+  {
+   "need": [
+    "dark",
+    "eye"
+   ],
+   "ask": "dark circles"
+  },
+  {
+   "need": [
+    "smoking"
+   ],
+   "ask": "cigarette"
+  },
+  {
+   "need": [
+    "exercise"
+   ],
+   "ask": "exercise"
+  },
+  {
+   "need": [
+    "milk"
+   ],
+   "ask": "doodh ke fayde"
+  },
+  {
+   "need": [
+    "egg"
+   ],
+   "ask": "anda"
+  },
+  {
+   "need": [
+    "banana"
+   ],
+   "ask": "kela"
+  },
+  {
+   "need": [
+    "fruit"
+   ],
+   "ask": "fruit ke fayde"
+  },
+  {
+   "need": [
+    "fasting"
+   ],
+   "ask": "roza"
+  },
+  {
+   "need": [
+    "walk_good"
+   ],
+   "ask": "walk ke fayde"
+  },
+  {
+   "need": [
+    "bath"
+   ],
+   "ask": "sardi mein nahana"
+  },
+  {
+   "need": [
+    "heater",
+    "safe"
+   ],
+   "ask": "heater safe"
+  },
+  {
+   "need": [
+    "heater"
+   ],
+   "ask": "heater safe"
+  },
+  {
+   "need": [
+    "hamam"
+   ],
+   "ask": "hamam"
+  },
+  {
+   "need": [
+    "kahwa"
+   ],
+   "ask": "kahwa"
+  },
+  {
+   "need": [
+    "dried_veg"
+   ],
+   "ask": "hokh syun"
+  },
+  {
+   "need": [
+    "icicle"
+   ],
+   "ask": "shishargaant"
+  },
+  {
+   "need": [
+    "lake",
+    "freeze"
+   ],
+   "ask": "dal lake freeze"
+  },
+  {
+   "need": [
+    "t_dal"
+   ],
+   "ask": "dal lake"
+  },
+  {
+   "need": [
+    "lips",
+    "cracked"
+   ],
+   "ask": "hont phate"
+  },
+  {
+   "need": [
+    "skin",
+    "dry"
+   ],
+   "ask": "skin dry"
+  },
+  {
+   "need": [
+    "itch"
+   ],
+   "ask": "khujli"
+  },
+  {
+   "need": [
+    "slip"
+   ],
+   "ask": "slip barf"
+  },
+  {
+   "need": [
+    "mood"
+   ],
+   "ask": "sardi udaas"
+  },
+  {
+   "need": [
+    "khurd"
+   ],
+   "ask": "chillai khurd"
+  },
+  {
+   "need": [
+    "shuh"
+   ],
+   "ask": "shuh"
+  },
+  {
+   "need": [
+    "diet"
+   ],
+   "ask": "healthy diet"
+  },
+  {
+   "need": [
+    "salt"
+   ],
+   "ask": "namak"
+  },
+  {
+   "need": [
+    "nose_block"
+   ],
+   "ask": "zukam"
+  },
+  {
+   "need": [
+    "limbs",
+    "pain"
+   ],
+   "ask": "ghutne mein dard"
+  },
+  {
+   "need": [
+    "chill"
+   ],
+   "ask": "sardi mein kya pehnein"
+  },
+  {
+   "need": [
+    "winter",
+    "wear"
+   ],
+   "ask": "sardi mein kya pehnein"
+  },
+  {
+   "need": [
+    "winter",
+    "eat"
+   ],
+   "ask": "sardi mein kya khayein"
+  },
+  {
+   "need": [
+    "winter",
+    "guard"
+   ],
+   "ask": "sardi mein bachav"
+  },
+  {
+   "need": [
+    "throat_bad"
+   ],
+   "ask": "gala kharab"
+  },
+  {
+   "need": [
+    "stomach",
+    "bloated"
+   ],
+   "ask": "pet dard"
+  },
+  {
+   "need": [
+    "awake"
+   ],
+   "ask": "neend nahi aati"
+  },
+  {
+   "need": [
+    "head",
+    "heavy_head"
+   ],
+   "ask": "sar dard"
+  },
+  {
+   "need": [
+    "knee",
+    "swelling"
+   ],
+   "ask": "ghutne mein dard"
+  },
+  {
+   "need": [
+    "tooth",
+    "worm"
+   ],
+   "ask": "daant mein dard"
+  },
+  {
+   "need": [
+    "eye",
+    "eye_trouble"
+   ],
+   "ask": "aankh mein dard"
+  },
+  {
+   "need": [
+    "ear",
+    "noise"
+   ],
+   "ask": "kaan mein dard"
+  },
+  {
+   "need": [
+    "good_morning"
+   ],
+   "ask": "good morning"
+  },
+  {
+   "need": [
+    "good_night"
+   ],
+   "ask": "good night"
+  },
+  {
+   "need": [
+    "feeling_good"
+   ],
+   "ask": "main theek hoon"
+  },
+  {
+   "need": [
+    "goodbye"
+   ],
+   "ask": "goodbye"
+  },
+  {
+   "need": [
+    "thanks"
+   ],
+   "ask": "shukriya"
+  },
+  {
+   "need": [
+    "who"
+   ],
+   "ask": "aap kaun"
+  },
+  {
+   "need": [
+    "hello"
+   ],
+   "ask": "salaam"
+  }
+ ],
+ "replies": {
+  "breathing": "Yi chu sakh zaroori. Vunkyan 108 phone kariv. Sidhu behiv. Behith vaar vaar shah nyiv. Tang palav dil kariv. Kunuy ma roziv. Kaansi seeth thaviv.",
+  "chest": "Yi chu sakh zaroori. Vunkyan 108 phone kariv. Aaram saan behiv. Behith vaar vaar shah nyiv. Kunuy ma roziv. Kaansi seeth thaviv. Behosh gatshi ti 108 phone kariv.",
+  "collapse": "Yi chu sakh zaroori. Vunkyan 108 phone kariv. Tamis seeth roziv. Shah heneyn mushkil gatshi ti 108 phone kariv. Asas manz kenh ma traviv.",
+  "selfharm": "Toh chiv ne kunuy. Kaansi panni-sis seeth vunkyan kath kariv, ti 108 ya 14416 phone kariv. Kaansi panni-sis seeth dil ki kath kariv. Kunuy ma roziv. Kaansi seeth thaviv.",
+  "poison_bite": "Yi chu sakh zaroori. Vunkyan 108 phone kariv. Beemaar aaram saan thaviv, ti ziyaad ma pakanaaviv. Asas manz kenh ma traviv. Shah heneyn mushkil gatshi ti 108 phone kariv.",
+  "co": "Yi chu sakh zaroori. Vunkyan 108 phone kariv. Nebar tazi havaas manz nerivu. Vaapas andar ma gatshiv. Behosh gatshi ti 108 phone kariv.",
+  "gas": "Yi chu sakh zaroori. Vunkyan 108 phone kariv. Nebar neriv. Dari darvaaz yalai thaviv. Vaapas andar ma gatshiv. Behosh gatshi ti 108 phone kariv.",
+  "hypothermia": "Yi chu sakh zaroori. Vunkyan 108 phone kariv. Garam jaayi manz aniv. Addur palav badlaaviv ti paan hokh thaviv. Panun paan garam thaviv. Ma mathiv. Naaras ti bukhari nish door roziv.",
+  "headache": "Aab chiv ti aaram kariv. Aaram saan kam gaashas manz behiv. Vyeh mint pati duur vuchiv ti achan aaram diyiv. Dod sakh sapdi ti vunkyan doctoras nish gatshiv.",
+  "fever": "Aab chiv ti aaram kariv. Agar tap treyn dohan roazi, doctoras nish gatshiv. Halki khyon khyiv. Behosh gatshi ti 108 phone kariv.",
+  "cough_cold": "Garam aab chiv ti aaram kariv. Garam noon-aab seeth gargare kariv. Garam cheez chiv. Shah heneyn mushkil gatshi ti 108 phone kariv. Zan haftan roazi ti doctoras nish gatshiv.",
+  "stomach": "Halki khyon khyiv ti aab chiv. Tal'mut ti martsi vaal khyon kam khyiv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv.",
+  "sleep": "Shongnas brontth phone band kariv ti chai ma chiv. Shongnas brontth phone band kariv. Shaamas chai kam chiv.",
+  "joint_pain": "Kothen garam thaviv ti vaar vaar pakiv. Garam kapri seeth shek diyiv. Pratth doh trih mint pakiv. Suzan aasi ti doctoras nish gatshiv.",
+  "back_pain": "Ziyaad kaalas akiy jaayi ma behiv. Garam kapri seeth shek diyiv. Gob cheez ma tuliv. Pratth doh trih mint pakiv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv.",
+  "tooth": "Garam noon-aab seeth kulli kariv. Myuth kam khyiv. Suzan aasi ti doctoras nish gatshiv.",
+  "ear": "Kanas manz kenh ma traviv. Doctoras nish gatshiv. Jaay saaf ti hokh thaviv.",
+  "eyes": "Achh ma mathiv. Vyeh mint pati duur vuchiv ti achan aaram diyiv. Aaram saan kam gaashas manz behiv. Treyn dohan roazi ti doctoras nish gatshiv.",
+  "dizziness": "Behiv ya lar traviv, ti aab chiv. Behith vaar vaar shah nyiv. Vaar vaar thod vathiv. Akis taraphas kamzoori ya kath karnas mushkil gatshi ti 108 phone kariv. Behosh gatshi ti 108 phone kariv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv.",
+  "weakness": "Vaktas pyath khyiv, aab chiv ti aaram kariv. Sabzi, daal ti mewa khyiv. Puur nindir kariv. Khoon jaanch karaviv. Zan haftan roazi ti doctoras nish gatshiv.",
+  "vomiting": "Thuri thuri aab chiv. ORS ya noon-shakar aab chiv. Halki khyon khyiv. Lokut bachas jald doctoras nish niyiv.",
+  "diarrhoea": "ORS ya noon-shakar aab chiv. Halki khyon khyiv. Grakith aab chiv. Lokut bachas jald doctoras nish niyiv.",
+  "stress": "Kaansi panni-sis seeth kath kariv. 14416 peth ti hekiv phone karith. Behith vaar vaar shah nyiv. Puur nindir kariv. Kaansi panni-sis seeth dil ki kath kariv. Pratth doh trih mint pakiv.",
+  "greeting": "Vaaray! Toh chiv vaaray? Panun savaal prichhiv.",
+  "thanks": "Meharbani! Panun khayaal thaviv.",
+  "who": "Bi chus Chillai Kalan, tuhund sehat saathi. Bi chus ne doctor.",
+  "chillai_what": "Chillai Kalan chu vandik saarivey khota sakht tsatjih doh.",
+  "chillai_dates": "Chillai Kalan chu 21 December peth shuru gatshaan ti 29 January taam roazaan.",
+  "chillai_after": "Chillai Kalan pati chu yivaan Chillai Khurd, ti tami pati Chillai Bachha.",
+  "kangri": "Kangri hishiyaari saan vartaaviv. Shongnas vizi kangri bistaras manz ma thaviv.",
+  "kangri_skin": "Kangri badnas seeth ziyaad kaalas ma thaviv. Tsaman peth daag aasi ti doctoras nish gatshiv. Jaay saaf ti hokh thaviv. Ma khujaaviv. Doctoras nish gatshiv.",
+  "harissa": "Harissa chu vandas manz subhan khyin yinah vaajin maaz ti tomluk khaas khyon.",
+  "noon_chai": "Noon chai chi Kasheeri hinz namkeen gulaabi chai.",
+  "wazwan": "Wazwan chu Kasheeri hund boud saal. Vaar vaar khyiv.",
+  "nadru": "Nadur chu daladas paeth yivaan. Rut paeth pakith khyiv.",
+  "haakh": "Haakh chu Kasheeri hund pratth dohuk khyon.",
+  "kahwa": "Kahwa chu Kasheeri hund mushkdaar sabz chai.",
+  "pheran": "Pheran chu Kasheeri hund kuhul ti garam poshaakh.",
+  "koshur_unknown": "Mey tor ne yi savaal fikri. Byaakh paeth, lokut lafzan manz prichhiv.",
+  "_other": "Yuhund jawab chu bonn kani:",
+  "diabetes": "Myuth kam khyiv, pakiv, ti sugar check karaviv. Sabzi, daal ti mewa khyiv. Pratth doh trih mint pakiv. Davaa vaktas pyath khyiv, ti doctoras prichhnay ma traviv. Sugar ti BP check karaviv.",
+  "high_bp": "Noon kam khyiv ti BP check karaviv. Pratth doh trih mint pakiv. Tal'mut ti martsi vaal khyon kam khyiv. Davaa vaktas pyath khyiv, ti doctoras prichhnay ma traviv. Seenas dod gatshi ti 108 phone kariv.",
+  "thyroid": "Davaa vaktas pyath khyiv. Davaa vaktas pyath khyiv, ti doctoras prichhnay ma traviv. Khoon jaanch karaviv.",
+  "asthma": "Dih ti turi nish bachiv. Inhaler seeth thaviv. Dih, gard ti turi nish bachiv. Panun paan garam thaviv. Shah heneyn mushkil gatshi ti 108 phone kariv.",
+  "anaemia": "Sabz haakh ti daal khyiv. Doctoras nish gatshiv. Sabzi, daal ti mewa khyiv. Khoon jaanch karaviv.",
+  "constipation": "Ziyaad aab chiv, sabzi khyiv ti pakiv. Pratth doh trih mint pakiv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv.",
+  "night_urine": "Yi chu jaanchun zaroori. Doctoras nish gatshiv. Sugar ti BP check karaviv. Shaamas chai kam chiv.",
+  "urine": "Ziyaad aab chiv. Thuri thuri aab chiv. Saeet tap aasi ti doctoras nish gatshiv.",
+  "kidney_stone": "Ziyaad aab chiv. Doctoras nish gatshiv. Noon kam khyiv.",
+  "periods": "Garam bottle thaviv ti aaram kariv. Garam cheez chiv. Aaram kariv. Khoon yi ti jald doctoras nish gatshiv.",
+  "pregnancy": "Baqaaida doctoras nish gatshiv. Sabzi, daal ti mewa khyiv. Aaram kariv.",
+  "memory": "Puur nindir kariv ti dohdish pakiv. Sabzi, daal ti mewa khyiv. Puur nindir kariv. Zan haftan roazi ti doctoras nish gatshiv.",
+  "appetite": "Thoda thoda, ghari ghari khyiv. Garam cheez chiv. Zan haftan roazi ti doctoras nish gatshiv.",
+  "digestion": "Vaar vaar khyiv ti vaktas pyath khyiv. Sabzi, daal ti mewa khyiv. Pratth doh trih mint pakiv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv.",
+  "sweating": "Haluk palav lagiv ti aab chiv. Saeet tap aasi ti doctoras nish gatshiv. Shah heneyn mushkil gatshi ti 108 phone kariv.",
+  "water": "Dohas shey peth aeth glass aab chiv. Garam cheez chiv. Doctoras nish gatshiv.",
+  "weight_loss": "Myuth ti talith kam khyiv, ti dohdish pakiv. Myuth kam khyiv. Tal'mut ti martsi vaal khyon kam khyiv. Sabzi, daal ti mewa khyiv. Pratth doh trih mint pakiv.",
+  "cholesterol": "Gyav ti maaz kam khyiv ti pakiv. Sabzi, daal ti mewa khyiv. Pratth doh trih mint pakiv. Khoon jaanch karaviv.",
+  "burn": "Dodmutis jaayi vuhan mintan thand aab traviv. Jaay saaf ti hokh thaviv. Ma khujaaviv. Doctoras nish gatshiv.",
+  "wound": "Saaf kapra seeth dabaviv ti saaf aab seeth chaliv. Jaay saaf ti hokh thaviv. Suzan aasi ti doctoras nish gatshiv.",
+  "nosebleed": "Sidhu behiv ti nas dabaviv. Aaram kariv. Khoon yi ti jald doctoras nish gatshiv. Behosh gatshi ti 108 phone kariv.",
+  "skin": "Tsam saaf ti hokh thaviv. Jaay saaf ti hokh thaviv. Ma khujaaviv. Saeet tap aasi ti doctoras nish gatshiv.",
+  "chilblains": "Atha khor garam ti hokh thaviv. Panun paan garam thaviv. Ma mathiv. Ma khujaaviv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv.",
+  "vaccine": "Bachan vaktas pyath teeka karaviv. Doctoras nish gatshiv.",
+  "hair": "Jaan khyon khyiv ti fikir kam kariv. Sabzi, daal ti mewa khyiv. Puur nindir kariv. Khoon jaanch karaviv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv.",
+  "diet": "Sabzi, daal ti mewa khyiv. Ziyaad aab chiv. Noon kam khyiv. Myuth kam khyiv. Tal'mut ti martsi vaal khyon kam khyiv.",
+  "exercise": "Dohas trih mint pakiv ya kasrat kariv. Pratth doh trih mint pakiv. Thuri thuri aab chiv. Seenas dod gatshi ti 108 phone kariv. Shah heneyn mushkil gatshi ti 108 phone kariv.",
+  "smoking": "Cigarette traaviv. Doctor hekyav madad karith. Kaansi panni-sis seeth dil ki kath kariv. Pratth doh trih mint pakiv. Ziyaad aab chiv.",
+  "jaundice": "Jald doctoras nish gatshiv. Grakith aab chiv. Halki khyon khyiv. Aaram kariv. Tal'mut ti martsi vaal khyon kam khyiv.",
+  "allergy": "Yemi seeth takleef gatshi, tami nish bachiv. Dih, gard ti turi nish bachiv. Shah heneyn mushkil gatshi ti 108 phone kariv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv.",
+  "anger": "Zyooth shah hyiv ti thoda pakiv. Behith vaar vaar shah nyiv. Puur nindir kariv. Kaansi panni-sis seeth dil ki kath kariv. 14416 peth ti hekiv phone karith.",
+  "dark_circles": "Puur nindir kariv ti aab chiv. Ziyaad aab chiv. Vyeh mint pati duur vuchiv ti achan aaram diyiv. Zan haftan roazi ti doctoras nish gatshiv.",
+  "milk": "Dwad chu adijan khaatri jaan.",
+  "egg": "Akh thool dohas chu aksar theek.",
+  "banana": "Kela chu taaqat divaan.",
+  "fruit": "Mewa chu sehat khaatri jaan.",
+  "salt": "Noon kam khyiv.",
+  "walking": "Pakun chu sehat khaatri seeth jaan.",
+  "bathing": "Vushnur aab seeth shraan kariv.",
+  "fasting": "Sehri ti iftaar vizi ziyaad aab chiv. Beemaar aasiv ti doctoras prichhiv.",
+  "heating": "Bandh kuthis manz bukhari chalaavith ma shongiv. Dari thaviv thodi yalai. Dari darvaaz yalai thaviv. Behosh gatshi ti 108 phone kariv.",
+  "hamam": "Hamamas manz havaa yinah baapath jaai thaviv.",
+  "dried_veg": "Hokh syun chu vandas manz khyon yivaan.",
+  "icicles": "Shishargaant talas peth ma roziv.",
+  "freeze": "Sakht sardi manz chu Dal yakh gatshaan. Yakhas peth ma pakiv.",
+  "lips": "Vuthan teel ya vaseline mathiv.",
+  "dry_skin": "Shraan pati teel ya cream mathiv. Ziyaad aab chiv. Ma khujaaviv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv.",
+  "slip": "Vaar vaar pakiv ti jaan boot lagiv. Aaram kariv. Suzan aasi ti doctoras nish gatshiv. Doctoras nish gatshiv.",
+  "mood": "Gaashas manz pakiv ti kaansi seeth kath kariv. Pratth doh trih mint pakiv. Kaansi panni-sis seeth dil ki kath kariv. Zan haftan roazi ti doctoras nish gatshiv. 14416 peth ti hekiv phone karith.",
+  "shuh": "Shuh chu sheenas seeth yivan vaajin sakht sardi. Panun paan garam thaviv. Addur palav badlaaviv ti paan hokh thaviv. Ma khujaaviv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv.",
+  "vitamin_d": "Aftaabas manz behiv. Doctoras nish gatshiv. Sabzi, daal ti mewa khyiv.",
+  "winter": "Garam palav lagiv, garam khyon khyiv ti aab chiv. Panun paan garam thaviv. Addur palav badlaaviv ti paan hokh thaviv. Garam cheez chiv. Naaras ti bukhari nish door roziv.",
+  "water_winter": "Vandas manz ti vushnur aab chiv, tresh ma aasi tati ti.",
+  "pheran_day": "Pheran Day chu 21 December yivaan manaavni, yemi doh Chillai Kalan shuru gatshaan chu.",
+  "saffron": "Kong chu khaas paeth Pampore manz wopdaan. Posh chi October ti November manz tsatni yivaan.",
+  "wular": "Wular chu Bandipora nish. Yi chu baduv modur aab saran manz akh.",
+  "dal": "Dal chu Sirinagar manz. Yeti chi shikaar, houseboat ti aabas pyath baag.",
+  "chinar": "Booen chi Kasheeri hinz pehchaan. Harud manz chu panivath vozul gatshaan.",
+  "tulip": "Sirinagar ek tulip baag chu Asia hund saarivey khota boud tulip baag.",
+  "haakh_batta": "Haakh-batti chu pratth dohuk khyon, rozgaarich nishaani.",
+  "kandur": "Kandur chu Kasheeri hund naanwoi. Subhan chu girda, lavas ti tsochvor banaavaan.",
+  "wazwan_dishes": "Rogan josh, rista ti goshtaba chi wazwanik mashhoor khyon. Kam khyiv.",
+  "samovar": "Samovar chu traam baan, yeth manz chai vuhaan rozaan chi.",
+  "shikara": "Shikaar chi lokut naav, ti houseboat chu aabas pyath lakri hund ghar.",
+  "koshur_language": "Koshur chi sani maajyev. Takreeban satath lach lukh chi yi bolaan.",
+  "herath": "Herath chu Kashmiri Pandatan hund boud doh, February ya March manz.",
+  "isband": "Isband chu khushi hinz vizi zaalni yivaan. Amyuk dih ma khaaliv.",
+  "kashmir_lake": "Vanaan chi zi Kasheer aes akh boud sar. Aab drav ti lukh basyeyi.",
+  "less_snow": "Vuni vareyan manz chu kai lati sheen kam peyaan. Mosam chu badlaan.",
+  "frozen_pipes": "Yakh gomutis nalkas ma diyiv naar. Garam kapar valiv.",
+  "snow_work": "Sheen kadnas vizi lokut baar tuliv ti aaram kariv. Seenas dod gatshi ti 108 phone kariv.",
+  "gulmarg": "Gulmarg chu sheen ti skiing baapath mashhoor.",
+  "abilities": "Bi hekav sehtas ti vandas mutalik jawab dith, exercise karanaavith, ti khatras manz 108 yaad paavith.",
+  "offline": "Na, internet chu ne zaroori. Bi chus yethi device peth chalaan.",
+  "not_doctor": "Na, bi chus ne doctor. Davaa baapath doctoras nish gatshiv.",
+  "elder_care": "Bujan thaviv garam, davaa vaktas pyath diyiv, ti dalni nish bachaaviv. Panun paan garam thaviv. Garam cheez chiv. Davaa vaktas pyath khyiv, ti doctoras prichhnay ma traviv. Behosh gatshi ti 108 phone kariv.",
+  "child_care": "Shurin thaviv garam, kangri nish door, ti adur palav badlaaviv. Panun paan garam thaviv. Addur palav badlaaviv ti paan hokh thaviv. Naaras ti bukhari nish door roziv. Shah heneyn mushkil gatshi ti 108 phone kariv.",
+  "winter_walk": "Aftaab khasni pati pakiv. Garam palav ti jaan boot lagiv.",
+  "dog_bite": "Zakhm saabun ti aabas seeth chaliv. Az-ay haspataal gatshith rabies teeka karaviv. Doctoras nish gatshiv. Suzan aasi ti doctoras nish gatshiv. Saeet tap aasi ti doctoras nish gatshiv.",
+  "bleeding": "Saaf kapra seeth zakhm dabaavith thaviv. Khoon ne thami ti 108 phone kariv. Beemaar aaram saan thaviv, ti ziyaad ma pakanaaviv. Behosh gatshi ti 108 phone kariv.",
+  "fracture": "Phutmut hissa ma haraviv. 108 phone kariv. Beemaar aaram saan thaviv, ti ziyaad ma pakanaaviv. Asas manz kenh ma traviv. Behosh gatshi ti 108 phone kariv.",
+  "electric": "Gwoda bijli band kariv, pati 108 phone kariv. Shah heneyn mushkil gatshi ti 108 phone kariv. Behosh gatshi ti 108 phone kariv. Kunuy ma roziv. Kaansi seeth thaviv.",
+  "seizure": "Beemaar thurith thaviv, aasas manz kenh ma traviv. 108 phone kariv. Kunuy ma roziv. Kaansi seeth thaviv. Shah heneyn mushkil gatshi ti 108 phone kariv.",
+  "medicine": "Bi vanan ne davaa hund naav. Doctoras prichhiv. Panni marzi davaa ma khyiv.",
+  "tb": "Zyaad kaalas chaas roazi ti doctoras nish gatshiv. Jaanch chu muft.",
+  "infection": "Khoon jaanch chu zaroori. Doctoras nish gatshiv. Grakith aab chiv. Aaram kariv. Behosh gatshi ti 108 phone kariv.",
+  "cancer": "Jald doctoras nish gatshiv. Khoon jaanch karaviv.",
+  "piles": "Ziyaad aab chiv ti sabzi khyiv. Doctoras nish gatshiv. Pratth doh trih mint pakiv. Tal'mut ti martsi vaal khyon kam khyiv.",
+  "mouth_ulcer": "Garam noon-aab seeth kulli kariv. Tal'mut ti martsi vaal khyon kam khyiv. Zan haftan roazi ti doctoras nish gatshiv.",
+  "heat": "Thandis jaayi manz behiv ti aab chiv. Thuri thuri aab chiv. ORS ya noon-shakar aab chiv. Behosh gatshi ti 108 phone kariv.",
+  "shivering": "Garam jaayi manz yiyiv, kambal valiv ti garam chai chiv. Addur palav badlaaviv ti paan hokh thaviv. Garam cheez chiv. Behosh gatshi ti 108 phone kariv.",
+  "alcohol": "Sharaab traavun chu seeth jaan. Doctoras prichhiv. Kaansi panni-sis seeth dil ki kath kariv. 14416 peth ti hekiv phone karith.",
+  "weight_gain": "Thoda thoda, ghari ghari khyiv. Dwad ti thool khyiv. Sabzi, daal ti mewa khyiv.",
+  "baby_feeding": "Bachas doctoras nish az-ay niyiv. Panun paan garam thaviv. Shah heneyn mushkil gatshi ti 108 phone kariv.",
+  "numbness": "Akis taraphas ashud gatshi ti 108 phone kariv. Akis taraphas kamzoori ya kath karnas mushkil gatshi ti 108 phone kariv. Sugar ti BP check karaviv.",
+  "heartbeat": "Behith aaram kariv. Seenas dod gatshi ti 108 phone kariv. Behith vaar vaar shah nyiv. Shaamas chai kam chiv. Cigarette ma chiv. Shah heneyn mushkil gatshi ti 108 phone kariv.",
+  "unwell": "Toh kyah takleef chu? Mey vaniv. Kunuy ma roziv. Kaansi seeth thaviv. Shah heneyn mushkil gatshi ti 108 phone kariv.",
+  "low_sugar": "Yi chu sakh zaroori. Hosh aasi ti myuth diyiv. Theek ne gatshi ti 108 phone kariv. Behosh gatshi ti 108 phone kariv. Kunuy ma roziv. Kaansi seeth thaviv.",
+  "insect_bite": "Jaay saabun ti aabas seeth chaliv. Buth khasi ya shah yi ne ti 108 phone kariv. Ma khujaaviv. Suzan aasi ti doctoras nish gatshiv.",
+  "swelling": "Aaram kariv ti suzan jaay thod thaviv. Achanak aasi ti doctoras nish gatshiv. Aaram kariv. Shah heneyn mushkil gatshi ti 108 phone kariv.",
+  "trembling": "Behith aaram kariv ti kenh khyiv. Vaar vaar gatshi ti doctoras nish gatshiv. Shaamas chai kam chiv. Sugar ti BP check karaviv.",
+  "sore_throat": "Garam noon-aab seeth gargare kariv. Treyn dohan roazi ti doctoras nish gatshiv. Garam cheez chiv. Aaram kariv.",
+  "blocked_nose": "Garam aabuk bhaap nyiv. Shah yi ne ti doctoras nish gatshiv. Garam cheez chiv. Saeet tap aasi ti doctoras nish gatshiv. Shah heneyn mushkil gatshi ti 108 phone kariv.",
+  "sprain": "Jaayi aaram diyiv ti yakh thaviv. Pakith ne hekiv ti haspataal gatshiv. Suzan jaay thod thaviv. Beemaar aaram saan thaviv, ti ziyaad ma pakanaaviv. Suzan aasi ti doctoras nish gatshiv.",
+  "cramp": "Vaar vaar maalish kariv ti aab chiv. Aaram kariv. Suzan aasi ti doctoras nish gatshiv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv.",
+  "hiccups": "Vaar vaar thand aab chiv. Zi doh roazi ti doctoras nish gatshiv. Thuri thuri aab chiv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv.",
+  "burning_feet": "Khor thandis aabas seeth chaliv. Roz gatshi ti sugar check karaviv. Jaay saaf ti hokh thaviv. Sugar ti BP check karaviv. Agar dod ya takleef barqaraar roazi, doctoras nish gatshiv.",
+  "hot_weather": "Ziyaad aab chiv ti tez tapas manz ma neriv. Thandis jaayi manz behiv. Thuri thuri aab chiv. Behosh gatshi ti 108 phone kariv.",
+  "heart_health": "Noon ti teel kam khyiv, roz pakiv, ti BP check karaviv. Pratth doh trih mint pakiv. Cigarette ma chiv. Sugar ti BP check karaviv. Seenas dod gatshi ti 108 phone kariv.",
+  "sitting": "Ardi gantas pati vodani vathiv ti thoda pakiv. Pratth doh trih mint pakiv.",
+  "tea_empty": "Khaali yad chai ma chiv. Gwode kenh khyiv. Thoda thoda, ghari ghari khyiv. Ziyaad aab chiv.",
+  "concentration": "Puur nindir kariv ti phone door thaviv. Puur nindir kariv. Pratth doh trih mint pakiv.",
+  "screen": "Achan aaram diyiv. Shongnas brontth phone band kariv. Vyeh mint pati duur vuchiv ti achan aaram diyiv. Puur nindir kariv.",
+  "heart_winter": "Turi manz garam roziv. Seenas dod gatshi ti 108 phone kariv. Panun paan garam thaviv. Gob cheez ma tuliv. Davaa vaktas pyath khyiv, ti doctoras prichhnay ma traviv. Shah heneyn mushkil gatshi ti 108 phone kariv.",
+  "frostbite": "Garam jaayi manz yiyiv ti vushnur aab seeth garam kariv. Ma mathiv. Addur palav badlaaviv ti paan hokh thaviv. Panun paan garam thaviv. Naaras ti bukhari nish door roziv. Behosh gatshi ti 108 phone kariv.",
+  "fact": "Chillai Kalan chu vandik saarivey khota sakht tsatjih doh.",
+  "neck_pain": "Gardan vaar vaar phiraaviv ti garam kapri seeth shek diyiv. Dod sakh aasi ti doctoras nish gatshiv.",
+  "stiff_cold": "Athi ti khor garam thaviv, dastaani ti mozi lagiv ti vaar vaar harkat kariv. Rang nyul ya safed gatshi ti doctoras nish gatshiv.",
+  "good_morning": "Subhuk salaam! Az kithe chu tabiyat? Garam aab chiv ti garam palav laagiv.",
+  "good_night": "Shab bakhair! Garam roziv ti aaram saan shongiv. Kaanger bistras manz ma niyiv.",
+  "feeling_good": "Vaaryah jaan! Yi boozith gayi khushi. Garam roziv ti panun khayaal thaaviv.",
+  "goodbye": "Khuda hafiz! Panun khayaal thaaviv ti garam roziv.",
+  "blood_seen": "Az haaviv doctoras. Khoon ziyaad aasi ti akh hath ti aeth numbras phone kariv."
+ },
+ "unknown": {
+  "hi": "Yeh Kashmiri sawaal main samajh nahi paaya. Takleef sakht ho to 108 par call karein. Chhote lafzon mein poochiye, jaise \"me chu kalas dod\" ya \"kangri kyah chi\".",
+  "speech": "यह कश्मीरी सवाल मैं समझ नहीं पाया। तकलीफ़ सख़्त हो तो 108 पर कॉल कीजिए। छोटे लफ़्ज़ों में पूछिए।",
+  "en": "I did not understand that Kashmiri question. If it is serious, call 108. Try short words, such as \"me chu kalas dod\" or \"kangri kyah chi\"."
+ },
+ "ordinary": "the they them this that there then than with what when where which will would can could hai hain nahi nahin kya kyun kab mein mera meri mujhe aap tum hum kar karo karna kare karein raha rahi tha thi aur bhi par lekin accha acha theek thik khana khane peene pani chai doodh dard sir sar pet gala char chat chai chal chalo dil din raat subah sham garam thand sardi bahut thoda kaise kaisa kitna cause care case chest child cold come made make more most some same time take help have head hair kal kam kaam bar baar sab yeh woh uska iska apna chillai chilai chilla kalan khurd bachha talh khane khata khati khate hota hoti hote hoon seb kela anda fayda fayde faida nuksan nuksaan chahiye karte karta karti karni karun kuch koi sakta sakti lagta lagti raat rahta rehta kaun kaunsa kitne dudh namak sehat walk sleep feel pain water salt fruit skin phone screen daily night morning body chhaon bachaav chew thick khayal achaar zaroor choosein kaate"
+}

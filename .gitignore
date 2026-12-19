@@ -1,10 +1,11 @@
-/.claude
-/CLAUDE.md
-/files.zip
-/watan-sehat-PRD.md
-backend/.env
-frontend/.env
-node_modules/
 __pycache__/
 *.pyc
 .DS_Store
+.claude/
+CLAUDE.md
+.env
+# large or private: downloaded models and people's voice recordings
+models/
+recordings/
+# the start screen tune is not ours to share
+assistant/data/music_intro.wav

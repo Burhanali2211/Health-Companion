@@ -1,0 +1,2369 @@
+{
+ "emergency": [
+  {
+   "id": "dog_bite",
+   "match": [
+    [
+     [
+      "kutta",
+      "kutte",
+      "kutton",
+      "कुत्ता",
+      "कुत्ते",
+      "dog",
+      "billi",
+      "बिल्ली",
+      "cat",
+      "bandar",
+      "monkey",
+      "बंदर"
+     ],
+     [
+      "kaat",
+      "काट",
+      "bite",
+      "bit",
+      "bitten"
+     ]
+    ],
+    [
+     [
+      "dog bite",
+      "cat bite",
+      "monkey bite"
+     ]
+    ]
+   ],
+   "hi": "Zakhm ko turant sabun aur behte paani se 15 minute dhoyein, us par mirch ya kuch aur na lagayein. Aaj hi aspatal ja kar rabies ka teeka lagwayein.",
+   "speech": "ज़ख्म को तुरंत साबुन और बहते पानी से पंद्रह मिनट धोएं, उस पर मिर्च या कुछ और न लगाएं। आज ही अस्पताल जाकर रेबीज़ का टीका लगवाएं।",
+   "en": "Wash the bite with soap and running water for 15 minutes and put nothing on it. Go to a hospital today for the rabies vaccine."
+  },
+  {
+   "id": "bleeding",
+   "match": [
+    [
+     "khoon beh",
+     "खून बह",
+     "khoon nikal raha",
+     "खून निकल रहा",
+     "deep cut",
+     "gehra zakhm",
+     "गहरा ज़ख्म",
+     "गहरा जख्म",
+     "heavy bleeding",
+     "bleeding a lot"
+    ]
+   ],
+   "hi": "Saaf kapde se zakhm ko zor se dabaye rakhein aur haath na hatayein. Khoon na ruke ya zakhm gehra ho to turant 108 par call karein.",
+   "speech": "साफ कपड़े से ज़ख्म को ज़ोर से दबाए रखें और हाथ न हटाएं। खून न रुके या ज़ख्म गहरा हो तो तुरंत एक सौ आठ पर कॉल करें।",
+   "en": "Press hard on the wound with a clean cloth and keep pressing. If it does not stop or the cut is deep, call 108 at once."
+  },
+  {
+   "id": "fracture",
+   "match": [
+    [
+     "fracture",
+     "फ्रैक्चर",
+     "haddi toot",
+     "हड्डी टूट",
+     "bone toot",
+     "bone broke",
+     "broken bone",
+     "broke my arm",
+     "broke my leg"
+    ]
+   ],
+   "hi": "Toote hisse ko hilne na dein aur seedha karne ki koshish na karein. Sahara de kar turant aspatal le jayein ya 108 par call karein. Gardan ya kamar par chot ho to mareez ko na uthayein.",
+   "speech": "टूटे हिस्से को हिलने न दें और सीधा करने की कोशिश न करें। सहारा देकर तुरंत अस्पताल ले जाएं या एक सौ आठ पर कॉल करें। गर्दन या कमर पर चोट हो तो मरीज़ को न उठाएं।",
+   "en": "Keep the injured part still and do not try to straighten it. Support it and go to hospital or call 108. Do not move someone with a neck or back injury."
+  },
+  {
+   "id": "electric",
+   "match": [
+    [
+     "current lag",
+     "करंट लग",
+     "electric shock",
+     "bijli ka jhatka",
+     "बिजली का झटका",
+     "got a shock"
+    ]
+   ],
+   "hi": "Pehle bijli band karein, chalu current mein mareez ko haath se na chhuein. Phir 108 par call karein, chahe mareez theek lage.",
+   "speech": "पहले बिजली बंद करें, चालू करंट में मरीज़ को हाथ से न छुएं। फिर एक सौ आठ पर कॉल करें, चाहे मरीज़ ठीक लगे।",
+   "en": "Switch off the power first and do not touch the person while current is on. Then call 108, even if they seem fine."
+  },
+  {
+   "id": "seizure",
+   "match": [
+    [
+     "mirgi",
+     "मिर्गी",
+     "fit aa gaya",
+     "fit aaya",
+     "fits",
+     "seizure",
+     "daura pad",
+     "दौरा पड़",
+     "convulsion"
+    ]
+   ],
+   "hi": "Aas paas se sakht cheezein hata dein, mareez ko karwat par litayein, muh mein kuch na daalein aur zabardasti na pakdein. Daura 5 minute se lamba ho ya pehli baar ho to 108 par call karein.",
+   "speech": "आस पास से सख्त चीज़ें हटा दें, मरीज़ को करवट पर लिटाएं, मुंह में कुछ न डालें और ज़बरदस्ती न पकड़ें। दौरा पांच मिनट से लंबा हो या पहली बार हो तो एक सौ आठ पर कॉल करें।",
+   "en": "Move hard things away, turn the person on their side, put nothing in the mouth and do not hold them down. Call 108 if it lasts over 5 minutes or is the first one."
+  },
+  {
+   "id": "gas",
+   "match": [
+    [
+     [
+      "gas",
+      "गैस"
+     ],
+     [
+      "leak",
+      "लीक",
+      "cylinder leak",
+      "boo",
+      "बदबू",
+      "badbu",
+      "badboo",
+      "smell"
+     ]
+    ],
+    [
+     [
+      "kangri",
+      "कांगड़ी",
+      "कांगरी",
+      "bukhari",
+      "बुखारी",
+      "heater",
+      "हीटर"
+     ],
+     [
+      "dhuan",
+      "dhuen",
+      "धुआं",
+      "धुएं",
+      "धुआँ",
+      "gas",
+      "गैस",
+      "smoke"
+     ]
+    ]
+   ],
+   "hi": "Yeh khatarnaak hai. Turant sab ko bahar khuli hawa mein le jaayein, darwaze khidkiyan kholein, aag aur bijli ke switch na chhedein. Chakkar, ulti ya behoshi ho to 108 par call karein.",
+   "speech": "यह खतरनाक है। तुरंत सब को बाहर खुली हवा में ले जाएं, दरवाज़े खिड़कियां खोलें, आग और बिजली के स्विच न छेड़ें। चक्कर, उल्टी या बेहोशी हो तो एक सौ आठ पर कॉल करें।",
+   "en": "This is dangerous. Get everyone into fresh air, open doors and windows, and touch no flame or switch. Call 108 for dizziness, vomiting or fainting."
+  },
+  {
+   "id": "breathing",
+   "match": [
+    [
+     [
+      "saans",
+      "sans",
+      "सांस",
+      "breath",
+      "breathe",
+      "breathing"
+     ],
+     [
+      "nahi",
+      "nahin",
+      "नहीं",
+      "dikkat",
+      "दिक्कत",
+      "takleef",
+      "तकलीफ",
+      "cannot",
+      "can t",
+      "difficulty",
+      "trouble",
+      "hard",
+      "phool",
+      "फूल",
+      "ruk",
+      "रुक"
+     ]
+    ],
+    [
+     [
+      "dam ghut",
+      "दम घुट",
+      "choking"
+     ]
+    ]
+   ],
+   "hi": "Yeh emergency ho sakti hai. Abhi 108 par call karein ya kisi ko bulayein. Seedha baithein aur kapde dheele karein.",
+   "speech": "यह इमरजेंसी हो सकती है। अभी एक सौ आठ पर कॉल करें या किसी को बुलाएं। सीधा बैठें और कपड़े ढीले करें।",
+   "en": "This may be an emergency. Call 108 now or get someone to help. Sit upright and loosen tight clothing."
+  },
+  {
+   "id": "chest",
+   "match": [
+    [
+     [
+      "seene",
+      "seena",
+      "chaati",
+      "chati",
+      "सीने",
+      "सीना",
+      "छाती",
+      "chest"
+     ],
+     [
+      "dard",
+      "दर्द",
+      "dabaav",
+      "दबाव",
+      "pain",
+      "pressure",
+      "tightness",
+      "hurt",
+      "hurts",
+      "jakdan",
+      "जकड़न",
+      "bhaari",
+      "भारी"
+     ]
+    ],
+    [
+     [
+      "heart attack",
+      "दिल का दौरा",
+      "हार्ट अटैक",
+      "dil ka daura"
+     ]
+    ]
+   ],
+   "hi": "Seene ka dard serious ho sakta hai. Abhi 108 par call karein. Aaram se baithein aur akele na rahein.",
+   "speech": "सीने का दर्द गंभीर हो सकता है। अभी एक सौ आठ पर कॉल करें। आराम से बैठें और अकेले न रहें।",
+   "en": "Chest pain can be serious. Call 108 now. Sit and rest, and do not stay alone."
+  },
+  {
+   "id": "collapse",
+   "match": [
+    [
+     [
+      "behosh",
+      "बेहोश",
+      "unconscious",
+      "fainted",
+      "not waking",
+      "seizure",
+      "daura pad",
+      "दौरा पड़",
+      "stroke",
+      "lakwa",
+      "लकवा"
+     ]
+    ],
+    [
+     [
+      "khoon",
+      "खून",
+      "bleeding",
+      "blood"
+     ],
+     [
+      "ruk nahi",
+      "रुक नहीं",
+      "bahut",
+      "बहुत",
+      "heavy",
+      "not stopping",
+      "won t stop"
+     ]
+    ]
+   ],
+   "hi": "Yeh emergency hai. Turant 108 par call karein. Mareez ko akela na chhodein. Khoon beh raha ho to saaf kapde se zor se dabayein.",
+   "speech": "यह इमरजेंसी है। तुरंत एक सौ आठ पर कॉल करें। मरीज़ को अकेला न छोड़ें। खून बह रहा हो तो साफ कपड़े से ज़ोर से दबाएं।",
+   "en": "This is an emergency. Call 108 at once. Do not leave the person alone. Press hard on any bleeding with a clean cloth."
+  },
+  {
+   "id": "selfharm",
+   "match": [
+    [
+     [
+      "khudkushi",
+      "खुदकुशी",
+      "आत्महत्या",
+      "suicide",
+      "kill myself",
+      "marna chahta",
+      "marna chahti",
+      "मरना चाहता",
+      "मरना चाहती",
+      "jeena nahi",
+      "जीना नहीं",
+      "end my life",
+      "hurt myself",
+      "jeene ka man",
+      "जीने का मन नहीं",
+      "want to die",
+      "mar jaana chahta",
+      "मर जाना चाहता",
+      "मर जाना चाहती",
+      "jeene ka mann",
+      "jine ka man",
+      "jine ka mann",
+      "jeene ki ichha nahi",
+      "don t want to live",
+      "dont want to live",
+      "जीने का दिल नहीं"
+     ]
+    ]
+   ],
+   "hi": "Mujhe aapki fikr hai. Aap akele nahi hain. Abhi kisi apne ko apne paas bulayein aur 14416 par Tele MANAS se baat karein. Khatra ho to 108 par call karein.",
+   "speech": "मुझे आपकी फ़िक्र है। आप अकेले नहीं हैं। अभी किसी अपने को अपने पास बुलाएं और एक चार चार एक छह पर टेली मानस से बात करें। खतरा हो तो एक सौ आठ पर कॉल करें।",
+   "en": "I am worried about you, and you are not alone. Ask someone you trust to be with you now, and call Tele MANAS on 14416. If you are in danger, call 108."
+  },
+  {
+   "id": "poison_bite",
+   "match": [
+    [
+     [
+      "saanp",
+      "sanp",
+      "सांप",
+      "snake"
+     ],
+     [
+      "kaat",
+      "काट",
+      "bite",
+      "bit",
+      "bitten"
+     ]
+    ],
+    [
+     [
+      "zeher kha",
+      "zahar kha",
+      "ज़हर खा",
+      "जहर पी",
+      "ज़हर पी",
+      "poisoned",
+      "swallowed poison",
+      "drank poison",
+      "zehar kha",
+      "zeher pi",
+      "zehar pi",
+      "phenyl pi",
+      "kerosene pi",
+      "mitti ka tel pi",
+      "tezaab pi",
+      "ज़हर खाया",
+      "फिनाइल पी"
+     ]
+    ]
+   ],
+   "hi": "Yeh emergency hai. Turant 108 par call karein aur aspataal le jayein. Mareez ko shaant rakhein. Ulti karwane ki koshish na karein, aur kaate hue hisse ko na kaatein na choosein.",
+   "speech": "यह इमरजेंसी है। तुरंत एक सौ आठ पर कॉल करें और अस्पताल ले जाएं। मरीज़ को शांत रखें। उल्टी करवाने की कोशिश न करें, और कटे हुए हिस्से को न काटें न चूसें।",
+   "en": "This is an emergency. Call 108 and get to a hospital now. Keep the person still and calm. Do not make them vomit, and do not cut or suck a bite."
+  },
+  {
+   "id": "low_sugar",
+   "match": [
+    [
+     [
+      "sugar",
+      "शुगर"
+     ],
+     [
+      "kam ho",
+      "कम हो",
+      "gir gayi",
+      "गिर गई",
+      "low"
+     ]
+    ],
+    [
+     [
+      "low sugar",
+      "low blood sugar"
+     ]
+    ]
+   ],
+   "hi": "Agar hosh mein hain to turant cheeni, glucose ya meetha juice dein. Pandrah minute mein theek na ho to 108 par call karein, behosh ho to muh mein kuch na daalein.",
+   "speech": "अगर होश में हैं तो तुरंत चीनी, ग्लूकोज़ या मीठा जूस दें। पंद्रह मिनट में ठीक न हों तो 108 पर कॉल करें, बेहोश हों तो मुंह में कुछ न डालें।",
+   "en": "If awake, take sugar, glucose or sweet juice at once. Call 108 if not better in 15 minutes, and put nothing in the mouth of someone unconscious."
+  },
+  {
+   "id": "insect_bite",
+   "match": [
+    [
+     [
+      "keede",
+      "keeda",
+      "कीड़े",
+      "कीड़ा",
+      "makkhi",
+      "madhumakhi",
+      "bhond",
+      "insect",
+      "bee",
+      "wasp"
+     ],
+     [
+      "kaat",
+      "काट",
+      "dank",
+      "डंक",
+      "bite",
+      "bit",
+      "sting",
+      "stung"
+     ]
+    ],
+    [
+     [
+      "insect bite",
+      "bee sting",
+      "wasp sting"
+     ]
+    ]
+   ],
+   "hi": "Jagah ko sabun paani se dhoyein aur thandi patti rakhein, khujayein nahi. Chehra ya gala sooje, ya saans mein dikkat ho to turant 108 par call karein.",
+   "speech": "जगह को साबुन पानी से धोएं और ठंडी पट्टी रखें, खुजाएं नहीं। चेहरा या गला सूजे, या सांस में दिक्कत हो तो तुरंत 108 पर कॉल करें।",
+   "en": "Wash the spot with soap and water and put a cold cloth on it, without scratching. Call 108 at once if the face or throat swells or breathing is hard."
+  }
+ ],
+ "common": [
+  {
+   "id": "blood_seen",
+   "match": [
+    [
+     "blood",
+     "bleeding",
+     "khoon",
+     "खून",
+     "ख़ून"
+    ],
+    [
+     "stool",
+     "potty",
+     "toilet",
+     "motion",
+     "vomit",
+     "vomiting",
+     "ulti",
+     "urine",
+     "peshab",
+     "cough",
+     "coughing",
+     "khansi",
+     "latrine",
+     "मल",
+     "उल्टी",
+     "पेशाब",
+     "खांसी",
+     "स्टूल"
+    ]
+   ],
+   "hi": "Aaj hi doctor ko dikhayein. Khoon zyada ho, chakkar aaye ya bahut kamzori lage to 108 par call karein.",
+   "speech": "आज ही डॉक्टर को दिखाएं। खून ज़्यादा हो, चक्कर आए या बहुत कमज़ोरी लगे तो एक सौ आठ पर कॉल करें।",
+   "en": "Please see a doctor today. If there is a lot of blood, or you feel faint or very weak, call 108."
+  },
+  {
+   "id": "neck_pain",
+   "match": [
+    [
+     "gardan",
+     "गर्दन",
+     "neck",
+     "गरदन"
+    ],
+    [
+     "dard",
+     "दर्द",
+     "pain",
+     "hurts",
+     "akad",
+     "अकड़",
+     "stiff",
+     "dukh"
+    ]
+   ],
+   "hi": "Gardan ko dheere dheere ghumayein, garam kapde se sek dein aur phone neeche jhuk kar der tak na dekhein. Dard tez ho, haathon mein jhunjhunahat ho ya bukhar ke saath akde to doctor ke paas jayein.",
+   "speech": "गर्दन को धीरे धीरे घुमाएं, गर्म कपड़े से सेंक दें और फ़ोन नीचे झुक कर देर तक न देखें। दर्द तेज़ हो, हाथों में झुनझुनाहट हो या बुखार के साथ अकड़े तो डॉक्टर के पास जाएं।",
+   "en": "Move your neck gently, use a warm compress and do not bend over your phone for long. See a doctor if the pain is severe, your hands tingle, or it is stiff with fever."
+  },
+  {
+   "id": "stiff_cold",
+   "match": [
+    [
+     "haath",
+     "hath",
+     "pair",
+     "paon",
+     "ungli",
+     "ungliyan",
+     "हाथ",
+     "पैर",
+     "उंगलियां",
+     "hands",
+     "feet",
+     "fingers"
+    ],
+    [
+     "akad",
+     "अकड़",
+     "thande",
+     "thandi",
+     "thanday",
+     "ठंडे",
+     "stiff",
+     "cold",
+     "sunn ho jaate"
+    ]
+   ],
+   "hi": "Haath pair garam rakhein, dastaane aur mote moze pehnein aur thodi thodi der mein hilate rahein. Rang neela ya safed pade to doctor ke paas jayein.",
+   "speech": "हाथ पैर गर्म रखें, दस्ताने और मोटे मोज़े पहनें और थोड़ी थोड़ी देर में हिलाते रहें। रंग नीला या सफ़ेद पड़े तो डॉक्टर के पास जाएं।",
+   "en": "Keep hands and feet warm with gloves and thick socks and move them often. See a doctor if they turn blue or white."
+  },
+  {
+   "id": "swelling",
+   "match": [
+    [
+     "sujan",
+     "soojan",
+     "sooj",
+     "सूजन",
+     "सूज",
+     "swelling",
+     "swollen"
+    ]
+   ],
+   "hi": "Aaram karein aur sujan wali jagah ko thoda ooncha rakhein. Sujan achanak ho, ek hi pair mein dard aur garmahat ho, ya saans phoole to turant doctor ke paas jayein.",
+   "speech": "आराम करें और सूजन वाली जगह को थोड़ा ऊंचा रखें। सूजन अचानक हो, एक ही पैर में दर्द और गरमाहट हो, या सांस फूले तो तुरंत डॉक्टर के पास जाएं।",
+   "en": "Rest and keep the swollen part raised. See a doctor urgently if it came on suddenly, one leg is painful and warm, or you are short of breath."
+  },
+  {
+   "id": "trembling",
+   "match": [
+    [
+     "kaanp",
+     "kaanpte",
+     "kaanpta",
+     "kaanpti",
+     "कांप",
+     "कांपते",
+     "trembling",
+     "shaking hands",
+     "hands shake",
+     "hands are shaking"
+    ]
+   ],
+   "hi": "Aaram se baithein, kuch khaayein aur chai coffee kam lein. Kaanpna baar baar ho ya badhta jaye to doctor se jaanch karwayein.",
+   "speech": "आराम से बैठें, कुछ खाएं और चाय कॉफ़ी कम लें। कांपना बार बार हो या बढ़ता जाए तो डॉक्टर से जांच करवाएं।",
+   "en": "Sit calmly, eat something and have less tea and coffee. If the shaking keeps coming back or gets worse, get checked by a doctor."
+  },
+  {
+   "id": "sore_throat",
+   "match": [
+    [
+     "gale me dard",
+     "gale mein dard",
+     "gala dard",
+     "गले में दर्द",
+     "sore throat",
+     "throat pain",
+     "throat hurts"
+    ]
+   ],
+   "hi": "Gungune namak wale paani se gargle karein aur garam cheezein piyein. Nigalna mushkil ho, tez bukhar ho ya teen din se zyada rahe to doctor ko dikhayein.",
+   "speech": "गुनगुने नमक वाले पानी से गरारे करें और गर्म चीज़ें पिएं। निगलना मुश्किल हो, तेज़ बुखार हो या तीन दिन से ज़्यादा रहे तो डॉक्टर को दिखाएं।",
+   "en": "Gargle with warm salt water and take warm drinks. See a doctor if swallowing is hard, the fever is high, or it lasts more than three days."
+  },
+  {
+   "id": "blocked_nose",
+   "match": [
+    [
+     "naak band",
+     "nose band",
+     "नाक बंद",
+     "blocked nose",
+     "stuffy nose"
+    ]
+   ],
+   "hi": "Garam paani ki bhaap lein, dhyan se, aur garam cheezein piyein. Das din se zyada rahe, tez bukhar ho ya saans mein dikkat ho to doctor ke paas jayein.",
+   "speech": "गर्म पानी की भाप लें, ध्यान से, और गर्म चीज़ें पिएं। दस दिन से ज़्यादा रहे, तेज़ बुखार हो या सांस में दिक्कत हो तो डॉक्टर के पास जाएं।",
+   "en": "Breathe in steam carefully and take warm drinks. See a doctor if it lasts more than ten days, the fever is high, or breathing is hard."
+  },
+  {
+   "id": "sprain",
+   "match": [
+    [
+     "moch",
+     "मोच",
+     "sprain",
+     "sprained",
+     "twisted my ankle"
+    ]
+   ],
+   "hi": "Us hisse ko aaram dein, kapde mein barf lapet kar lagayein aur ooncha rakhein. Chal na sakein, bahut sujan ho ya haddi tedhi lage to aspatal jayein.",
+   "speech": "उस हिस्से को आराम दें, कपड़े में बर्फ़ लपेटकर लगाएं और ऊंचा रखें। चल न सकें, बहुत सूजन हो या हड्डी टेढ़ी लगे तो अस्पताल जाएं।",
+   "en": "Rest it, hold ice wrapped in cloth on it and keep it raised. Go to hospital if you cannot walk, it swells badly, or the bone looks bent."
+  },
+  {
+   "id": "cramp",
+   "match": [
+    [
+     "nas chadh",
+     "nas chad",
+     "नस चढ़",
+     "cramp",
+     "cramps in leg",
+     "leg cramp"
+    ]
+   ],
+   "hi": "Us muscle ko dheere se seedha khinchein aur halki maalish karein, aur din bhar paani piyein. Baar baar ho ya pair sooj jaye to doctor ko dikhayein.",
+   "speech": "उस मांसपेशी को धीरे से सीधा खींचें और हल्की मालिश करें, और दिन भर पानी पिएं। बार बार हो या पैर सूज जाए तो डॉक्टर को दिखाएं।",
+   "en": "Gently stretch and rub the muscle, and drink water through the day. See a doctor if it keeps happening or the leg swells."
+  },
+  {
+   "id": "hiccups",
+   "match": [
+    [
+     "hichki",
+     "हिचकी",
+     "hiccup",
+     "hiccups"
+    ]
+   ],
+   "hi": "Dheere dheere thanda paani piyein aur kuch second saans rok kar chhodein. Hichki do din se zyada rahe to doctor ko dikhayein.",
+   "speech": "धीरे धीरे ठंडा पानी पिएं और कुछ सेकंड सांस रोककर छोड़ें। हिचकी दो दिन से ज़्यादा रहे तो डॉक्टर को दिखाएं।",
+   "en": "Sip cold water slowly and hold your breath for a few seconds. See a doctor if hiccups last more than two days.",
+   "unless": [
+    "why"
+   ]
+  },
+  {
+   "id": "burning_feet",
+   "match": [
+    [
+     "pair",
+     "pairon",
+     "paon",
+     "पैर",
+     "पैरों",
+     "feet",
+     "foot"
+    ],
+    [
+     "jalan",
+     "जलन",
+     "burning"
+    ]
+   ],
+   "hi": "Pairon ko saade thande paani se dhoyein aur khule joote pehnein. Aisa aksar ho ya sunn bhi ho to sugar aur khoon ki jaanch karwayein.",
+   "speech": "पैरों को सादे ठंडे पानी से धोएं और खुले जूते पहनें। ऐसा अक्सर हो या सुन्न भी हो तो शुगर और खून की जांच करवाएं।",
+   "en": "Wash your feet in cool water and wear open, comfortable shoes. If it happens often or they go numb, get your sugar and blood checked."
+  },
+  {
+   "id": "hot_weather",
+   "match": [
+    [
+     "garmi",
+     "garmiyon",
+     "गर्मी",
+     "गर्मियों",
+     "summer",
+     "hot weather"
+    ]
+   ],
+   "hi": "Thoda thoda karke paani, lassi, nimbu paani ya tarbooz lein aur tez dhoop se bachein. Chakkar aaye ya peshab bahut kam ho to chhaon mein jaakar doctor se milein.",
+   "speech": "थोड़ा थोड़ा करके पानी, लस्सी, नींबू पानी या तरबूज़ लें और तेज़ धूप से बचें। चक्कर आए या पेशाब बहुत कम हो तो छांव में जाकर डॉक्टर से मिलें।",
+   "en": "Sip water, buttermilk or lemon water often, eat juicy fruit and avoid strong sun. If you feel dizzy or pass very little urine, get into shade and see a doctor."
+  },
+  {
+   "id": "unwell",
+   "match": [
+    [
+     "tabiyat kharab",
+     "tabiyat theek nahi",
+     "तबीयत खराब",
+     "तबीयत ठीक नहीं",
+     "feeling unwell",
+     "not feeling well",
+     "feel sick",
+     "bimar hu",
+     "बीमार हूं"
+    ]
+   ],
+   "hi": "Aapko kya takleef hai, jaise bukhar, dard, khansi ya chakkar? Bata dijiye. Saans ya seene ki takleef ho to turant 108 par call karein.",
+   "speech": "आपको क्या तकलीफ है, जैसे बुखार, दर्द, खांसी या चक्कर? बता दीजिए। सांस या सीने की तकलीफ हो तो तुरंत एक सौ आठ पर कॉल करें।",
+   "en": "What is troubling you: fever, pain, cough or dizziness? Tell me. Call 108 at once for breathing or chest trouble."
+  },
+  {
+   "id": "heartbeat",
+   "match": [
+    [
+     "dhadak",
+     "धड़क",
+     "dhadkan",
+     "धड़कन",
+     "palpitation",
+     "palpitations",
+     "heart beating fast",
+     "dhadakta",
+     "dhadakti",
+     "dhadak raha",
+     "धड़कता",
+     "धड़क रहा"
+    ]
+   ],
+   "hi": "Baith kar aaram karein aur dheere saans lein, chai aur cigarette kam karein. Seene mein dard, behoshi ya saans phoole to turant 108 par call karein. Baar baar ho to doctor ko dikhayein.",
+   "speech": "बैठ कर आराम करें और धीरे सांस लें, चाय और सिगरेट कम करें। सीने में दर्द, बेहोशी या सांस फूले तो तुरंत एक सौ आठ पर कॉल करें। बार बार हो तो डॉक्टर को दिखाएं।",
+   "en": "Sit, rest and breathe slowly, and cut down on tea and smoking. Call 108 for chest pain, fainting or breathlessness. See a doctor if it keeps happening."
+  },
+  {
+   "id": "numbness",
+   "match": [
+    [
+     "sunn ho",
+     "सुन्न",
+     "numb",
+     "numbness",
+     "jhunjhuni",
+     "झुनझुनी"
+    ]
+   ],
+   "hi": "Achanak ek taraf sunn ho, chehra tedha ho ya bolne mein dikkat ho to turant 108 par call karein. Baar baar sunn hota ho to doctor se sugar aur vitamin ki jaanch karwayein.",
+   "speech": "अचानक एक तरफ सुन्न हो, चेहरा टेढ़ा हो या बोलने में दिक्कत हो तो तुरंत एक सौ आठ पर कॉल करें। बार बार सुन्न होता हो तो डॉक्टर से शुगर और विटामिन की जांच करवाएं।",
+   "en": "Call 108 at once for sudden numbness on one side, a drooping face or trouble speaking. If it keeps happening, ask a doctor to check sugar and vitamins."
+  },
+  {
+   "id": "baby_feeding",
+   "match": [
+    [
+     "bacha",
+     "bachcha",
+     "baby",
+     "बच्चा",
+     "shishu"
+    ],
+    [
+     "doodh nahi",
+     "दूध नहीं",
+     "not feeding",
+     "not drinking",
+     "kuch nahi kha",
+     "कुछ नहीं खा"
+    ]
+   ],
+   "hi": "Chhote bachche ka doodh na peena gambhir ho sakta hai. Aaj hi doctor ke paas le jayein. Saans tez ho, bachcha sust ho ya jagne mein dikkat ho to turant 108 par call karein.",
+   "speech": "छोटे बच्चे का दूध न पीना गंभीर हो सकता है। आज ही डॉक्टर के पास ले जाएं। सांस तेज़ हो, बच्चा सुस्त हो या जागने में दिक्कत हो तो तुरंत एक सौ आठ पर कॉल करें।",
+   "en": "A baby not feeding can be serious. See a doctor today. Call 108 at once for fast breathing, floppiness or difficulty waking."
+  },
+  {
+   "id": "medicine",
+   "match": [
+    [
+     "paracetamol",
+     "पैरासिटामोल",
+     "antibiotic",
+     "एंटीबायोटिक",
+     "dose",
+     "khuraak",
+     "खुराक",
+     "which medicine",
+     "what medicine",
+     "konsi dawa",
+     "konsi dawai",
+     "kaunsi dawa",
+     "kaunsi dawai",
+     "कौन सी दवा",
+     "कौनसी दवा",
+     "dawai batao",
+     "dawa batao",
+     "दवा बताओ",
+     "painkiller"
+    ]
+   ],
+   "hi": "Main dawa ka naam ya khuraak nahi batata. Doctor ya sarkari aspatal ke dawa wale se poochiye, aur apne aap antibiotic na lein.",
+   "speech": "मैं दवा का नाम या खुराक नहीं बताता। डॉक्टर या सरकारी अस्पताल के दवा वाले से पूछिए, और अपने आप एंटीबायोटिक न लें।",
+   "en": "I do not name medicines or doses. Ask a doctor or pharmacist, and do not take antibiotics on your own."
+  },
+  {
+   "id": "tb",
+   "match": [
+    [
+     "tb",
+     "टीबी",
+     "tuberculosis",
+     "टी बी"
+    ]
+   ],
+   "hi": "Do hafte se zyada khansi, shaam ko bukhar, raat ko pasina ya wazan ghatna TB ki nishani ho sakti hai. Sarkari aspatal mein jaanch aur ilaaj muft hai.",
+   "speech": "दो हफ्ते से ज़्यादा खांसी, शाम को बुखार, रात को पसीना या वज़न घटना टीबी की निशानी हो सकती है। सरकारी अस्पताल में जांच और इलाज मुफ्त है।",
+   "en": "A cough for over two weeks, evening fever, night sweats or weight loss can mean TB. Testing and treatment are free at government hospitals."
+  },
+  {
+   "id": "infection",
+   "match": [
+    [
+     "typhoid",
+     "टाइफाइड",
+     "dengue",
+     "डेंगू",
+     "malaria",
+     "मलेरिया"
+    ]
+   ],
+   "hi": "Yeh bukhar wali bimari khoon ki jaanch se pata chalti hai, isliye doctor ko dikhayein. Ubla paani piyein aur aaram karein. Bahut kamzori, khoon aana ya behoshi ho to 108 par call karein.",
+   "speech": "यह बुखार वाली बीमारी खून की जांच से पता चलती है, इसलिए डॉक्टर को दिखाएं। उबला पानी पिएं और आराम करें। बहुत कमज़ोरी, खून आना या बेहोशी हो तो एक सौ आठ पर कॉल करें।",
+   "en": "These fevers need a blood test, so see a doctor. Drink boiled water and rest. Call 108 for bleeding, fainting or great weakness."
+  },
+  {
+   "id": "cancer",
+   "match": [
+    [
+     "cancer",
+     "कैंसर",
+     "kainsar"
+    ]
+   ],
+   "hi": "Koi nayi gaanth, bina wajah wazan ghatna, khoon aana ya zakhm jo na bhare, to jaldi doctor ko dikhayein. Jaldi pata chalne par ilaaj behtar hota hai.",
+   "speech": "कोई नई गांठ, बिना वजह वज़न घटना, खून आना या ज़ख्म जो न भरे, तो जल्दी डॉक्टर को दिखाएं। जल्दी पता चलने पर इलाज बेहतर होता है।",
+   "en": "See a doctor soon for a new lump, unexplained weight loss, bleeding or a sore that will not heal. Finding it early helps treatment."
+  },
+  {
+   "id": "piles",
+   "match": [
+    [
+     "piles",
+     "bawaseer",
+     "bavasir",
+     "बवासीर"
+    ]
+   ],
+   "hi": "Paani zyada piyein, sabzi aur phal khayein aur toilet par zor na lagayein. Khoon aaye ya dard rahe to doctor ko dikhayein.",
+   "speech": "पानी ज़्यादा पिएं, सब्ज़ी और फल खाएं और टॉयलेट पर ज़ोर न लगाएं। खून आए या दर्द रहे तो डॉक्टर को दिखाएं।",
+   "en": "Drink more water, eat vegetables and fruit and do not strain. See a doctor for bleeding or pain that stays."
+  },
+  {
+   "id": "mouth_ulcer",
+   "match": [
+    [
+     "chhale",
+     "chale muh",
+     "छाले",
+     "mouth ulcer",
+     "mouth ulcers",
+     "muh mein daane"
+    ]
+   ],
+   "hi": "Gungune namak paani se kulli karein aur mirch wala garam khana kam karein. Do hafte mein theek na ho to doctor ko dikhayein.",
+   "speech": "गुनगुने नमक पानी से कुल्ली करें और मिर्च वाला गरम खाना कम करें। दो हफ्ते में ठीक न हो तो डॉक्टर को दिखाएं।",
+   "en": "Rinse with warm salt water and avoid hot, spicy food. See a doctor if it has not healed in two weeks."
+  },
+  {
+   "id": "heat",
+   "match": [
+    [
+     "loo lag",
+     "लू लग",
+     "heat stroke",
+     "heatstroke",
+     "dehydration",
+     "डिहाइड्रेशन",
+     "paani ki kami",
+     "पानी की कमी"
+    ]
+   ],
+   "hi": "Thandi chhaon mein let jayein aur thoda thoda paani ya ORS piyein. Behoshi, ulti na rukna ya peshab band hona ho to 108 par call karein.",
+   "speech": "ठंडी छांव में लेट जाएं और थोड़ा थोड़ा पानी या ओ आर एस पिएं। बेहोशी, उल्टी न रुकना या पेशाब बंद होना हो तो एक सौ आठ पर कॉल करें।",
+   "en": "Lie down somewhere cool and sip water or ORS. Call 108 for fainting, vomiting that will not stop or no urine."
+  },
+  {
+   "id": "shivering",
+   "match": [
+    [
+     "thand se kaamp",
+     "thand se kaanp",
+     "ठंड से कांप",
+     "shivering",
+     "bahut thand lag",
+     "बहुत ठंड लग",
+     "feeling very cold"
+    ]
+   ],
+   "hi": "Garam jagah par aayein, geele kapde badlein, kambal odhein aur garam cheez piyein. Behki baatein ya bahut neend aane lage to 108 par call karein.",
+   "speech": "गरम जगह पर आएं, गीले कपड़े बदलें, कंबल ओढ़ें और गरम चीज़ पिएं। बहकी बातें या बहुत नींद आने लगे तो एक सौ आठ पर कॉल करें।",
+   "en": "Get somewhere warm, change wet clothes, cover up and have a warm drink. Call 108 for confusion or unusual sleepiness."
+  },
+  {
+   "id": "alcohol",
+   "match": [
+    [
+     "sharab",
+     "शराब",
+     "alcohol",
+     "daru",
+     "दारू",
+     "drinking habit"
+    ]
+   ],
+   "hi": "Sharab chhodna sehat ke liye bahut achha faisla hai. Roz peene wale achanak na chhodein, pehle doctor se milein. Baat karne ke liye 14416 par call kar sakte hain.",
+   "speech": "शराब छोड़ना सेहत के लिए बहुत अच्छा फैसला है। रोज़ पीने वाले अचानक न छोड़ें, पहले डॉक्टर से मिलें। बात करने के लिए एक चार चार एक छह पर कॉल कर सकते हैं।",
+   "en": "Giving up alcohol is a very good step. If you drink daily, see a doctor before stopping suddenly. You can also call 14416."
+  },
+  {
+   "id": "weight_gain",
+   "match": [
+    [
+     "wajan",
+     "wazan",
+     "weight",
+     "वज़न",
+     "वजन"
+    ],
+    [
+     "badha",
+     "badhana",
+     "badhaye",
+     "बढ़ा",
+     "gain",
+     "increase"
+    ]
+   ],
+   "hi": "Din mein paanch chhah baar thoda thoda khayein, doodh, dahi, daal, anda aur meve shaamil karein.",
+   "speech": "दिन में पांच छह बार थोड़ा थोड़ा खाएं, दूध, दही, दाल, अंडा और मेवे शामिल करें।",
+   "en": "Eat small meals five or six times a day with milk, curd, pulses, eggs and nuts."
+  },
+  {
+   "id": "dark_circles",
+   "match": [
+    [
+     "kaale ghere",
+     "kale ghere",
+     "काले घेरे",
+     "dark circle",
+     "dark circles"
+    ]
+   ],
+   "hi": "Saat se aath ghante soyein, paani piyein, screen kam karein aur dhoop mein bachaav rakhein. Kamzori ya khoon ki kami lage to test karwayein.",
+   "speech": "सात से आठ घंटे सोएं, पानी पिएं, स्क्रीन कम करें और धूप में बचाव रखें। कमज़ोरी या खून की कमी लगे तो टेस्ट करवाएं।",
+   "en": "Sleep seven to eight hours, drink water, limit screens and protect your skin from sun. Get tested if you also feel weak."
+  },
+  {
+   "id": "memory",
+   "match": [
+    [
+     "yaaddasht",
+     "yaad dasht",
+     "yaadasht",
+     "याददाश्त",
+     "भूल जाता",
+     "भूल जाती",
+     "bhool jata",
+     "bhool jati",
+     "memory",
+     "yaad nahi",
+     "yaad kamzor",
+     "yaad nahin",
+     "याद नहीं"
+    ]
+   ],
+   "hi": "Poori neend lein, roz chalein, akhrot aur sabzi khayein aur dimaag wale kaam karte rahein, jaise padhna ya khel. Bhoolne ki aadat achanak badhe to doctor ko dikhayein.",
+   "speech": "पूरी नींद लें, रोज़ चलें, अखरोट और सब्ज़ी खाएं और दिमाग वाले काम करते रहें, जैसे पढ़ना या खेल। भूलने की आदत अचानक बढ़े तो डॉक्टर को दिखाएं।",
+   "en": "Sleep well, walk daily, eat walnuts and vegetables and keep your mind busy with reading or games. See a doctor if forgetfulness rises suddenly."
+  },
+  {
+   "id": "night_urine",
+   "match": [
+    [
+     "peshab",
+     "पेशाब",
+     "urinate",
+     "urination"
+    ],
+    [
+     "baar baar",
+     "bar bar",
+     "बार बार",
+     "बार-बार",
+     "frequent",
+     "often",
+     "raat mein",
+     "रात में",
+     "at night"
+    ]
+   ],
+   "hi": "Baar baar peshab sugar, peshab ki infection ya prostate ki wajah se ho sakta hai, isliye doctor se sugar aur urine test karwayein. Sone se do ghante pehle chai aur zyada paani kam karein.",
+   "speech": "बार बार पेशाब शुगर, पेशाब की इन्फेक्शन या प्रोस्टेट की वजह से हो सकता है, इसलिए डॉक्टर से शुगर और यूरिन टेस्ट करवाएं। सोने से दो घंटे पहले चाय और ज़्यादा पानी कम करें।",
+   "en": "Frequent urine can come from sugar, infection or the prostate, so get sugar and urine tests. Cut tea and heavy drinking two hours before bed."
+  },
+  {
+   "id": "milk",
+   "match": [
+    [
+     "doodh",
+     "dudh",
+     "दूध",
+     "milk"
+    ],
+    [
+     "fayde",
+     "fayda",
+     "फायदे",
+     "फ़ायदे",
+     "फायदा",
+     "benefit",
+     "benefits",
+     "good"
+    ]
+   ],
+   "hi": "Doodh se calcium aur protein milta hai jo haddiyon aur daanton ke liye achha hai. Din mein ek do glass kaafi hai.",
+   "speech": "दूध से कैल्शियम और प्रोटीन मिलता है जो हड्डियों और दांतों के लिए अच्छा है। दिन में एक दो गिलास काफ़ी है।",
+   "en": "Milk gives calcium and protein for bones and teeth. One or two glasses a day is enough."
+  },
+  {
+   "id": "anger",
+   "match": [
+    [
+     "gussa",
+     "gusse",
+     "गुस्सा",
+     "गुस्से",
+     "anger",
+     "angry"
+    ]
+   ],
+   "hi": "Gussa aaye to ruk kar gehri saans lein, das tak ginein aur thodi der wahan se hat jaayein. Neend poori lein aur roz chalein. Aksar control na rahe to counsellor se baat karein, ya Tele MANAS 14416 par call karein.",
+   "speech": "गुस्सा आए तो रुक कर गहरी सांस लें, दस तक गिनें और थोड़ी देर वहां से हट जाएं। नींद पूरी लें और रोज़ चलें। अक्सर कंट्रोल न रहे तो काउंसलर से बात करें, या टेली मानस एक चार चार एक छह पर कॉल करें।",
+   "en": "Pause, breathe deeply, count to ten and step away. Sleep well and walk daily. If it happens often, talk to a counsellor or call Tele MANAS on 14416."
+  },
+  {
+   "id": "appetite",
+   "match": [
+    [
+     "bhookh",
+     "bhook",
+     "भूख",
+     "appetite"
+    ]
+   ],
+   "hi": "Thoda thoda karke din mein kai baar khilayein, pasand ka ghar ka khana dein aur khane se pehle chai ya meetha na dein. Wazan ghate, bachcha sust ho ya kai din aisa rahe to doctor ko dikhayein.",
+   "speech": "थोड़ा थोड़ा करके दिन में कई बार खिलाएं, पसंद का घर का खाना दें और खाने से पहले चाय या मीठा न दें। वज़न घटे, बच्चा सुस्त हो या कई दिन ऐसा रहे तो डॉक्टर को दिखाएं।",
+   "en": "Offer small meals often with favourite home foods, and no tea or sweets just before eating. See a doctor for weight loss, drowsiness or if it lasts for days."
+  },
+  {
+   "id": "digestion",
+   "match": [
+    [
+     "digestion",
+     "hazma",
+     "हाज़मा",
+     "हाजमा",
+     "हज़म",
+     "हजम",
+     "hazam",
+     "pet phool",
+     "पेट फूल",
+     "bloating",
+     "bloated"
+    ]
+   ],
+   "hi": "Time par thoda thoda khayein, achhe se chabayein, sabzi aur dahi lein aur khane ke baad das minute chalein. Kai hafte dikkat rahe to doctor se milein.",
+   "speech": "टाइम पर थोड़ा थोड़ा खाएं, अच्छे से चबाएं, सब्ज़ी और दही लें और खाने के बाद दस मिनट चलें। कई हफ्ते दिक्कत रहे तो डॉक्टर से मिलें।",
+   "en": "Eat smaller meals on time, chew well, include vegetables and curd and walk ten minutes after eating. See a doctor if the trouble lasts for weeks."
+  },
+  {
+   "id": "sweating",
+   "match": [
+    [
+     "pasina",
+     "पसीना",
+     "sweating",
+     "sweat",
+     "sweats"
+    ]
+   ],
+   "hi": "Halke sooti kapde pehnayein, kamra zyada garam na rakhein aur paani pilate rahein. Pasine ke saath bukhar, saans tez, doodh ya khana kam, ya wazan ghatna ho to doctor ko dikhayein.",
+   "speech": "हल्के सूती कपड़े पहनाएं, कमरा ज़्यादा गरम न रखें और पानी पिलाते रहें। पसीने के साथ बुखार, सांस तेज़, दूध या खाना कम, या वज़न घटना हो तो डॉक्टर को दिखाएं।",
+   "en": "Use light cotton clothes, keep the room from getting too warm and keep up fluids. See a doctor if sweating comes with fever, fast breathing, poor feeding or weight loss."
+  },
+  {
+   "id": "water",
+   "match": [
+    [
+     "paani",
+     "pani",
+     "पानी",
+     "water"
+    ],
+    [
+     "kitna",
+     "kitne",
+     "कितना",
+     "कितने",
+     "how much",
+     "how many"
+    ]
+   ],
+   "hi": "Zyada tar baalig logon ko din mein lagbhag 6 se 8 glass paani chahiye, sardi mein bhi. Dil ya gurde ki bimari ho to doctor se poochein ki kitna paani theek hai.",
+   "speech": "ज़्यादातर बालिग लोगों को दिन में लगभग छह से आठ गिलास पानी चाहिए, सर्दी में भी। दिल या गुर्दे की बीमारी हो तो डॉक्टर से पूछें कि कितना पानी ठीक है।",
+   "en": "Most adults need about 6 to 8 glasses of water a day, in winter too. If you have heart or kidney disease, ask your doctor how much is right."
+  },
+  {
+   "id": "joint_pain",
+   "match": [
+    [
+     "ghutne",
+     "ghutno",
+     "ghutnon",
+     "घुटने",
+     "घुटनों",
+     "घुटना",
+     "jodo",
+     "jodon",
+     "जोड़ों",
+     "knee",
+     "knees",
+     "joint",
+     "joints"
+    ],
+    [
+     "dard",
+     "दर्द",
+     "pain",
+     "ache",
+     "stiff",
+     "akad",
+     "अकड़",
+     "dukh",
+     "dukhte",
+     "hurt",
+     "hurts",
+     "सुख रहे",
+     "दुख रहे"
+    ]
+   ],
+   "hi": "Jodon ko garam rakhein, garam sikai karein aur halki kasrat jaari rakhein. Sujan, laali ya bukhar ho, ya chalna mushkil ho to doctor ko dikhayein.",
+   "speech": "जोड़ों को गर्म रखें, गर्म सिकाई करें और हल्की कसरत जारी रखें। सूजन, लाली या बुखार हो, या चलना मुश्किल हो तो डॉक्टर को दिखाएं।",
+   "en": "Keep the joints warm, use warm compresses and keep doing gentle exercise. See a doctor if there is swelling, redness or fever, or walking is hard."
+  },
+  {
+   "id": "vomiting",
+   "match": [
+    [
+     "ulti",
+     "उल्टी",
+     "उलटी",
+     "vomit",
+     "vomiting",
+     "food poisoning",
+     "फूड पॉइज़निंग",
+     "ji machal",
+     "jee machal",
+     "matli",
+     "मतली",
+     "जी मचल",
+     "nausea",
+     "nauseous",
+     "feel like vomiting"
+    ]
+   ],
+   "hi": "Thoda thoda paani ya ORS baar baar dein aur halka khana dein. Chhota bachcha ho ya ulti baar baar ho to doctor ke paas jayein.",
+   "speech": "थोड़ा थोड़ा पानी या ओ आर एस बार बार दें और हल्का खाना दें। छोटा बच्चा हो या उल्टी बार बार हो तो डॉक्टर के पास जाएं।",
+   "en": "Give small sips of water or ORS often, and light food. See a doctor for a young child or if vomiting keeps coming back."
+  },
+  {
+   "id": "diabetes",
+   "match": [
+    [
+     "sugar ki bimari",
+     "mujhe sugar",
+     "sugar hai",
+     "sugar patient",
+     "diabetes",
+     "diabetic",
+     "शुगर",
+     "डायबिटीज",
+     "मधुमेह",
+     "sugar check",
+     "sugar test",
+     "blood sugar",
+     "sugar ke mareez",
+     "sugar wale",
+     "sugar mein kya",
+     "sugar me kya",
+     "शुगर के मरीज़"
+    ]
+   ],
+   "hi": "Sugar mein meetha aur cold drink kam karein, sabzi aur daal zyada lein, roz tees minute chalein. Dawai time par lein aur sugar check karwate rahein.",
+   "speech": "शुगर में मीठा और कोल्ड ड्रिंक कम करें, सब्ज़ी और दाल ज़्यादा लें, रोज़ तीस मिनट चलें। दवाई टाइम पर लें और शुगर चेक करवाते रहें।",
+   "en": "With diabetes, cut sweets and soft drinks, eat more vegetables and lentils and walk thirty minutes daily. Take medicines on time and check your sugar."
+  },
+  {
+   "id": "high_bp",
+   "match": [
+    [
+     "bp",
+     "blood pressure",
+     "बीपी",
+     "ब्लड प्रेशर"
+    ]
+   ],
+   "hi": "Namak aur noon chai kam karein, tala khana chhodein aur roz halka chalein. BP naapte rahein aur dawai doctor se pooche bina band na karein.",
+   "speech": "नमक और नून चाय कम करें, तला खाना छोड़ें और रोज़ हल्का चलें। बीपी नापते रहें और दवाई डॉक्टर से पूछे बिना बंद न करें।",
+   "en": "Cut salt and salt tea, avoid fried food and walk daily. Keep checking your blood pressure and do not stop medicines without asking your doctor."
+  },
+  {
+   "id": "thyroid",
+   "match": [
+    [
+     "thyroid",
+     "थायराइड",
+     "थायरॉइड",
+     "थाइरॉइड",
+     "थायराइट",
+     "थाइराइड",
+     "थाईराइड"
+    ]
+   ],
+   "hi": "Thyroid ki dawai roz subah khaali pet, ek hi time par lein aur TSH test waqt par karwayein. Dawai khud se band ya kam na karein. Santulit khana aur halki exercise madad karte hain.",
+   "speech": "थायराइड की दवाई रोज़ सुबह खाली पेट, एक ही टाइम पर लें और टीएसएच टेस्ट वक्त पर करवाएं। दवाई खुद से बंद या कम न करें। संतुलित खाना और हल्की एक्सरसाइज़ मदद करते हैं।",
+   "en": "Take thyroid medicine every morning on an empty stomach at the same time, and get your TSH test on schedule. Do not change the dose yourself."
+  },
+  {
+   "id": "asthma",
+   "match": [
+    [
+     "asthma",
+     "dama",
+     "दमा",
+     "अस्थमा",
+     "inhaler",
+     "इनहेलर"
+    ]
+   ],
+   "hi": "Dhuen, dhool aur thandi hawa se bachein, aur inhaler hamesha saath rakhein. Saans bahut phoole ya inhaler se aaram na ho to turant 108 par call karein.",
+   "speech": "धुएं, धूल और ठंडी हवा से बचें, और इनहेलर हमेशा साथ रखें। सांस बहुत फूले या इनहेलर से आराम न हो तो तुरंत एक सौ आठ पर कॉल करें।",
+   "en": "Avoid smoke, dust and cold air, and keep your inhaler with you. If the inhaler does not help, call 108 at once."
+  },
+  {
+   "id": "anaemia",
+   "match": [
+    [
+     "khoon ki kami",
+     "खून की कमी",
+     "anemia",
+     "anaemia",
+     "haemoglobin",
+     "hemoglobin",
+     "हीमोग्लोबिन"
+    ]
+   ],
+   "hi": "Haak, palak, rajma, chana, gud aur khajoor khayein, saath mein nimbu ya phal lein taaki iron achhe se lage. Khane ke turant baad chai na piyein aur khoon ka test karwayein.",
+   "speech": "हाक, पालक, राजमा, चना, गुड़ और खजूर खाएं, साथ में नींबू या फल लें ताकि आयरन अच्छे से लगे। खाने के तुरंत बाद चाय न पिएं और खून का टेस्ट करवाएं।",
+   "en": "Eat greens, beans, chickpeas, jaggery and dates, with lemon or fruit to help absorb iron. Avoid tea right after meals and get a blood test."
+  },
+  {
+   "id": "weakness",
+   "match": [
+    [
+     "kamzori",
+     "कमज़ोरी",
+     "कमजोरी",
+     "thakaan",
+     "thakan",
+     "थकान",
+     "weakness",
+     "tired all",
+     "fatigue"
+    ]
+   ],
+   "hi": "Time par khana khayein, daal, anda, doodh aur phal lein, paani piyein aur poori neend lein. Kamzori kai hafte rahe ya wazan ghate to khoon aur sugar ka test karwayein.",
+   "speech": "टाइम पर खाना खाएं, दाल, अंडा, दूध और फल लें, पानी पिएं और पूरी नींद लें। कमज़ोरी कई हफ्ते रहे या वज़न घटे तो खून और शुगर का टेस्ट करवाएं।",
+   "en": "Eat regular meals with lentils, eggs, milk and fruit, drink water and sleep well. If it lasts weeks or you lose weight, get blood tests."
+  },
+  {
+   "id": "dizziness",
+   "match": [
+    [
+     "chakkar",
+     "चक्कर",
+     "dizzy",
+     "dizziness",
+     "sar ghoom",
+     "sir ghoom",
+     "sar ghum",
+     "sir ghum",
+     "सर घूम",
+     "सिर घूम",
+     "lightheaded",
+     "light headed"
+    ]
+   ],
+   "hi": "Turant baith ya let jaayein aur paani piyein, dheere dheere uthein. Bolne mein dikkat, ek taraf kamzori ya behoshi ho to 108 par call karein.",
+   "speech": "तुरंत बैठ या लेट जाएं और पानी पिएं, धीरे धीरे उठें। बोलने में दिक्कत, एक तरफ कमज़ोरी या बेहोशी हो तो एक सौ आठ पर कॉल करें।",
+   "en": "Sit or lie down, drink water and get up slowly. Call 108 if there is trouble speaking, weakness on one side or fainting."
+  },
+  {
+   "id": "back_pain",
+   "match": [
+    [
+     "kamar mein dard",
+     "kamar dard",
+     "कमर में दर्द",
+     "कमर दर्द",
+     "back pain",
+     "backache",
+     "lower back",
+     "back hurts",
+     "back is aching",
+     "kamar dukh",
+     "कमर दुख"
+    ]
+   ],
+   "hi": "Garam sikai karein, seedha baithein, bhaari cheez jhuk kar na uthayein aur halki stretching karein. Dard taang tak jaaye ya sunn pan ho to doctor ko dikhayein.",
+   "speech": "गरम सिकाई करें, सीधा बैठें, भारी चीज़ झुक कर न उठाएं और हल्की स्ट्रेचिंग करें। दर्द टांग तक जाए या सुन्नपन हो तो डॉक्टर को दिखाएं।",
+   "en": "Use warm compresses, sit upright, do not bend to lift heavy things and stretch gently. See a doctor if pain goes down the leg or there is numbness."
+  },
+  {
+   "id": "tooth",
+   "match": [
+    [
+     "daant",
+     "dant",
+     "दांत",
+     "दाँत",
+     "toothache",
+     "tooth pain",
+     "gum",
+     "muh se badbu",
+     "मुंह से बदबू",
+     "bad breath"
+    ]
+   ],
+   "hi": "Namak wale garam paani se kulli karein aur meetha kam khayein. Sujan, bukhar ya do din se zyada dard ho to dentist ko dikhayein.",
+   "speech": "नमक वाले गरम पानी से कुल्ली करें और मीठा कम खाएं। सूजन, बुखार या दो दिन से ज़्यादा दर्द हो तो डेंटिस्ट को दिखाएं।",
+   "en": "Rinse with warm salt water and avoid sweets. See a dentist if there is swelling, fever or pain beyond two days."
+  },
+  {
+   "id": "constipation",
+   "match": [
+    [
+     "kabz",
+     "कब्ज",
+     "कब्ज़",
+     "constipation",
+     "pet saaf nahi",
+     "पेट साफ नहीं",
+     "पेट साफ़ नहीं",
+     "hard stool"
+    ]
+   ],
+   "hi": "Din bhar paani piyein, sabzi, phal aur saabut anaaj khayein aur roz chalein. Kai din tak aaram na aaye to doctor ko dikhayein.",
+   "speech": "दिन भर पानी पिएं, सब्ज़ी, फल और साबुत अनाज खाएं और रोज़ चलें। कई दिन तक आराम न आए तो डॉक्टर को दिखाएं।",
+   "en": "Drink water through the day, eat vegetables, fruit and whole grains and walk daily. See a doctor if it lasts many days."
+  },
+  {
+   "id": "periods",
+   "match": [
+    [
+     "period",
+     "periods",
+     "mahwari",
+     "माहवारी",
+     "पीरियड",
+     "पीरियड्स",
+     "मासिक"
+    ]
+   ],
+   "hi": "Pet par garam paani ki bottle rakhein, halka chalein aur garam cheezein piyein. Bahut zyada khoon aaye, dard bardasht na ho ya period ruk jaaye to doctor se milein.",
+   "speech": "पेट पर गरम पानी की बोतल रखें, हल्का चलें और गरम चीज़ें पिएं। बहुत ज़्यादा खून आए, दर्द बर्दाश्त न हो या पीरियड रुक जाए तो डॉक्टर से मिलें।",
+   "en": "A warm water bottle, gentle walking and warm drinks can help. See a doctor for very heavy bleeding, severe pain or missed periods."
+  },
+  {
+   "id": "pregnancy",
+   "match": [
+    [
+     "pregnancy",
+     "pregnant",
+     "प्रेग्नेंसी",
+     "प्रेग्नेंट",
+     "गर्भ",
+     "garbh",
+     "hamla",
+     "हामिला"
+    ]
+   ],
+   "hi": "Doctor ke paas niyamit check-up karwayein, iron aur folic acid salah se lein, aur achha khana aur aaram karein. Khoon aaye, tez dard ho ya bachche ki harkat kam lage to turant aspataal jaayein.",
+   "speech": "डॉक्टर के पास नियमित चेकअप करवाएं, आयरन और फोलिक एसिड सलाह से लें, और अच्छा खाना और आराम करें।",
+   "en": "Go for regular check-ups, take iron and folic acid as advised, eat well and rest. Go to hospital at once for bleeding, severe pain or less baby movement."
+  },
+  {
+   "id": "urine",
+   "match": [
+    [
+     "peshab",
+     "पेशाब",
+     "urine",
+     "urinary"
+    ]
+   ],
+   "hi": "Khoob paani piyein aur peshab rok kar na rakhein. Jalan do din se zyada rahe, bukhar, kamar dard ya khoon ho to doctor ko dikhayein.",
+   "speech": "खूब पानी पिएं और पेशाब रोक कर न रखें। जलन दो दिन से ज़्यादा रहे, बुखार, कमर दर्द या खून हो तो डॉक्टर को दिखाएं।",
+   "en": "Drink plenty of water and do not hold urine. See a doctor if burning lasts two days or there is fever, back pain or blood."
+  },
+  {
+   "id": "kidney_stone",
+   "match": [
+    [
+     "pathri",
+     "पथरी",
+     "kidney stone"
+    ]
+   ],
+   "hi": "Din mein khoob paani piyein, namak kam karein aur doctor se jaanch karwayein. Kamar mein tez dard, bukhar ya peshab mein khoon ho to turant aspataal jaayein.",
+   "speech": "दिन में खूब पानी पिएं, नमक कम करें और डॉक्टर से जांच करवाएं।",
+   "en": "Drink plenty of water, eat less salt and get it examined. Go to hospital for severe side pain, fever or blood in urine."
+  },
+  {
+   "id": "weight_loss",
+   "match": [
+    [
+     "wajan",
+     "wazan",
+     "vajan",
+     "वज़न",
+     "वजन",
+     "motapa",
+     "मोटापा",
+     "weight"
+    ],
+    [
+     "kam",
+     "कम",
+     "ghata",
+     "ghataye",
+     "घटा",
+     "घटाएं",
+     "lose",
+     "loss",
+     "reduce"
+    ]
+   ],
+   "hi": "Meetha, tala khana aur cold drink kam karein, plate mein aadhi sabzi rakhein aur roz tees se pentaalees minute chalein. Jaldi ke chakkar mein khana chhodna theek nahi.",
+   "speech": "मीठा, तला खाना और कोल्ड ड्रिंक कम करें, प्लेट में आधी सब्ज़ी रखें और रोज़ तीस से पैंतालीस मिनट चलें। जल्दी के चक्कर में खाना छोड़ना ठीक नहीं।",
+   "en": "Cut sweets, fried food and soft drinks, fill half your plate with vegetables and walk 30 to 45 minutes daily. Do not skip meals."
+  },
+  {
+   "id": "cholesterol",
+   "match": [
+    [
+     "cholesterol",
+     "कोलेस्ट्रॉल",
+     "कोलेस्ट्रोल"
+    ]
+   ],
+   "hi": "Ghee, charbi wala gosht aur tala khana kam karein, sabzi, daal aur akhrot thode lein aur roz chalein.",
+   "speech": "घी, चर्बी वाला गोश्त और तला खाना कम करें, सब्ज़ी, दाल और अखरोट थोड़े लें और रोज़ चलें।",
+   "en": "Cut ghee, fatty meat and fried food, eat vegetables, lentils and a few walnuts, and walk daily."
+  },
+  {
+   "id": "heart_health",
+   "match": [
+    [
+     "heart",
+     "dil",
+     "दिल"
+    ],
+    [
+     "healthy",
+     "health",
+     "sehat",
+     "सेहत",
+     "tandurust",
+     "तंदुरुस्त",
+     "mazboot",
+     "मज़बूत",
+     "khayal",
+     "ख्याल",
+     "bachaye",
+     "बचाएं"
+    ]
+   ],
+   "hi": "Dil ke liye namak aur ghee kam karein, sabzi aur phal zyada khayein, roz chalein aur cigarette se door rahein. BP aur sugar saal mein check karwayein.",
+   "speech": "दिल के लिए नमक और घी कम करें, सब्ज़ी और फल ज़्यादा खाएं, रोज़ चलें और सिगरेट से दूर रहें। बीपी और शुगर साल में चेक करवाएं।",
+   "en": "For your heart, eat less salt and ghee, more vegetables and fruit, walk daily and avoid smoking. Check blood pressure and sugar yearly."
+  },
+  {
+   "id": "burn",
+   "match": [
+    [
+     "jal gaya",
+     "jal gayi",
+     "जल गया",
+     "जल गई",
+     "burn",
+     "burnt"
+    ]
+   ],
+   "hi": "Jale hue hisse ko bees minute saaf thande paani mein rakhein. Barf, toothpaste ya ghee na lagayein. Bada ya gehra jalna ho to turant aspataal jaayein.",
+   "speech": "जले हुए हिस्से को बीस मिनट साफ ठंडे पानी में रखें। बर्फ, टूथपेस्ट या घी न लगाएं। बड़ा या गहरा जलना हो तो तुरंत अस्पताल जाएं।",
+   "en": "Hold the burn under clean cool water for twenty minutes. No ice, toothpaste or ghee. Go to hospital for large or deep burns."
+  },
+  {
+   "id": "wound",
+   "match": [
+    [
+     "kat gaya",
+     "कट गया",
+     "chot",
+     "चोट",
+     "zakhm",
+     "ज़ख्म",
+     "wound",
+     "cut my"
+    ]
+   ],
+   "hi": "Saaf kapde se daba kar khoon rokein, saaf paani se dhoyein aur dhak dein. Zakhm gehra ho, khoon na ruke ya zang lagi cheez se laga ho to doctor ke paas jaayein, tetanus ka teeka zaroori ho sakta hai.",
+   "speech": "साफ कपड़े से दबा कर खून रोकें, साफ पानी से धोएं और ढक दें। ज़ख्म गहरा हो, खून न रुके या जंग लगी चीज़ से लगा हो तो डॉक्टर के पास जाएं, टेटनस का टीका ज़रूरी हो सकता है।",
+   "en": "Press with a clean cloth to stop bleeding, wash with clean water and cover. See a doctor for deep or dirty wounds; a tetanus shot may be needed."
+  },
+  {
+   "id": "nosebleed",
+   "match": [
+    [
+     "naak se khoon",
+     "नाक से खून",
+     "nosebleed",
+     "nose bleed",
+     "nose is bleeding",
+     "nose bleeding",
+     "naak se khoon aa"
+    ]
+   ],
+   "hi": "Seedha baithein, sar thoda aage jhukayein aur naak ka naram hissa das minute dabayein. Sar peeche na karein. Khoon na ruke to doctor ke paas jaayein.",
+   "speech": "सीधा बैठें, सर थोड़ा आगे झुकाएं और नाक का नरम हिस्सा दस मिनट दबाएं। सर पीछे न करें। खून न रुके तो डॉक्टर के पास जाएं।",
+   "en": "Sit upright, lean slightly forward and pinch the soft part of the nose for ten minutes. Do not tilt back. Get help if it will not stop."
+  },
+  {
+   "id": "skin",
+   "match": [
+    [
+     "khujli",
+     "खुजली",
+     "daane",
+     "दाने",
+     "rash",
+     "itching",
+     "itchy",
+     "acne",
+     "muhase",
+     "मुंहासे",
+     "pimple",
+     "pimples"
+    ]
+   ],
+   "hi": "Jagah ko saaf aur sukha rakhein, khujayein nahi, aur naram moisturiser lagayein. Daane phailein, peeb aaye ya bukhar ho to skin doctor ko dikhayein.",
+   "speech": "जगह को साफ और सूखा रखें, खुजाएं नहीं, और नरम मॉइस्चराइज़र लगाएं। दाने फैलें, पीप आए या बुखार हो तो स्किन डॉक्टर को दिखाएं।",
+   "en": "Keep the area clean and dry, do not scratch and moisturise gently. See a skin doctor if it spreads, has pus or comes with fever."
+  },
+  {
+   "id": "chilblains",
+   "match": [
+    [
+     "ungliyan sooj",
+     "उंगलियां सूज",
+     "उंगलियाँ सूज",
+     "chilblain",
+     "chilblains",
+     "haath thande",
+     "हाथ ठंडे",
+     "pair thande",
+     "पैर ठंडे",
+     "cold hands",
+     "cold feet"
+    ]
+   ],
+   "hi": "Haath pair garam aur sukhe rakhein, mote moze aur dastane pehnein, aur thande se seedha kangri ya heater par na lagayein. Rang neela ya kaala pade to turant doctor ko dikhayein.",
+   "speech": "हाथ पैर गरम और सूखे रखें, मोटे मोज़े और दस्ताने पहनें, और ठंडे से सीधा कांगड़ी या हीटर पर न लगाएं। रंग नीला या काला पड़े तो तुरंत डॉक्टर को दिखाएं।",
+   "en": "Keep hands and feet warm and dry with thick socks and gloves, and warm them gently, not straight on a heater. See a doctor if they turn blue or black."
+  },
+  {
+   "id": "winter",
+   "match": [
+    [
+     "chillai kalan",
+     "chilla kalan",
+     "चिल्लई कलां",
+     "चिल्ला कलां",
+     "sardi mein",
+     "sardiyon",
+     "सर्दियों",
+     "सर्दी में",
+     "winter"
+    ]
+   ],
+   "hi": "Kai parat mein garam kapde pehnein, garam khana aur paani lein aur ghar mein halki kasrat karein. Kangri ya heater band kamre mein jala kar na soyein. Buzurgon aur bachchon ka khaas khayal rakhein.",
+   "speech": "कई परत में गरम कपड़े पहनें, गरम खाना और पानी लें और घर में हल्की कसरत करें। कांगड़ी या हीटर बंद कमरे में जला कर न सोएं। बुज़ुर्गों और बच्चों का खास ख्याल रखें।",
+   "en": "Dress in warm layers, have warm food and water and stay active indoors. Never sleep with a kangri or heater in a closed room. Look after elders and children."
+  },
+  {
+   "id": "vaccine",
+   "match": [
+    [
+     "teeka",
+     "टीका",
+     "vaccine",
+     "vaccination",
+     "टीकाकरण"
+    ]
+   ],
+   "hi": "Bachchon ke teeke sarkari card ke hisaab se waqt par lagwayein, yeh sarkari health centre par muft milte hain. Koi teeka chhoot gaya ho to ASHA worker ya doctor se poochein.",
+   "speech": "बच्चों के टीके सरकारी कार्ड के हिसाब से वक्त पर लगवाएं, ये सरकारी हेल्थ सेंटर पर मुफ्त मिलते हैं। कोई टीका छूट गया हो तो आशा वर्कर या डॉक्टर से पूछें।",
+   "en": "Give children their vaccines on the schedule card; they are free at government health centres. Ask an ASHA worker or doctor about missed doses."
+  },
+  {
+   "id": "eyes",
+   "match": [
+    [
+     "aankh",
+     "aankhon",
+     "आंख",
+     "आँख",
+     "आंखों",
+     "आँखों",
+     "eye",
+     "eyes",
+     "aankhen",
+     "ankhen",
+     "aankhein"
+    ]
+   ],
+   "hi": "Har bees minute mein screen se nazar hata kar door dekhein aur aankhein saaf paani se dhoyein, malein nahi. Dard, laali ya dhundhla dikhe to eye doctor ko dikhayein.",
+   "speech": "हर बीस मिनट में स्क्रीन से नज़र हटा कर दूर देखें और आंखें साफ पानी से धोएं, मलें नहीं। दर्द, लाली या धुंधला दिखे तो आई डॉक्टर को दिखाएं।",
+   "en": "Rest your eyes from screens every twenty minutes and do not rub them. See an eye doctor for pain, redness or blurred vision."
+  },
+  {
+   "id": "ear",
+   "match": [
+    [
+     "kaan",
+     "कान में",
+     "ear pain",
+     "earache"
+    ]
+   ],
+   "hi": "Kaan mein tel, teeli ya kuch bhi na daalein aur paani jaane se bachayein. Dard, peeb, bukhar ya sunne mein kami ho to doctor ko dikhayein.",
+   "speech": "कान में तेल, तीली या कुछ भी न डालें और पानी जाने से बचाएं। दर्द, पीप, बुखार या सुनने में कमी हो तो डॉक्टर को दिखाएं।",
+   "en": "Put nothing into the ear and keep water out. See a doctor for pain, discharge, fever or hearing loss."
+  },
+  {
+   "id": "hair",
+   "match": [
+    [
+     "baal",
+     "बाल झड़",
+     "hair fall",
+     "hair loss",
+     "bal gir",
+     "baal gir"
+    ]
+   ],
+   "hi": "Protein aur iron wala khana khayein, tension kam karein aur garam paani se baal na dhoyein. Achanak bahut baal jhadein to thyroid aur khoon ka test karwayein.",
+   "speech": "प्रोटीन और आयरन वाला खाना खाएं, टेंशन कम करें और बहुत गरम पानी से बाल न धोएं। अचानक बहुत बाल झड़ें तो थायराइड और खून का टेस्ट करवाएं।",
+   "en": "Eat protein and iron rich food, reduce stress and avoid very hot water. For sudden heavy hair loss, test thyroid and blood."
+  },
+  {
+   "id": "diet",
+   "match": [
+    [
+     "healthy khana",
+     "sehatmand khana",
+     "सेहतमंद खाना",
+     "balanced diet",
+     "healthy diet",
+     "healthy food",
+     "immunity",
+     "इम्यूनिटी",
+     "कया खाना चाहिए सेहत",
+     "diet tips",
+     "health tips"
+    ]
+   ],
+   "hi": "Har khane mein sabzi, daal ya protein aur thoda anaaj rakhein, roz ek phal khayein aur paani piyein. Namak, cheeni aur tala kam rakhein.",
+   "speech": "हर खाने में सब्ज़ी, दाल या प्रोटीन और थोड़ा अनाज रखें, रोज़ एक फल खाएं और पानी पिएं। नमक, चीनी और तला कम रखें।",
+   "en": "Put vegetables, protein and some grain in each meal, eat fruit daily and drink water. Keep salt, sugar and fried food low."
+  },
+  {
+   "id": "exercise",
+   "match": [
+    [
+     "exercise",
+     "kasrat",
+     "कसरत",
+     "व्यायाम",
+     "एक्सरसाइज",
+     "yoga",
+     "योग",
+     "fit rehne",
+     "fit kaise",
+     "fit rahne",
+     "stay fit",
+     "फिट रहने"
+    ]
+   ],
+   "hi": "Roz tees minute tez chalna ya ghar mein halki kasrat karein, dheere shuru karein.",
+   "speech": "रोज़ तीस मिनट तेज़ चलना या घर में हल्की कसरत करें, धीरे शुरू करें।",
+   "en": "Aim for thirty minutes of brisk walking or indoor exercise daily, starting gently. Stop for chest pain, dizziness or breathlessness."
+  },
+  {
+   "id": "smoking",
+   "match": [
+    [
+     "cigarette",
+     "सिगरेट",
+     "smoking",
+     "tambaku",
+     "तंबाकू",
+     "हुक्का"
+    ]
+   ],
+   "hi": "Chhodne ki ek tareekh tay karein, ghar se cigarette hata dein aur talab aaye to paani piyein ya thoda chalein. Muft madad ke liye Tobacco Quitline 1800 112 356 par call karein.",
+   "speech": "छोड़ने की एक तारीख तय करें, घर से सिगरेट हटा दें और तलब आए तो पानी पिएं या थोड़ा चलें। मुफ्त मदद के लिए टोबैको क्विटलाइन एक आठ सौ, एक एक दो, तीन पांच छह पर कॉल करें।",
+   "en": "Set a quit date, remove cigarettes from home, and drink water or walk when cravings hit. For free help call the Tobacco Quitline, 1800 112 356."
+  },
+  {
+   "id": "jaundice",
+   "match": [
+    [
+     "peeliya",
+     "पीलिया",
+     "jaundice",
+     "peelia",
+     "pilia",
+     "yellow eyes"
+    ]
+   ],
+   "hi": "Jaundice mein turant doctor se test karwayein, saaf ubla paani piyein, halka khana khayein aur aaram karein. Desi ilaaj par depend na rahein.",
+   "speech": "पीलिया में तुरंत डॉक्टर से टेस्ट करवाएं, साफ उबला पानी पिएं, हल्का खाना खाएं और आराम करें। देसी इलाज पर निर्भर न रहें।",
+   "en": "For jaundice get tested by a doctor promptly, drink boiled water, eat light and rest. Do not rely on home remedies."
+  },
+  {
+   "id": "allergy",
+   "match": [
+    [
+     "allergy",
+     "एलर्जी",
+     "chheenk",
+     "छींक",
+     "sneezing"
+    ]
+   ],
+   "hi": "Jis cheez se allergy ho us se bachein, dhool saaf rakhein aur bahar se aa kar munh dhoyein. Honth ya gale mein sujan aur saans mein dikkat ho to turant 108 par call karein.",
+   "speech": "जिस चीज़ से एलर्जी हो उस से बचें, धूल साफ रखें और बाहर से आ कर मुंह धोएं। होंठ या गले में सूजन और सांस में दिक्कत हो तो तुरंत एक सौ आठ पर कॉल करें।",
+   "en": "Avoid your trigger, keep dust down and wash after coming in. Call 108 for swelling of lips or throat or trouble breathing."
+  },
+  {
+   "id": "who",
+   "match": [
+    [
+     "tum kaun",
+     "aap kaun",
+     "तुम कौन",
+     "आप कौन",
+     "who are you",
+     "tumhara naam",
+     "तुम्हारा नाम",
+     "आपका नाम",
+     "aap kya kar",
+     "आप क्या कर",
+     "what can you do",
+     "help me",
+     "please help",
+     "madad karo",
+     "मदद करो"
+    ]
+   ],
+   "hi": "Main Chillai Kalan health companion hoon. Aap bukhar, dard, sugar, BP, neend ya khaan-paan ke baare mein pooch sakte hain. Main doctor nahi hoon.",
+   "speech": "मैं चिल्लई कलां हेल्थ कम्पेनियन हूँ। आप बुखार, दर्द, शुगर, बीपी, नींद या खान पान के बारे में पूछ सकते हैं। मैं डॉक्टर नहीं हूँ।",
+   "en": "I am the Chillai Kalan health companion. Ask me about fever, pain, sugar, blood pressure, sleep or food. I am not a doctor."
+  },
+  {
+   "id": "headache",
+   "match": [
+    [
+     "sar mein dard",
+     "sir mein dard",
+     "sar dard",
+     "sir dard",
+     "सर में दर्द",
+     "सिर में दर्द",
+     "सिरदर्द",
+     "सर दर्द",
+     "headache",
+     "migraine",
+     "माइग्रेन",
+     "sar bhari",
+     "sir bhari",
+     "सिर भारी",
+     "सर भारी",
+     "sar phat",
+     "sir phat",
+     "sar phata",
+     "sir bhaari",
+     "sar bhaari",
+     "head is heavy",
+     "head is aching",
+     "my head is pounding",
+     "सर फट",
+     "सिर फट"
+    ]
+   ],
+   "hi": "Paani piyein, shaant aur kam roshni wali jagah par aaram karein, aur screen se break lein. Achanak bahut tez dard ho ya bukhar ke saath gardan akde to turant doctor ke paas jayein.",
+   "speech": "पानी पिएं, शांत और कम रोशनी वाली जगह पर आराम करें, और स्क्रीन से ब्रेक लें। अचानक बहुत तेज़ दर्द हो या बुखार के साथ गर्दन अकड़े तो तुरंत डॉक्टर के पास जाएं।",
+   "en": "Drink water, rest somewhere quiet and dim, and take a break from screens. See a doctor urgently if the pain is sudden and severe, or comes with fever and a stiff neck."
+  },
+  {
+   "id": "fever",
+   "match": [
+    [
+     "bukhar",
+     "बुखार",
+     "fever",
+     "running a temperature",
+     "high temperature",
+     "badan garam",
+     "बदन गरम"
+    ]
+   ],
+   "hi": "Aaram karein, halke kapde pehnein aur baar baar paani piyein. Bukhar 103 se upar ho, teen din se zyada rahe, ya bachcha sust ho to doctor ko dikhayein.",
+   "speech": "आराम करें, हल्के कपड़े पहनें और बार बार पानी पिएं। बुखार एक सौ तीन से ऊपर हो, तीन दिन से ज़्यादा रहे, या बच्चा सुस्त हो तो डॉक्टर को दिखाएं।",
+   "en": "Rest, wear light clothes and drink water often. See a doctor if the fever is above 103 F, lasts more than three days, or a child is very drowsy."
+  },
+  {
+   "id": "cough_cold",
+   "match": [
+    [
+     "khansi",
+     "khaansi",
+     "zukam",
+     "खांसी",
+     "ज़ुकाम",
+     "सर्दी जुकाम",
+     "cough",
+     "sore throat",
+     "gala kharab",
+     "गला खराब",
+     "common cold",
+     "have a cold",
+     "got a cold",
+     "caught a cold",
+     "runny nose",
+     "naak beh",
+     "नाक बह",
+     "sneezing",
+     "cheenk",
+     "छींक"
+    ]
+   ],
+   "hi": "Garam paani piyein, namak wale garam paani se gharare karein aur bhaap lein. Saans mein dikkat ho ya khansi do hafte se zyada rahe to doctor ko dikhayein.",
+   "speech": "गरम पानी पिएं, नमक वाले गरम पानी से गरारे करें और भाप लें। सांस में दिक्कत हो या खांसी दो हफ्ते से ज़्यादा रहे तो डॉक्टर को दिखाएं।",
+   "en": "Drink warm fluids, gargle with warm salt water and try steam. See a doctor if breathing is hard or the cough lasts more than two weeks."
+  },
+  {
+   "id": "stomach",
+   "match": [
+    [
+     "pet mein dard",
+     "pet dard",
+     "पेट में दर्द",
+     "पेट दर्द",
+     "stomach ache",
+     "stomach pain",
+     "stomachache",
+     "acidity",
+     "pet mein gas",
+     "pet me gas",
+     "पेट में गैस",
+     "stomach pains",
+     "tummy ache",
+     "gas problem",
+     "gas ban",
+     "गैस बन",
+     "stomach upset",
+     "upset stomach",
+     "pet kharab",
+     "पेट खराब",
+     "stomach is upset",
+     "pet kharab hai",
+     "marod",
+     "मरोड़",
+     "tummy is aching",
+     "stomach is aching",
+     "stomach is paining",
+     "stomach hurting"
+    ]
+   ],
+   "hi": "Halka khana khayein, thoda thoda paani piyein aur tala hua ya teekha khana chhodein. Aaram na aaye to doctor ko dikha lein.",
+   "speech": "हल्का खाना खाएं, थोड़ा थोड़ा पानी पिएं और तला हुआ या तीखा खाना छोड़ें। आराम न आए तो डॉक्टर को दिखा लें।",
+   "en": "Eat light food, sip water and avoid fried or spicy food. If it does not settle, see a doctor."
+  },
+  {
+   "id": "diarrhoea",
+   "match": [
+    [
+     "dast",
+     "दस्त",
+     "loose motion",
+     "loose motions",
+     "diarrhea",
+     "diarrhoea"
+    ]
+   ],
+   "hi": "ORS ya namak cheeni wala paani thoda thoda piyein aur halka khana khayein. Bahut kamzori ho ya do din se zyada rahe to doctor ko dikhayein.",
+   "speech": "ओ आर एस या नमक चीनी वाला पानी थोड़ा थोड़ा पिएं और हल्का खाना खाएं। बहुत कमज़ोरी हो या दो दिन से ज़्यादा रहे तो डॉक्टर को दिखाएं।",
+   "en": "Sip ORS or a salt and sugar drink often and eat light food. See a doctor if you feel very weak or it lasts more than two days."
+  },
+  {
+   "id": "sleep",
+   "match": [
+    [
+     "neend",
+     "नींद",
+     "insomnia",
+     "can t sleep",
+     "cannot sleep",
+     "sleep problem",
+     "sleep better",
+     "sleep well",
+     "achi neend",
+     "acchi neend",
+     "cant sleep",
+     "can t fall asleep",
+     "cant fall asleep",
+     "cannot fall asleep",
+     "trouble sleeping",
+     "sleepless"
+    ]
+   ],
+   "hi": "Roz ek hi waqt par sone jayein, sone se ek ghanta pehle phone band karein aur shaam ko chai kam karein.",
+   "speech": "रोज़ एक ही वक्त पर सोने जाएं, सोने से एक घंटा पहले फ़ोन बंद करें और शाम को चाय कम करें।",
+   "en": "Go to bed at the same time daily, put your phone away an hour before and cut evening tea."
+  },
+  {
+   "id": "stress",
+   "match": [
+    [
+     "tension",
+     "टेंशन",
+     "pareshan",
+     "परेशान",
+     "stress",
+     "stressed",
+     "anxiety",
+     "anxious",
+     "ghabrahat",
+     "घबराहट",
+     "udaas",
+     "उदास",
+     "sad",
+     "depressed",
+     "depression",
+     "man udaas",
+     "dil udaas"
+    ]
+   ],
+   "hi": "Main samajh sakta hoon, yeh mushkil hota hai. Char tak ginte hue saans andar lein aur chhe tak ginte hue bahar chhodein. Kisi apne se baat karein. Tele MANAS 14416 bhi madad karta hai.",
+   "speech": "मैं समझ सकता हूँ, यह मुश्किल होता है। चार तक गिनते हुए सांस अंदर लें और छह तक गिनते हुए बाहर छोड़ें। किसी अपने से बात करें। टेली मानस एक चार चार एक छह भी मदद करता है।",
+   "en": "That sounds hard. Breathe in for a count of four and out for six, a few times, and talk to someone close. Tele MANAS on 14416 can also help."
+  },
+  {
+   "id": "good_morning",
+   "match": [
+    [
+     "good morning",
+     "subah bakhair",
+     "suprabhat"
+    ]
+   ],
+   "hi": "Subah bakhair! Aaj tabiyat kaisi hai? Garam paani piyein aur garam kapde pehnein.",
+   "speech": "सुबह बख़ैर! आज तबीयत कैसी है? गरम पानी पिएँ और गरम कपड़े पहनें।",
+   "en": "Good morning! How are you today? Drink warm water and dress warmly.",
+   "max_words": 6,
+   "unless": [
+    "nahi",
+    "nahin",
+    "not",
+    "नहीं"
+   ]
+  },
+  {
+   "id": "good_night",
+   "match": [
+    [
+     "good night",
+     "shab bakhair",
+     "shubh ratri"
+    ]
+   ],
+   "hi": "Shab bakhair! Garam rahein aur aaram se soyein. Kangri bistar mein na le jayein.",
+   "speech": "शब बख़ैर! गरम रहें और आराम से सोएँ। कांगड़ी बिस्तर में न ले जाएँ।",
+   "en": "Good night! Keep warm and sleep well. Do not take the kangri to bed.",
+   "max_words": 6,
+   "unless": [
+    "nahi",
+    "nahin",
+    "not",
+    "नहीं"
+   ]
+  },
+  {
+   "id": "feeling_good",
+   "match": [
+    [
+     "main theek hoon",
+     "i am fine",
+     "i am good",
+     "मैं ठीक हूँ"
+    ]
+   ],
+   "hi": "Bahut achha! Yeh sun kar khushi hui. Garam rahein aur apna khayal rakhein.",
+   "speech": "बहुत अच्छा! यह सुनकर ख़ुशी हुई। गरम रहें और अपना ख़याल रखें।",
+   "en": "Very good! I am glad to hear it. Keep warm and take care.",
+   "max_words": 6,
+   "unless": [
+    "nahi",
+    "nahin",
+    "not",
+    "नहीं"
+   ]
+  },
+  {
+   "id": "goodbye",
+   "match": [
+    [
+     "bye",
+     "goodbye",
+     "khuda hafiz",
+     "allah hafiz",
+     "अलविदा"
+    ]
+   ],
+   "hi": "Khuda hafiz! Apna khayal rakhein aur garam rahein.",
+   "speech": "ख़ुदा हाफ़िज़! अपना ख़याल रखें और गरम रहें।",
+   "en": "Goodbye! Take care and keep warm.",
+   "max_words": 6,
+   "unless": [
+    "nahi",
+    "nahin",
+    "not",
+    "नहीं"
+   ]
+  },
+  {
+   "id": "greeting",
+   "match": [
+    [
+     "salaam",
+     "salam",
+     "assalam",
+     "namaste",
+     "hello",
+     "hi",
+     "hey",
+     "नमस्ते",
+     "सलाम",
+     "हेलो",
+     "good evening",
+     "assalamu",
+     "how are you",
+     "kaise ho",
+     "कैसे हो"
+    ]
+   ],
+   "hi": "Salaam! Main aapka Chillai Kalan companion hoon. Batayein, tabiyat kaisi hai?",
+   "speech": "सलाम! मैं आपका चिल्लई कलां साथी हूँ। बताइए, तबीयत कैसी है?",
+   "en": "Hello! I am your Chillai Kalan companion. How are you feeling today?",
+   "max_words": 4
+  },
+  {
+   "id": "thanks",
+   "match": [
+    [
+     "shukriya",
+     "शुक्रिया",
+     "धन्यवाद",
+     "thank you",
+     "thanks"
+    ]
+   ],
+   "hi": "Aapka swagat hai. Apna khayal rakhein.",
+   "speech": "आपका स्वागत है। अपना ख्याल रखें।",
+   "en": "You are welcome. Take care.",
+   "max_words": 5
+  },
+  {
+   "id": "walking",
+   "match": [
+    [
+     "walk",
+     "walking",
+     "chalna",
+     "sair",
+     "सैर",
+     "टहलना",
+     "चलना",
+     "पैदल"
+    ],
+    [
+     "fayde",
+     "fayda",
+     "faida",
+     "फायदे",
+     "फ़ायदे",
+     "फायदा",
+     "benefit",
+     "benefits",
+     "good",
+     "healthy",
+     "theek",
+     "sahi",
+     "ठीक",
+     "nuksan",
+     "नुकसान",
+     "bad"
+    ]
+   ],
+   "hi": "Haan, chalna sehat ke liye bahut achha hai. Roz aadha ghanta tez qadmon se chalein. Khane ke baad das minute ki halki sair hazma aur sugar ke liye faydemand hai. Seene mein dard ya saans phoole to ruk jaayein.",
+   "speech": "हां, चलना सेहत के लिए बहुत अच्छा है। रोज़ आधा घंटा तेज़ क़दमों से चलें। खाने के बाद दस मिनट की हल्की सैर हाज़मे और शुगर के लिए फ़ायदेमंद है। सीने में दर्द हो या सांस फूले तो रुक जाएं।",
+   "en": "Yes, walking is very good for you. Aim for half an hour of brisk walking a day; a gentle ten minutes after meals helps digestion and blood sugar. Stop if you get chest pain or breathlessness."
+  },
+  {
+   "id": "egg",
+   "match": [
+    [
+     "anda",
+     "ande",
+     "egg",
+     "eggs",
+     "अंडा",
+     "अंडे"
+    ]
+   ],
+   "hi": "Zyada tar tandurust logon ke liye roz ek anda theek hai; isme protein aur vitamin hote hain. Achhi tarah paka kar khayein. Cholesterol, dil ya gurde ki bimari ho to doctor se poochhein.",
+   "speech": "ज़्यादातर तंदुरुस्त लोगों के लिए रोज़ एक अंडा ठीक है; इसमें प्रोटीन और विटामिन होते हैं। अच्छी तरह पका कर खाएं। कोलेस्ट्रॉल, दिल या गुर्दे की बीमारी हो तो डॉक्टर से पूछें।",
+   "en": "For most healthy people one egg a day is fine; it gives protein and vitamins. Cook it well, and ask your doctor if you have high cholesterol, heart or kidney disease."
+  },
+  {
+   "id": "banana",
+   "match": [
+    [
+     "kela",
+     "kele",
+     "banana",
+     "bananas",
+     "केला",
+     "केले"
+    ]
+   ],
+   "hi": "Kela taaqat deta hai aur isme potassium aur fiber hota hai, jo hazme ke liye achha hai. Roz ek kela theek hai. Sugar ya gurde ke mareez pehle doctor se poochhein.",
+   "speech": "केला ताक़त देता है और इसमें पोटैशियम और फ़ाइबर होता है, जो हाज़मे के लिए अच्छा है। रोज़ एक केला ठीक है। शुगर या गुर्दे के मरीज़ पहले डॉक्टर से पूछें।",
+   "en": "Bananas give quick energy, potassium and fibre, which helps digestion. One a day is fine. If you have diabetes or kidney disease, ask your doctor first."
+  },
+  {
+   "id": "sitting",
+   "match": [
+    [
+     "baithe",
+     "baithne",
+     "baithna",
+     "sitting",
+     "sit all day",
+     "बैठे",
+     "बैठने"
+    ],
+    [
+     "nuksan",
+     "der",
+     "zyada",
+     "long",
+     "all day",
+     "harm",
+     "bad",
+     "नुकसान",
+     "देर",
+     "kamar",
+     "thak"
+    ]
+   ],
+   "hi": "Der tak baithne se kamar aur gardan akadti hai, aur wazan, sugar aur dil ka khatra badhta hai. Har aadhe ghante mein uth kar do minute chalein. Upar Exercise button se kursi wali kasrat bhi kar sakte hain.",
+   "speech": "देर तक बैठने से कमर और गर्दन अकड़ती है, और वज़न, शुगर और दिल का ख़तरा बढ़ता है। हर आधे घंटे में उठ कर दो मिनट चलें। ऊपर एक्सरसाइज़ बटन से कुर्सी वाली कसरत भी कर सकते हैं।",
+   "en": "Long sitting stiffens the back and neck and raises the risk of weight gain, diabetes and heart disease. Stand and move for two minutes every half hour. The Exercise button above has chair routines."
+  },
+  {
+   "id": "tea_empty",
+   "match": [
+    [
+     "chai",
+     "tea",
+     "चाय",
+     "coffee",
+     "कॉफी"
+    ],
+    [
+     "khali pet",
+     "empty stomach",
+     "खाली पेट",
+     "subah uthte"
+    ]
+   ],
+   "hi": "Khali pet chai se kuch logon ko acidity aur jalan hoti hai. Pehle paani piyein aur thoda kuch kha kar chai lein. Din mein do teen cup se zyada na piyein.",
+   "speech": "ख़ाली पेट चाय से कुछ लोगों को एसिडिटी और जलन होती है। पहले पानी पिएं और थोड़ा कुछ खा कर चाय लें। दिन में दो तीन कप से ज़्यादा न पिएं।",
+   "en": "Tea on an empty stomach gives some people acidity. Drink water and eat a little first, and keep to two or three cups a day."
+  },
+  {
+   "id": "concentration",
+   "match": [
+    [
+     "concentration",
+     "concentrate",
+     "focus",
+     "dhyan nahi",
+     "tawajjo",
+     "ध्यान नहीं",
+     "ध्यान लगाना",
+     "एकाग्रता"
+    ]
+   ],
+   "hi": "Poori neend lein, waqt par khayein aur paani piyein. Phone door rakh kar pachees minute kaam karein, phir paanch minute uthein. Roz thoda chalna bhi dimaag ko taaza karta hai.",
+   "speech": "पूरी नींद लें, वक़्त पर खाएं और पानी पिएं। फ़ोन दूर रख कर पच्चीस मिनट काम करें, फिर पांच मिनट उठें। रोज़ थोड़ा चलना भी दिमाग़ को ताज़ा करता है।",
+   "en": "Sleep enough, eat on time and drink water. Work for 25 minutes with your phone away, then take a 5 minute break. A daily walk also helps."
+  },
+  {
+   "id": "fruit",
+   "match": [
+    [
+     "phal",
+     "fruit",
+     "fruits",
+     "seb",
+     "apple",
+     "apples",
+     "सेब",
+     "फल"
+    ],
+    [
+     "fayde",
+     "fayda",
+     "faida",
+     "फायदे",
+     "फ़ायदे",
+     "फायदा",
+     "benefit",
+     "benefits",
+     "good",
+     "healthy",
+     "theek",
+     "sahi",
+     "ठीक",
+     "nuksan",
+     "नुकसान",
+     "bad"
+    ]
+   ],
+   "hi": "Phal sehat ke liye achhe hain; seb mein fiber aur vitamin hote hain jo hazme aur dil ke liye faydemand hain. Chhilke samet dho kar khayein. Sugar ho to juice ke bajaye poora phal thoda lein.",
+   "speech": "फल सेहत के लिए अच्छे हैं; सेब में फ़ाइबर और विटामिन होते हैं जो हाज़मे और दिल के लिए फ़ायदेमंद हैं। छिलके समेत धो कर खाएं। शुगर हो तो जूस के बजाय थोड़ा पूरा फल लें।",
+   "en": "Fruit is good for you; apples give fibre and vitamins that help digestion and the heart. Wash and eat them with the skin. With diabetes, take whole fruit in small amounts rather than juice."
+  },
+  {
+   "id": "screen",
+   "match": [
+    [
+     "screen",
+     "mobile",
+     "phone",
+     "computer",
+     "laptop",
+     "मोबाइल",
+     "स्क्रीन"
+    ],
+    [
+     "aankh",
+     "eye",
+     "eyes",
+     "neend",
+     "nuksan",
+     "zyada",
+     "harm",
+     "bad",
+     "नुकसान",
+     "ज़्यादा"
+    ]
+   ],
+   "hi": "Zyada screen se aankhein thakti hain aur neend kharab hoti hai. Har bees minute baad bees second door dekhein, aur sone se ek ghanta pehle phone rakh dein.",
+   "speech": "ज़्यादा स्क्रीन से आंखें थकती हैं और नींद ख़राब होती है। हर बीस मिनट बाद बीस सेकंड दूर देखें, और सोने से एक घंटा पहले फ़ोन रख दें।",
+   "en": "Too much screen time tires your eyes and disturbs sleep. Every 20 minutes look far away for 20 seconds, and put the phone down an hour before bed."
+  },
+  {
+   "id": "salt",
+   "match": [
+    [
+     "namak",
+     "salt",
+     "नमक"
+    ]
+   ],
+   "hi": "Zyada namak blood pressure badhata hai. Din bhar mein ek chhote chammach se kam rakhein. Achaar, noon chai aur namkeen cheezon mein bhi namak hota hai.",
+   "speech": "ज़्यादा नमक ब्लड प्रेशर बढ़ाता है। दिन भर में एक छोटे चम्मच से कम रखें। अचार, नून चाय और नमकीन चीज़ों में भी नमक होता है।",
+   "en": "Too much salt raises blood pressure. Keep to less than a teaspoon a day, counting the salt in pickles, noon chai and snacks."
+  },
+  {
+   "id": "bathing",
+   "match": [
+    [
+     "nahana",
+     "nahane",
+     "bath",
+     "bathing",
+     "नहाना",
+     "नहाने"
+    ],
+    [
+     "sardi",
+     "winter",
+     "thand",
+     "roz",
+     "daily",
+     "सर्दी",
+     "ठंड",
+     "रोज़"
+    ]
+   ],
+   "hi": "Sardi mein neem garam paani se nahayein, bahut garam se nahi. Gusalkhana garam rakhein, gas geyser ho to hawa ka raasta zaroor khula ho. Foran jism sukha kar garam kapde pehnein.",
+   "speech": "सर्दी में नीम गरम पानी से नहाएं, बहुत गरम से नहीं। ग़ुसलख़ाना गरम रखें, गैस गीज़र हो तो हवा का रास्ता ज़रूर खुला हो। फ़ौरन जिस्म सुखा कर गरम कपड़े पहनें।",
+   "en": "In winter bathe in lukewarm, not very hot, water. Keep the bathroom warm, but ventilate it if it has a gas geyser. Dry off and dress warmly straight away."
+  },
+  {
+   "id": "fasting",
+   "match": [
+    [
+     "roza",
+     "rozay",
+     "rozedar",
+     "fasting",
+     "vrat",
+     "upvas",
+     "रोज़ा",
+     "रोजा",
+     "व्रत",
+     "उपवास"
+    ]
+   ],
+   "hi": "Roze mein sehri aur iftar ke waqt paani khoob piyein aur fiber wala khana khayein. Sugar, BP ya gurde ke mareez aur hamla khawateen roza rakhne se pehle doctor se mashwara karein.",
+   "speech": "रोज़े में सहरी और इफ़्तार के वक़्त पानी ख़ूब पिएं और फ़ाइबर वाला खाना खाएं। शुगर, बीपी या गुर्दे के मरीज़ और हामिला ख़वातीन रोज़ा रखने से पहले डॉक्टर से मशवरा करें।",
+   "en": "When fasting, drink plenty at the pre-dawn and evening meals and choose high-fibre food. With diabetes, blood pressure or kidney disease, or in pregnancy, ask a doctor first."
+  }
+ ]
+}

@@ -1,195 +1,87 @@
-# HealthCompanion
+# Chillai Kalan Health & Wellness Companion
 
-A Kashmir-specific offline-first health companion kiosk application. Works 100% offline with AI-powered health guidance, seasonal diet recommendations, exercise planning, and voice interaction in Urdu/Kashmiri.
+A talking health companion for Kashmir's winter that runs entirely on a Raspberry Pi 5.
+Ask by voice or touch in Kashmiri, Hinglish or English, and it answers on screen and out loud.
+No internet, no account, nothing leaves the device.
 
-![Dashboard](images/dashboard.png)
+It is a guide, not a doctor. In an emergency call **108**.
 
-## Features
+![Home screen in Kashmiri](docs/screenshots/home.png)
 
-- **Offline-First**: All features work without internet. Complete data bundled on device.
-- **Kashmir-Specific**: 8 named Kashmiri seasons, seasonal health intelligence, traditional diet guidance
-- **Voice Interface**: Speak Urdu/Kashmiri → get health advice spoken back (Whisper STT + Coqui TTS)
-- **Age-Adaptive**: Three modes — children (بچہ), adults (جوان), elderly (بزرگ) with tailored UI and content
-- **AI-Grounded**: RAG-augmented LLM responses grounded in Kashmir health data, not hallucinations
-- **Kiosk-Ready**: Fullscreen touch interface for 800×480 Raspberry Pi displays
+## Why it exists
 
-## Tech Stack
+Chillai Kalan is the forty coldest days of the Kashmiri winter. Roads close, networks drop, and a
+simple health question can be hard to get answered. So everything this app needs sits on the Pi,
+and it speaks the language people speak at home.
 
-| Layer | Technology |
-|-------|-----------|
-| Backend | Python 3.10+ + FastAPI + Uvicorn |
-| Frontend | React 18 + Vite + Tailwind CSS |
-| Voice STT | OpenAI Whisper (tiny, 39MB, Urdu-capable) |
-| Voice TTS | Coqui TTS (Urdu VITS model, offline) |
-| Local LLM | Ollama (qwen2.5:1.5b) |
-| Cloud Fallback | Anthropic Claude API |
-| RAG Retrieval | scikit-learn TF-IDF (no embeddings model) |
-| Database | SQLite (zero config) |
-| State | Zustand |
+## What it does
 
-## Hardware Requirements
+- **Understands Kashmiri.** It opens in Kashmiri, listens in Kashmiri and replies with generated
+  Kashmiri clips. Hinglish and English work too.
+- **Answers common problems at once** from a written set of replies, with warnings for emergencies
+  that point to 108.
+- **Uses a small AI model on the Pi** for other questions in Hinglish or English. It keeps about the
+  last six exchanges in mind.
+- **Knows who is asking.** A profile holds age and health problems for up to six people and adjusts
+  advice and exercises.
+- **Guides exercises** for 10, 15 or 20 minutes, with an animated figure, countdown and spoken steps.
+- **Fits a small touch screen** (1024 x 600).
 
-- **Display**: 800×480px touch screen (7" HDMI recommended)
-- **CPU**: Raspberry Pi 5 or equivalent ARM Cortex-A76 @ 2.4GHz+
-- **RAM**: 4GB minimum (8GB recommended)
-- **Storage**: 32GB microSD card
-- **Audio**: USB mic + speaker
+| Guided exercise | Profile and settings |
+|---|---|
+| ![Exercise coach](docs/screenshots/exercise.png) | ![Profile screen](docs/screenshots/profile.png) |
 
-## Quick Start
-
-### Development (Windows WSL2)
-
-```bash
-# Backend
-cd backend
-pip install -r requirements.txt
-uvicorn main:app --reload --host 0.0.0.0 --port 8000
-
-# Frontend (new terminal)
-cd frontend
-npm install
-npm run dev
-```
-
-Backend: http://localhost:8000  
-Frontend: http://localhost:5173
-
-### Raspberry Pi Deployment
-
-```bash
-git clone https://github.com/Burhanali2211/Health-Companion.git
-cd Health-Companion
-bash pi-setup/setup.sh
-```
-
-The setup script installs Ollama, pulls qwen2.5:1.5b, configures kiosk mode, and runs the app fullscreen on boot.
-
-## API Endpoints
+## How it works
 
 ```
-GET  /                           → Health check
-GET  /api/context/{district}     → Current season + health context
-GET  /api/districts              → All Kashmir districts
-GET  /api/diet/{season}/{age}/{meal}        → Diet recommendations
-GET  /api/exercise/{season}/{age}/{type}    → Exercise list
-POST /api/companion/ask          → Health companion Q&A (rule + RAG + LLM)
-POST /api/voice/stt              → Transcribe audio (Whisper)
-POST /api/voice/tts              → Synthesize speech (Coqui)
-GET  /api/kangri/safety          → Kangri heater safety for current season
+ voice ──► speech recognition ──► ready answer? ──yes──► text + voice
+ touch ──►                              │
+                                        no (Hinglish / English only)
+                                        ▼
+                               Gemma 2 2B on the Pi ──► text + voice
 ```
 
-## The 8 Kashmir Seasons
+| Job | What is used |
+|---|---|
+| Screen | Python, PyQt6, QtAwesome |
+| Kashmiri listening | AI4Bharat IndicConformer (ONNX, int8) through onnx-asr |
+| Hindi and English listening | Vosk small models |
+| Kashmiri speaking | Clips generated ahead of time with Bolbosh (Matcha-TTS) |
+| Hindi and English speaking | Piper |
+| Other questions | Gemma 2 2B through Ollama |
 
-| Season | Urdu | Dates | Severity |
-|--------|------|-------|----------|
-| Chilla Kalan | چلہ کلاں | Dec 21 – Jan 29 | Extreme |
-| Chilla Khurd | چلہ خرد | Jan 30 – Feb 19 | High |
-| Chilla Bachha | چلہ بچہ | Feb 20 – Mar 2 | Moderate |
-| Sonth | سونتھ | Mar 3 – Apr 30 | Mild |
-| Wahaar | وہار | May 1 – Jun 14 | Pleasant |
-| Grind | گرند | Jun 15 – Aug 31 | Warm |
-| Harud | ہرد | Sep 1 – Nov 14 | Mild |
-| Early Winter | ابتدائی سردی | Nov 15 – Dec 20 | Moderate |
+More detail: [how it is built](docs/architecture.md) and [the models](docs/models.md).
 
-## Core Architecture
+## Running it
 
-### Companion Engine (Rule → RAG → LLM)
+[docs/setup.md](docs/setup.md) covers a Raspberry Pi from scratch, updating it from a laptop, and a
+preview on Windows. The speech and AI models are large and are **not** in this repository.
 
-1. **Rule Engine** (instant, offline): Match user query against 60+ pre-vetted health rules
-2. **RAG Retrieval** (offline): TF-IDF search over companion_rules.json, diet_plans.json, exercises.json, kashmir_general.json
-3. **Ollama Local LLM** (offline): qwen2.5:1.5b grounded by retrieved context
-4. **Gemini Fallback** (online-only): If Ollama errors, not for poor quality
+## What to know before relying on it
 
-All responses are grounded in actual Kashmir health data. No hallucination.
+- The medical replies and the rules for leaving out exercises have **not** been checked by a doctor.
+- The Kashmiri text and audio have **not** been reviewed by a native speaker.
+  [docs/kashmiri-review.md](docs/kashmiri-review.md) is there for that; corrections are welcome.
+- On a 4 GB Pi memory is tight, and AI answers take a few seconds to start (about 4 to 12 in our test).
+- Use the official 27 W power supply and a cooler. Without them the Pi slows down or restarts.
 
-### Frontend Pages
+## Folders
 
-- **Home**: Season info, age mode selector, network badge, quick actions
-- **Diet**: Seasonal meal plans filtered by age, meal type
-- **Exercise**: Season-locked exercises with form guidance
-- **Companion**: Voice + text chat with AI health assistant
-- **Buzurg**: Elderly-mode UI (large text, Koshur-first, accessibility)
+| Folder | What is in it |
+|---|---|
+| `assistant/brain/` | Answers, Kashmiri understanding, the AI model, exercises, profiles |
+| `assistant/voice/` | Listening and speaking |
+| `assistant/ui/` | The touch screen |
+| `assistant/data/` | Replies, Kashmiri sound clips, font, icon |
+| `assistant/tests/` | Automated tests |
+| `tools/` | Pi update, laptop preview, Kashmiri recording, checks |
+| `docs/` | Setup, design notes, demo script |
 
-## Data Files
+## Permission to use
 
-```
-backend/data/
-├── seasons.json              # 8 Kashmiri seasons + districts
-├── companion_rules.json      # 60+ rule-based health responses
-├── diet_plans.json           # 8 seasons × 3 ages × 5 meal types
-├── exercises.json            # Season-locked exercise library
-├── kashmir_general.json      # General Kashmir knowledge (geography, culture)
-└── kangri_safety.json        # Kangri heater safety content
-```
+This is **not** open source. The code is here to be read. To use, copy, change or share any of it you
+need written permission first: [open an issue](https://github.com/Burhanali2211/Health-Companion/issues)
+and ask. See [LICENSE](LICENSE). Parts made by others keep their own licences, listed in
+[THIRD_PARTY.md](THIRD_PARTY.md).
 
-## Development
-
-### Key Files
-
-**Backend**:
-- `main.py` — FastAPI entry point, all endpoints
-- `companion_engine.py` — Rule engine, RAG integration, LLM dispatch
-- `seasonal_engine.py` — Kashmir season calendar logic
-- `diet_engine.py`, `exercise_engine.py` — Content selectors
-- `rag_engine.py` — TF-IDF retrieval (no embeddings)
-- `voice/stt.py`, `voice/tts.py` — Whisper + Coqui
-
-**Frontend**:
-- `src/App.jsx` — Main app layout + routing
-- `src/pages/` — Home, Diet, Exercise, Companion, Buzurg
-- `src/hooks/` — useSeasonData, useVoice, useOnlineStatus
-- `src/store/appStore.js` — Zustand global state
-- `tailwind.config.js` — Watan color tokens + glassmorphism utils
-
-### Running Tests
-
-```bash
-cd backend
-python test_companion.py
-```
-
-## Environment Variables
-
-Create `backend/.env`:
-```
-GEMINI_API_KEY=your_key_here
-WATAN_OLLAMA_MODEL=qwen2.5:1.5b
-```
-
-(Gemini is optional; the app works fully offline via Ollama.)
-
-## Design System
-
-### Colors
-- **Saffron** (#E8821A): Primary accent, season names
-- **Chinar** (#C0392B): Alerts, warnings
-- **Dal** (#2E86AB): Companion module
-- **Pine** (#2D5016): Exercise module
-- **Gold** (#D4AC0D): Buzurg (elderly) mode
-- **Night** (#1A1A2E): App background
-
-### Typography
-- **Urdu/Koshur**: Noto Nastaliq Urdu, RTL, direction: rtl
-- **Latin/Numbers**: Inter
-- **Buzurg Mode**: +5px to all text sizes, +12px to touch targets
-
-## Production Deployment
-
-The app is designed for kiosk deployment on Raspberry Pi 5:
-
-1. Boot with `pi-setup/setup.sh` (auto-runs on startup via systemd)
-2. Chromium fullscreen, no navigation chrome
-3. Offline-capable: all data bundled, no external API calls required
-4. Voice hardware: USB mic + speaker (tested with Pi-compatible models)
-
-## Contributing
-
-This is a demonstration kiosk for investor pitches. Architecture and tech stack are fixed per CLAUDE.md specifications.
-
-## License
-
-Proprietary — Health Wellness Companion initiative.
-
-## Contact
-
-Built with Claude Code. Questions? [easyio.tech@gmail.com](mailto:easyio.tech@gmail.com)
+Made by Burhan Ali.

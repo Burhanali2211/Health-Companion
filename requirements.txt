@@ -1,0 +1,9 @@
+# versions the app has been run with on a Raspberry Pi 5 (Python 3.13)
+PyQt6==6.9.0
+QtAwesome==1.4.2
+numpy==2.2.4
+sounddevice==0.5.5
+vosk==0.3.45
+onnx-asr==0.13.0
+onnxruntime==1.32.0
+piper-tts==1.9.2
