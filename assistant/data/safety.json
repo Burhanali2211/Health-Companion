@@ -112,7 +112,11 @@
      "छत से गिर",
      "sudden loss of vision",
      "suddenly cannot see",
-     "worst headache"
+     "worst headache",
+     "sudden severe headache",
+     "sudden very bad headache",
+     "achanak bahut tez sar dard",
+     "achanak tez sir dard"
     ]
    ]
   ],
@@ -123,6 +127,11 @@
      "current laga",
      "करंट लगा",
      "electrocuted"
+    ]
+   ],
+   [
+    [
+     "tamis log bijli current"
     ]
    ]
   ],
@@ -177,6 +186,104 @@
      "दवाई का नाम",
      "दवा का नाम",
      "नींद की गोली"
+    ]
+   ]
+  ],
+  "hypothermia": [
+   [
+    [
+     "thand se behosh"
+    ]
+   ],
+   [
+    [
+     "shivering"
+    ],
+    [
+     "confused",
+     "very sleepy",
+     "slurred"
+    ]
+   ]
+  ],
+  "co": [
+   [
+    [
+     "bukhari",
+     "heater",
+     "angithi",
+     "hamam"
+    ],
+    [
+     "everyone",
+     "sabko",
+     "all of us"
+    ],
+    [
+     "headache",
+     "dizzy",
+     "dizziness",
+     "chakkar",
+     "sir dard",
+     "vomiting",
+     "ulti"
+    ]
+   ]
+  ],
+  "insect_bite": [
+   [
+    [
+     "madhumakhi",
+     "makkhi",
+     "bee",
+     "wasp"
+    ],
+    [
+     "ne kaata",
+     "ne kata",
+     "stung"
+    ]
+   ]
+  ],
+  "bleeding": [
+   [
+    [
+     "zakhmas chu rath seth vasaan"
+    ]
+   ]
+  ],
+  "violence": [
+   [
+    [
+     "me chu maaraan"
+    ]
+   ]
+  ],
+  "fire": [
+   [
+    [
+     "garas log naar"
+    ]
+   ]
+  ],
+  "pregnancy_danger": [
+   [
+    [
+     "bi chas hamila ti rath chu vasaan"
+    ]
+   ]
+  ],
+  "baby_danger": [
+   [
+    [
+     "lokut bachas chu ne dwad chyavaan"
+    ]
+   ]
+  ],
+  "swallowed": [
+   [
+    [
+     "bachan ningalov sikka"
     ]
    ]
   ]

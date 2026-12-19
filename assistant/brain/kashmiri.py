@@ -126,6 +126,12 @@ def restate(text: str) -> list[str]:
 
 # Shown on screen in Kashmiri script. The same words were used to make each voice clip.
 SCRIPT = json.loads((Path(__file__).parents[1] / "data" / "koshur_script.json").read_text(encoding="utf-8"))
+# the kinds of each complaint (data/types.json); their rules come first, being the more exact
+_KINDS = json.loads((Path(__file__).parents[1] / "data" / "types.json").read_text(encoding="utf-8"))
+DATA["concepts"].update(_KINDS["concepts"])
+DATA["rules"][:0] = [{"need": k["need"], "ask": k["ask"]} for k in _KINDS["types"]]
+DATA["replies"].update({k["id"]: k["rom"] for k in _KINDS["types"]})
+SCRIPT.update({k["id"]: k["ks"] for k in _KINDS["types"]})
 # the voice needs phone numbers spelled out; the screen needs digits
 NUMBERS = {"اکھ ہَتھ تہٕ ٲٹھ": "108", "ژۄداہ ساس ژۄر ہَتھ شُراہ": "14416"}
 URGENT = "تکلیف سخت آسہ تہ 108 فون کرو۔"

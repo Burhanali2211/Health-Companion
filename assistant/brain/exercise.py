@@ -246,7 +246,8 @@ ROUTINES = (
 
 # Only stiffness and body aches: exercise is not the answer to most problems.
 SUGGEST = {"neck_pain": "neck", "back_pain": "back", "joint_pain": "legs", "stiff_cold": "hands",
-           "sitting": "warmup", "exercise": "warmup"}
+           "sitting": "warmup", "exercise": "warmup",
+           "head_back": "neck", "back_sitting": "back", "back_upper": "back", "knee_stairs": "legs", "knee_morning": "legs", "shoulder": "neck", "hand_pain": "hands", "foot_pain": "legs"}
 
 
 @dataclass(frozen=True)

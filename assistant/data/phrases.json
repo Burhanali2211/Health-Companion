@@ -1,0 +1,222 @@
+{
+ "blocked_nose": [
+  "nose is blocked",
+  "nose blocked",
+  "blocked nose"
+ ],
+ "hot_weather": [
+  "very hot",
+  "bahut garmi"
+ ],
+ "heartbeat": [
+  "heart is beating fast",
+  "heart beats fast",
+  "heart is racing",
+  "dil chu tez dubraan"
+ ],
+ "infection": [
+  "have an infection",
+  "infection ho gaya",
+  "infection hai",
+  "me chu infection gomut"
+ ],
+ "heat": [
+  "heat exhaustion",
+  "heat stroke",
+  "garmi lag gayi",
+  "loo lag gayi",
+  "me chu garmi lajmich"
+ ],
+ "shivering": [
+  "kampkampi lag",
+  "kaanp raha hoon",
+  "i am shivering"
+ ],
+ "weight_gain": [
+  "wazan kaise badha",
+  "wazan badhana",
+  "gain weight",
+  "wazan kaise badhayein",
+  "vazan kaise badhayein"
+ ],
+ "memory": [
+  "keep forgetting",
+  "i forget things"
+ ],
+ "night_urine": [
+  "urine many times at night",
+  "pee many times at night",
+  "urine at night"
+ ],
+ "milk": [
+  "doodh peena",
+  "milk good"
+ ],
+ "appetite": [
+  "do not feel hungry",
+  "don t feel hungry",
+  "not feeling hungry",
+  "no appetite"
+ ],
+ "digestion": [
+  "food does not digest",
+  "not digesting",
+  "khana hazam"
+ ],
+ "sweating": [
+  "paseena aata",
+  "sweat too much",
+  "sweating too much"
+ ],
+ "anaemia": [
+  "low blood",
+  "khoon ki kami"
+ ],
+ "weakness": [
+  "feel weak",
+  "feeling weak"
+ ],
+ "heart_health": [
+  "heart healthy",
+  "dil ko sehatmand"
+ ],
+ "wound": [
+  "small cut",
+  "got a cut"
+ ],
+ "chilblains": [
+  "red and itchy from cold",
+  "toes are red",
+  "ungliyan sooj",
+  "chilblain",
+  "chilblains"
+ ],
+ "vaccine": [
+  "be vaccinated",
+  "teeka kab",
+  "vaccination"
+ ],
+ "hair": [
+  "hair is falling",
+  "hair fall",
+  "hairfall"
+ ],
+ "diet": [
+  "eat to stay healthy",
+  "sehat ke liye kya khay",
+  "sehat ke liye kya khayein"
+ ],
+ "feeling_good": [
+  "i am feeling good",
+  "feeling good today"
+ ],
+ "walking": [
+  "paidal chalna",
+  "walking good"
+ ],
+ "sitting": [
+  "baitha rehta",
+  "baithi rehti",
+  "sit all day",
+  "bi chus saarsi dohas behith"
+ ],
+ "tea_empty": [
+  "khaali pet chai",
+  "khali pet chai",
+  "tea on an empty stomach",
+  "khaali yad chai chyon"
+ ],
+ "concentration": [
+  "dhyaan nahi lagta",
+  "cannot concentrate"
+ ],
+ "fruit": [
+  "kaunsa phal",
+  "which fruit"
+ ],
+ "screen": [
+  "use my phone too much",
+  "phone zyada",
+  "screen time",
+  "bi chus phone seth vuchaan"
+ ],
+ "bathing": [
+  "should i bathe",
+  "sardi mein nahana"
+ ],
+ "fasting": [
+  "while fasting",
+  "roze mein"
+ ],
+ "heart_winter": [
+  "heart problems more in winter",
+  "sardi mein dil ka",
+  "vandas manz dil hund khayaal"
+ ],
+ "kashmir_lake": [
+  "how was kashmir formed",
+  "kashmir kaise bana"
+ ],
+ "frozen_pipes": [
+  "pipe has frozen",
+  "frozen pipe",
+  "nal jam gaya"
+ ],
+ "snow_work": [
+  "shovel snow",
+  "barf hataate",
+  "barf hatate",
+  "barf saaf karte"
+ ],
+ "offline": [
+  "internet chahiye",
+  "need internet"
+ ],
+ "elder_care": [
+  "care for old people",
+  "buzurgon ka khayal",
+  "care for elders"
+ ],
+ "child_care": [
+  "keep children safe",
+  "bachon ka khayal"
+ ],
+ "winter_walk": [
+  "walk in winter",
+  "sardi mein sair"
+ ],
+ "freeze": [
+  "frozen dal",
+  "frozen lake",
+  "jami hui dal",
+  "jami hui jheel"
+ ],
+ "icicles": [
+  "icicle",
+  "icicles",
+  "barf ki salakh",
+  "barf ki salakhein",
+  "salakhein khatarnak"
+ ],
+ "mood": [
+  "low in winter",
+  "sad in winter",
+  "sardi mein dil udaas"
+ ],
+ "baby_feeding": [
+  "doodh theek se nahi peeta",
+  "doodh theek se nahi peeti"
+ ],
+ "blood_seen": [
+  "latrinas manz chu rath"
+ ],
+ "stiff_cold": [
+  "athi chi turi seeth akadith"
+ ],
+ "unwell": [
+  "me chu ne jaan baasaan"
+ ],
+ "medicine": [
+  "kus davaa khyimai"
+ ]
+}

@@ -23,6 +23,17 @@ for _entry in _KASHMIR["emergency"] + _DATA["emergency"] + _DATA["common"]:
         _match = _entry["match"]
         _entry["match"] = (_match if isinstance(_match[0][0], list) else [_match]) + _more
 _DATA["emergency"] = _DATA["emergency"] + _SAFETY["emergency"]
+for _entry in _SAFETY["emergency"]:
+    _more = _SAFETY["more_words"].get(_entry["id"])
+    if _more:
+        _match = _entry["match"]
+        _entry["match"] = (_match if isinstance(_match[0][0], list) else [_match]) + _more
+
+# one reply for each kind of a complaint, tried before the general reply for that part of the body
+_TYPES = json.loads((Path(__file__).parents[1] / "data" / "types.json").read_text(encoding="utf-8"))["types"]
+_DATA["common"] = _TYPES + _DATA["common"]
+# telling phrases: each names its answer outright, so a broader entry cannot take the question
+_PHRASES = json.loads((Path(__file__).parents[1] / "data" / "phrases.json").read_text(encoding="utf-8"))
 
 
 @dataclass
@@ -173,6 +184,9 @@ def _find(text: str, style: str) -> Answer | None:
     if _hit(queries, {"match": _KASHMIR["fact_match"]}):
         return _answer({**next(_facts), "id": "fact"}, style, False)
     unknown = _KASHMIR["fallback"]
+    for entry in _KASHMIR["topics"] + _DATA["common"]:
+        if entry["id"] in _PHRASES and _hit(queries, {"match": [_PHRASES[entry["id"]]]}):
+            return _answer(entry, style, False)
     # Kashmir topics first, then health topics; the general winter advice only if nothing else fits.
     for entry in topics + sorted(_DATA["common"], key=lambda e: e["id"] == "winter"):
         if entry["id"] == "winter" and _hit(queries, unknown):

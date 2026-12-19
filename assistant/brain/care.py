@@ -50,7 +50,8 @@ LINES = {
 
 _NOT_HEALTH = {"greeting", "thanks", "good_morning", "good_night", "feeling_good", "goodbye", "who",
                "kashmir_unknown", "koshur_unknown"}
-_EXERTION = {"exercise", "walking", "sitting", "winter", "bathing", "stiff_cold", "weakness", "headache", "stress"}
+_EXERTION = {"exercise", "walking", "sitting", "winter", "bathing", "stiff_cold", "weakness", "headache", "stress",
+             "head_side", "head_back", "head_screen", "head_fever"}
 _SALT = {"diet", "salt", "tea_empty", "winter"}
 _UNSTEADY = {"exercise", "walking", "sitting", "bathing", "weakness", "fasting", "hot_weather", "heat"}
 _MOVING = {"exercise", "walking", "sitting"}

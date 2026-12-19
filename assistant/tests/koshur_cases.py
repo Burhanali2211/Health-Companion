@@ -163,7 +163,7 @@ dil chum vamun yivaan|vomiting
 raatas chus bedaar rozaan|sleep
 kala chum gobaan|headache
 koth chum suzith|joint_pain
-athas chum dod|joint_pain
+athas chum dod|hand_pain
 dandas chum kyom|tooth
 achan chu aab vasaan|eyes
 achh chim vozlith|eyes

@@ -1,0 +1,1250 @@
+{
+ "concepts": {
+  "v_side": [
+   "akis taraphas",
+   "akis tarfi",
+   "اکس طرفس"
+  ],
+  "v_backhead": [
+   "pathkin",
+   "pata kin",
+   "پتھ کنہ"
+  ],
+  "v_phone": [
+   "phone",
+   "phonas",
+   "فون"
+  ],
+  "v_upper": [
+   "hyor",
+   "ہیور"
+  ],
+  "v_lower": [
+   "bon",
+   "بون"
+  ],
+  "v_right": [
+   "dachhin",
+   "dachin",
+   "دچھن"
+  ],
+  "v_burn": [
+   "zaalun",
+   "zalun",
+   "زالن"
+  ],
+  "v_leg": [
+   "zangi taam",
+   "zangi",
+   "زنگہ تام"
+  ],
+  "v_lift": [
+   "gob tulith",
+   "gob tulni",
+   "گوب تلتھ"
+  ],
+  "v_sit": [
+   "behith",
+   "بہتھ"
+  ],
+  "v_stairs": [
+   "heri",
+   "heer",
+   "ہیرِ"
+  ],
+  "v_fall": [
+   "vasith",
+   "pyos",
+   "وستھ"
+  ],
+  "v_morning": [
+   "subhan",
+   "subhas",
+   "صبحس"
+  ],
+  "v_shoulder": [
+   "phyak",
+   "phyakis",
+   "fyak",
+   "پھیکس"
+  ],
+  "v_hand": [
+   "athas",
+   "اتھس"
+  ],
+  "v_foot": [
+   "khoras",
+   "کھورس"
+  ],
+  "v_night": [
+   "raat",
+   "raatas",
+   "راتس"
+  ],
+  "v_cramp": [
+   "khichun",
+   "khichaan",
+   "کھچن"
+  ],
+  "v_body": [
+   "badnas",
+   "saaris badnas",
+   "بدنس"
+  ],
+  "v_cold": [
+   "turun",
+   "ترن"
+  ],
+  "v_swallow": [
+   "ningalni",
+   "nginas",
+   "ننگلنہ"
+  ],
+  "v_phlegm": [
+   "balgam",
+   "بلغم"
+  ],
+  "v_days": [
+   "treyn dohan",
+   "ترین دوہن"
+  ],
+  "v_swell": [
+   "suzun",
+   "suzith",
+   "سزن"
+  ],
+  "v_urine": [
+   "peshaabas",
+   "peshabas",
+   "peshaab",
+   "پیشابس"
+  ]
+ },
+ "types": [
+  {
+   "id": "head_side",
+   "match": [
+    [
+     "one side of my head",
+     "one side headache",
+     "one sided headache",
+     "half head",
+     "aadha sir",
+     "aadhe sir",
+     "आधे सिर",
+     "आधा सिर"
+    ]
+   ],
+   "en": "One-sided throbbing pain can be migraine. Rest in a dark quiet room, sip water and eat something light. See a doctor if it keeps coming back.",
+   "hi": "Aadhe sir ka dard migraine ho sakta hai. Andhere, shaant kamre mein aaram karein, paani piyein aur halka kuch khayein. Baar baar ho to doctor ko dikhayein.",
+   "speech": "आधे सिर का दर्द माइग्रेन हो सकता है। अंधेरे, शांत कमरे में आराम करें, पानी पिएं और हल्का कुछ खाएं। बार बार हो तो डॉक्टर को दिखाएं।",
+   "ks": "کَلَس اَکِس طرفس دود ہیٚکہِ مایگرین ٲسِتھ۔ اَنہِ گَٹِس کُٹھِس مَنٛز آرام کٔرِو تہٕ آب چیٚیِو۔ بار بار گَژھِ تہٕ ڈاکٹرَس ہٲوِو۔",
+   "rom": "Kalas akis taraphas dod hyaki migraine aasith. Ane gatis kuthis manz aaram kariv ti aab chiv. Baar baar gatshi ti doctoras haaviv.",
+   "need": [
+    "v_side",
+    "head",
+    "pain"
+   ],
+   "ask": "one side headache",
+   "q": [
+    "One side of my head is throbbing",
+    "mere aadhe sir mein dard hai",
+    "me chu kalas akis taraphas dod"
+   ],
+   "ex": null
+  },
+  {
+   "id": "head_back",
+   "match": [
+    [
+     "back of my head",
+     "back of head",
+     "back of the head",
+     "sir ke peeche",
+     "sar ke peeche",
+     "सिर के पीछे"
+    ]
+   ],
+   "en": "Pain at the back of the head often comes from a tight neck or high blood pressure. Rest, use a warm cloth on the neck and check your BP.",
+   "hi": "Sir ke peeche ka dard aksar gardan ke tanaav ya high BP se hota hai. Aaram karein, gardan par garam sek dein aur BP check karwayein.",
+   "speech": "सिर के पीछे का दर्द अक्सर गर्दन के तनाव या हाई बीपी से होता है। आराम करें, गर्दन पर गर्म सेंक दें और बीपी चेक करवाएं।",
+   "ks": "کَلَس پَتھ کِنہِ دود چھُ اکثر گردنہِ ہُنٛد تناو یا ہاے بی پی۔ آرام کٔرِو، گردنہِ شیک دِیِو تہٕ بی پی چیٚک کٔرناوِو۔",
+   "rom": "Kalas pathkin dod chu aksar gardan hund tanaav ya high BP. Aaram kariv, gardanas shek diyiv ti BP check karaaviv.",
+   "need": [
+    "v_backhead",
+    "head",
+    "pain"
+   ],
+   "ask": "pain at back of head",
+   "q": [
+    "I have pain at the back of my head",
+    "sir ke peeche dard hai",
+    "me chu kalas pathkin dod"
+   ],
+   "ex": "neck"
+  },
+  {
+   "id": "head_screen",
+   "match": [
+    [
+     "headache",
+     "head pain",
+     "sar dard",
+     "sir dard",
+     "sar mein dard",
+     "sir mein dard",
+     "head",
+     "सिर",
+     "सर"
+    ],
+    [
+     "phone",
+     "screen",
+     "computer",
+     "mobile",
+     "reading",
+     "laptop",
+     "फ़ोन",
+     "फोन",
+     "मोबाइल"
+    ]
+   ],
+   "en": "This sounds like eye strain. Every twenty minutes look far away for twenty seconds, lower the screen brightness and drink water. Get your eyes tested if it stays.",
+   "hi": "Yeh aankhon ki thakan lagti hai. Har bees minute mein bees second door dekhein, screen ki roshni kam karein aur paani piyein. Rahe to aankh check karwayein.",
+   "speech": "यह आंखों की थकान लगती है। हर बीस मिनट में बीस सेकंड दूर देखें, स्क्रीन की रोशनी कम करें और पानी पिएं। रहे तो आंख चेक करवाएं।",
+   "ks": "یہِ چھےٚ اَچھَن ہٕنٛز تھَکاوَٹھ۔ پرٛتھ وُہ مِنَٹ پَتہٕ دوٗر وُچھِو تہٕ فونُک گاش کَم کٔرِو۔ دود روزِ تہٕ اَچھ چیٚک کٔرناوِو۔",
+   "rom": "Yi che achan hinz thakawath. Prath vuh minute pati door vuchiv ti phonuk gaash kam kariv. Dod rozi ti achh check karaaviv.",
+   "need": [
+    "v_phone",
+    "head",
+    "pain"
+   ],
+   "ask": "headache from phone screen",
+   "q": [
+    "I get a headache after looking at my phone",
+    "phone dekhne se sir dard hota hai",
+    "phone vuchnas pati chu kalas dod"
+   ],
+   "ex": null
+  },
+  {
+   "id": "head_fever",
+   "match": [
+    [
+     "headache",
+     "head pain",
+     "sar dard",
+     "sir dard",
+     "sar mein dard",
+     "sir mein dard",
+     "head",
+     "सिर",
+     "सर"
+    ],
+    [
+     "fever",
+     "bukhar",
+     "बुखार"
+    ]
+   ],
+   "en": "Fever with headache: rest, drink plenty of fluids and check your temperature. If the neck is stiff, you are confused, or it is very high, call 108.",
+   "hi": "Bukhar ke saath sir dard: aaram karein, khoob paani piyein aur temperature dekhein. Gardan akde, behki baatein hon ya bukhar bahut tez ho to 108 par call karein.",
+   "speech": "बुखार के साथ सिर दर्द: आराम करें, खूब पानी पिएं और बुखार नापें। गर्दन अकड़े, बहकी बातें हों या बुखार बहुत तेज़ हो तो एक सौ आठ पर कॉल करें।",
+   "ks": "تَپھ تہٕ کَلَس دود: آرام کٔرِو تہٕ واریاہ آب چیٚیِو۔ گردن تُرِ یا تَپھ سخت آسہِ تہٕ 108 نمبرَس فون کٔرِو۔",
+   "rom": "Taph ti kalas dod: aaram kariv ti vaariyah aab chiv. Gardan turi ya taph sakht aasi ti 108 phone kariv.",
+   "need": [
+    "fever",
+    "head"
+   ],
+   "ask": "fever with headache",
+   "q": [
+    "I have fever with headache",
+    "bukhar ke saath sir dard hai",
+    "me chu tap ti kalas dod"
+   ],
+   "ex": null
+  },
+  {
+   "id": "stomach_upper",
+   "match": [
+    [
+     "upper stomach",
+     "upper part of my stomach",
+     "upper abdomen",
+     "pet ke upar",
+     "upar ke pet",
+     "पेट के ऊपर"
+    ],
+    [
+     "pain",
+     "ache",
+     "dard",
+     "hurts",
+     "दर्द",
+     "burning",
+     "jalan",
+     "जलन"
+    ]
+   ],
+   "en": "Upper stomach pain after food is often acidity. Eat small meals, avoid spicy and fried food and do not lie down for two hours. If it spreads to the chest, call 108.",
+   "hi": "Khane ke baad pet ke upar dard aksar acidity hota hai. Thoda thoda khayein, teekha aur tala hua na khayein, aur do ghante na letein. Dard seene tak jaaye to 108 call karein.",
+   "speech": "खाने के बाद पेट के ऊपर दर्द अक्सर एसिडिटी होता है। थोड़ा थोड़ा खाएं, तीखा और तला हुआ न खाएं, और दो घंटे न लेटें। दर्द सीने तक जाए तो एक सौ आठ पर कॉल करें।",
+   "ks": "یڈِ ہیٚور دود چھُ اکثر تیزابِیَت۔ کَم کَم کھیٚیِو، مرچہٕ تہٕ تٔلِتھ کھیٛن مہٕ کھیٚیِو۔ دود سیٖنَس تام واتہِ تہٕ 108 فون کٔرِو۔",
+   "rom": "Yadi hyor dod chu aksar acidity. Kam kam khyiv, martsi ti talith khyon ma khyiv. Dod seenas taam vaati ti 108 phone kariv.",
+   "need": [
+    "v_upper",
+    "stomach",
+    "pain"
+   ],
+   "ask": "upper stomach pain",
+   "q": [
+    "I have pain in my upper stomach after eating",
+    "khane ke baad pet ke upar dard hota hai",
+    "me chu yad hyor dod"
+   ],
+   "ex": null
+  },
+  {
+   "id": "stomach_lower",
+   "match": [
+    [
+     "lower stomach",
+     "lower abdomen",
+     "lower belly",
+     "pet ke neeche",
+     "neeche ke pet",
+     "पेट के नीचे"
+    ],
+    [
+     "pain",
+     "ache",
+     "dard",
+     "hurts",
+     "दर्द"
+    ]
+   ],
+   "en": "Lower stomach pain can come from constipation, gas, urine infection or periods. Drink water and rest. See a doctor if it burns when passing urine or lasts over a day.",
+   "hi": "Pet ke neeche dard kabz, gas, peshab ke infection ya mahwari se ho sakta hai. Paani piyein aur aaram karein. Peshab mein jalan ho ya ek din se zyada rahe to doctor ko dikhayein.",
+   "speech": "पेट के नीचे दर्द कब्ज़, गैस, पेशाब के इन्फेक्शन या माहवारी से हो सकता है। पानी पिएं और आराम करें। पेशाब में जलन हो या एक दिन से ज़्यादा रहे तो डॉक्टर को दिखाएं।",
+   "ks": "یڈِ بۄن دود ہیٚکہِ قبض، گیس یا پیشابُک تکلیٖف ٲسِتھ۔ آب چیٚیِو تہٕ آرام کٔرِو۔ اَکہِ دۄہہ کھۄتہٕ زیادٕ روزِ تہٕ ڈاکٹرَس ہٲوِو۔",
+   "rom": "Yadi bon dod hyaki qabz, gas ya peshaabuk takleef aasith. Aab chiv ti aaram kariv. Aki doh khota zyaadi rozi ti doctoras haaviv.",
+   "need": [
+    "v_lower",
+    "stomach",
+    "pain"
+   ],
+   "ask": "lower stomach pain",
+   "q": [
+    "I have lower stomach pain",
+    "pet ke neeche dard hai",
+    "me chu yad bon dod"
+   ],
+   "ex": null
+  },
+  {
+   "id": "stomach_right",
+   "match": [
+    [
+     "lower right",
+     "right lower",
+     "right side of stomach",
+     "right side of my stomach",
+     "right side of belly",
+     "pet ke daayen",
+     "pet ke dayen",
+     "right side pet"
+    ],
+    [
+     "pain",
+     "ache",
+     "dard",
+     "hurts",
+     "दर्द"
+    ]
+   ],
+   "en": "Pain in the lower right of the stomach can be appendix. See a doctor today. If it is severe, or with fever or vomiting, call 108. Do not eat or take painkillers until seen.",
+   "hi": "Pet ke daayein neeche dard appendix ho sakta hai. Aaj hi doctor ko dikhayein. Dard tez ho, bukhar ya ulti ho to 108 call karein. Tab tak kuch na khayein, na dard ki goli lein.",
+   "speech": "पेट के दाएं नीचे दर्द अपेंडिक्स हो सकता है। आज ही डॉक्टर को दिखाएं। दर्द तेज़ हो, बुखार या उल्टी हो तो एक सौ आठ पर कॉल करें। तब तक कुछ न खाएं, न दर्द की दवा लें।",
+   "ks": "یڈِ دٔچھنہِ طرفہٕ بۄن دود ہیٚکہِ اپنڈکس ٲسِتھ۔ اَز ڈاکٹرَس ہٲوِو۔ دود سخت آسہِ، تَپھ یا وَتاوٕنۍ آسہِ تہٕ 108 فون کٔرِو۔",
+   "rom": "Yadi dachhin tarfi bon dod hyaki appendix aasith. Az doctoras haaviv. Dod sakht aasi, taph ya vamun aasi ti 108 phone kariv.",
+   "need": [
+    "v_right",
+    "stomach",
+    "pain"
+   ],
+   "ask": "right side of stomach pain",
+   "q": [
+    "Pain on the lower right side of my stomach",
+    "pet ke daayen taraf neeche dard hai",
+    "me chu yad dachhin tarfi dod"
+   ],
+   "ex": null
+  },
+  {
+   "id": "stomach_loose",
+   "match": [
+    [
+     "stomach",
+     "tummy",
+     "belly",
+     "abdomen",
+     "pet",
+     "पेट"
+    ],
+    [
+     "loose motion",
+     "loose motions",
+     "diarrhoea",
+     "diarrhea",
+     "dast",
+     "दस्त"
+    ]
+   ],
+   "en": "Stomach pain with loose motions: take ORS or salt-sugar water in small sips and eat light food like rice and curd. Blood, fever or very little urine means see a doctor today.",
+   "hi": "Pet dard ke saath dast: ORS ya namak cheeni ka paani thoda thoda piyein aur halka khana jaise chawal dahi khayein. Khoon, bukhar ya peshab bahut kam ho to aaj hi doctor ko dikhayein.",
+   "speech": "पेट दर्द के साथ दस्त: ओआरएस या नमक चीनी का पानी थोड़ा थोड़ा पिएं और हल्का खाना जैसे चावल दही खाएं। खून, बुखार या पेशाब बहुत कम हो तो आज ही डॉक्टर को दिखाएं।",
+   "ks": "یڈِ دود تہٕ دست: او آر ایس یا نوٗن شَکَر آب کَم کَم چیٚیِو تہٕ ہَلکہٕ کھیٛن کھیٚیِو۔ رَتھ یا تَپھ آسہِ تہٕ اَز ڈاکٹرَس ہٲوِو۔",
+   "rom": "Yadi dod ti dast: ORS ya noon shakar aab kam kam chiv ti halki khyon khyiv. Rath ya taph aasi ti az doctoras haaviv.",
+   "need": [
+    "loose",
+    "stomach",
+    "pain"
+   ],
+   "ask": "stomach pain with loose motion",
+   "q": [
+    "I have stomach pain with loose motions",
+    "pet dard ke saath dast hai",
+    "me chu yad dod ti dast"
+   ],
+   "ex": null
+  },
+  {
+   "id": "acid_food",
+   "match": [
+    [
+     "chest burning after food",
+     "chest burning after eating",
+     "chest is burning after",
+     "burning after food",
+     "burning after eating",
+     "heartburn",
+     "burning in my stomach",
+     "pet mein jalan",
+     "pet me jalan",
+     "seene mein jalan",
+     "seene me jalan",
+     "khatti dakar",
+     "पेट में जलन",
+     "सीने में जलन"
+    ]
+   ],
+   "en": "Burning after food is usually acidity. Eat smaller meals, cut tea, spicy and fried food, and stay upright after eating. Pain, pressure or sweating in the chest means call 108.",
+   "hi": "Khane ke baad jalan aksar acidity hoti hai. Kam kam khayein, chai, teekha aur tala kam karein, aur khane ke baad seedhe rahein. Seene mein dard, dabaav ya paseena ho to 108 call karein.",
+   "speech": "खाने के बाद जलन अक्सर एसिडिटी होती है। कम कम खाएं, चाय, तीखा और तला कम करें, और खाने के बाद सीधे रहें। सीने में दर्द, दबाव या पसीना हो तो एक सौ आठ पर कॉल करें।",
+   "ks": "کھیٛنہٕ پَتہٕ زالُن چھُ اکثر تیزابِیَت۔ چاے، مرچہٕ تہٕ تٔلِتھ کَم کھیٚیِو۔ سیٖنَس دود یا عَرَق آسہِ تہٕ 108 فون کٔرِو۔",
+   "rom": "Khyani pati zaalun chu aksar acidity. Chai, martsi ti talith kam khyiv. Seenas dod ya arak aasi ti 108 phone kariv.",
+   "need": [
+    "v_burn",
+    "after"
+   ],
+   "ask": "burning after food",
+   "q": [
+    "My chest is burning after food",
+    "khane ke baad seene mein jalan hai",
+    "khyani pati chu zaalun"
+   ],
+   "ex": null
+  },
+  {
+   "id": "back_leg",
+   "match": [
+    [
+     "back pain",
+     "backache",
+     "back",
+     "kamar",
+     "कमर"
+    ],
+    [
+     "leg",
+     "legs",
+     "taang",
+     "tang",
+     "टांग",
+     "पैर"
+    ]
+   ],
+   "en": "Back pain that runs down the leg may be a pressed nerve. Avoid bending and lifting, and walk a little. See a doctor, at once if the leg is weak or numb or you lose bladder control.",
+   "hi": "Kamar ka dard taang tak jaaye to nas dab sakti hai. Jhukna aur wazan uthana band karein, thoda chalein. Doctor ko dikhayein; taang sunn ya kamzor ho ya peshab na ruke to turant.",
+   "speech": "कमर का दर्द टांग तक जाए तो नस दब सकती है। झुकना और वज़न उठाना बंद करें, थोड़ा चलें। डॉक्टर को दिखाएं; टांग सुन्न या कमज़ोर हो या पेशाब न रुके तो तुरंत।",
+   "ks": "تھَرِ دود زَنٛگہِ تام واتُن ہیٚکہِ رَگ دَبُن ٲسِتھ۔ گوٚب مہٕ تُلِو۔ ڈاکٹرَس ہٲوِو، زَنٛگ سُن یا کَمزور آسہِ تہٕ جَلدی۔",
+   "rom": "Thari dod zangi taam vaatun hyaki rag dabun aasith. Gob ma tuliv. Doctoras haaviv, zang sun ya kamzor aasi ti jaldi.",
+   "need": [
+    "v_leg",
+    "back",
+    "pain"
+   ],
+   "ask": "back pain going down leg",
+   "q": [
+    "My back pain goes down my leg",
+    "kamar ka dard taang tak jaata hai",
+    "thari dod chu zangi taam"
+   ],
+   "ex": null
+  },
+  {
+   "id": "back_lifting",
+   "match": [
+    [
+     "back pain",
+     "backache",
+     "back",
+     "kamar",
+     "कमर"
+    ],
+    [
+     "lifting",
+     "lifted",
+     "uthane",
+     "uthaya",
+     "उठाने",
+     "उठाया"
+    ]
+   ],
+   "en": "This is likely a muscle strain from lifting. Rest the back for a day but keep walking gently, use a warm cloth and do not lift heavy things. See a doctor if it does not ease in a week.",
+   "hi": "Wazan uthane se maans pesh khinch gayi lagti hai. Ek din aaram, halka chalna, garam sek karein aur bhaari cheez na uthayein. Hafte mein aaram na ho to doctor ko dikhayein.",
+   "speech": "वज़न उठाने से मांसपेशी खिंच गई लगती है। एक दिन आराम, हल्का चलना, गर्म सेंक करें और भारी चीज़ न उठाएं। हफ्ते में आराम न हो तो डॉक्टर को दिखाएं।",
+   "ks": "گوٚب تُلنہٕ سٟتۍ چھُ تھَرِ رَگ کھِچنہٕ آمُت۔ آرام کٔرِو، گَرٕم شیک دِیِو تہٕ گوٚب مہٕ تُلِو۔",
+   "rom": "Gob tulni seeth chu thari rag khichni aamut. Aaram kariv, garam shek diyiv ti gob ma tuliv.",
+   "need": [
+    "v_lift",
+    "back",
+    "pain"
+   ],
+   "ask": "back pain after lifting",
+   "q": [
+    "My back hurts after lifting something heavy",
+    "wazan uthane ke baad kamar dard hai",
+    "gob tulith chu thari dod"
+   ],
+   "ex": null
+  },
+  {
+   "id": "back_sitting",
+   "match": [
+    [
+     "back pain",
+     "backache",
+     "back",
+     "kamar",
+     "कमर"
+    ],
+    [
+     "sitting",
+     "sit",
+     "baithne",
+     "baithe",
+     "बैठने",
+     "बैठे"
+    ]
+   ],
+   "en": "Back pain from sitting: stand and walk every half hour, keep your back supported and your feet flat, and stretch gently.",
+   "hi": "Baithne se kamar dard: har aadhe ghante mein uthkar chalein, kamar ko sahara dein, pair seedhe rakhein aur halki stretching karein.",
+   "speech": "बैठने से कमर दर्द: हर आधे घंटे में उठकर चलें, कमर को सहारा दें, पैर सीधे रखें और हल्की स्ट्रेचिंग करें।",
+   "ks": "بِہِتھ تھَرِ دود: پرٛتھ اَڑِ گَنٹہٕ پَتہٕ تھوٚد ؤتھِو تہٕ پٔکِو۔ تھَرِ سہارا دِیِو۔",
+   "rom": "Behith thari dod: prath adi ganti pati thod vothiv ti pakiv. Thari sahaara diyiv.",
+   "need": [
+    "v_sit",
+    "back",
+    "pain"
+   ],
+   "ask": "back pain from sitting",
+   "q": [
+    "My back hurts from sitting long",
+    "der tak baithne se kamar dard hota hai",
+    "behith behith chu thari dod"
+   ],
+   "ex": "back"
+  },
+  {
+   "id": "back_upper",
+   "match": [
+    [
+     "upper back",
+     "peeth ke upar",
+     "पीठ के ऊपर"
+    ],
+    [
+     "pain",
+     "ache",
+     "dard",
+     "hurts",
+     "दर्द",
+     "upper back",
+     "stiff"
+    ]
+   ],
+   "en": "Upper back pain is often from posture. Sit straight, roll your shoulders, use a warm cloth. Sudden pain with chest pain or breathlessness means call 108.",
+   "hi": "Peeth ke upar ka dard aksar galat baithne se hota hai. Seedhe baithein, kandhe ghumayein, garam sek karein. Achanak dard ke saath seena ya saans ki takleef ho to 108 call karein.",
+   "speech": "पीठ के ऊपर का दर्द अक्सर गलत बैठने से होता है। सीधे बैठें, कंधे घुमाएं, गर्म सेंक करें। अचानक दर्द के साथ सीना या सांस की तकलीफ हो तो एक सौ आठ पर कॉल करें।",
+   "ks": "تھَرِ ہیٚور دود چھُ اکثر غلط بِہنہٕ سٟتۍ۔ سیوٚد بِہِو تہٕ گَرٕم شیک دِیِو۔ سیٖنَس دود یا شاہ مشکل آسہِ تہٕ 108 فون کٔرِو۔",
+   "rom": "Thari hyor dod chu aksar galat behni seeth. Syod behiv ti garam shek diyiv. Seenas dod ya shah mushkil aasi ti 108 phone kariv.",
+   "need": [
+    "v_upper",
+    "back",
+    "pain"
+   ],
+   "ask": "upper back pain",
+   "q": [
+    "I have upper back pain",
+    "peeth ke upar dard hai",
+    "me chu thari hyor dod"
+   ],
+   "ex": "back"
+  },
+  {
+   "id": "knee_stairs",
+   "match": [
+    [
+     "knee",
+     "knees",
+     "ghutne",
+     "ghutna",
+     "घुटने",
+     "घुटना"
+    ],
+    [
+     "stairs",
+     "climbing",
+     "seedhi",
+     "sidhi",
+     "सीढ़ी",
+     "सीढ़ियां"
+    ]
+   ],
+   "en": "Knee pain on stairs: take one step at a time holding the rail, strengthen your thigh muscles with gentle leg raises and keep your weight in check.",
+   "hi": "Seedhi par ghutne ka dard: railing pakad kar ek ek seedhi chadhein, taang uthane ki halki kasrat karein aur wazan kaabu mein rakhein.",
+   "speech": "सीढ़ी पर घुटने का दर्द: रेलिंग पकड़ कर एक एक सीढ़ी चढ़ें, टांग उठाने की हल्की कसरत करें और वज़न काबू में रखें।",
+   "ks": "ہیرِ کھَسنہٕ وِزِ کۄٹھٮ۪ن دود: کُنہِ رَٹِتھ اَکھ اَکھ ہیٚر کھٔسِو تہٕ ہَلکہٕ کسرت کٔرِو۔",
+   "rom": "Heri khasni vizi kothen dod: kuni ratith akh akh heer khasiv ti halki kasrat kariv.",
+   "need": [
+    "v_stairs",
+    "knee",
+    "pain"
+   ],
+   "ask": "knee pain on stairs",
+   "q": [
+    "My knees hurt on stairs",
+    "seedhi chadhte ghutne mein dard hota hai",
+    "heri khasan chu kothen dod"
+   ],
+   "ex": "legs"
+  },
+  {
+   "id": "knee_fall",
+   "match": [
+    [
+     "knee",
+     "knees",
+     "ghutne",
+     "ghutna",
+     "घुटने",
+     "घुटना"
+    ],
+    [
+     "fall",
+     "fell",
+     "gir",
+     "giri",
+     "girne",
+     "chot",
+     "गिर",
+     "गिरने",
+     "चोट"
+    ]
+   ],
+   "en": "Knee pain after a fall: rest it, put a cold cloth on it for fifteen minutes and keep it raised. If you cannot stand on it, it looks bent or swells fast, go to hospital.",
+   "hi": "Girne ke baad ghutne ka dard: aaram dein, pandrah minute thanda sek karein aur pair ooncha rakhein. Khade na ho sakein, tedha dikhe ya tezi se soojhe to aspatal jayein.",
+   "speech": "गिरने के बाद घुटने का दर्द: आराम दें, पंद्रह मिनट ठंडा सेंक करें और पैर ऊंचा रखें। खड़े न हो सकें, टेढ़ा दिखे या तेज़ी से सूजे तो अस्पताल जाएं।",
+   "ks": "وَسِتھ پیٚنہٕ پَتہٕ کۄٹھِس دود: آرام دِیِو، تٕرٕن شیک دِیِو۔ وۄدنہِ ہیٚکِو نہٕ یا سُزِ تہٕ ہسپتال گٔژھِو۔",
+   "rom": "Vasith pyani pati kothis dod: aaram diyiv, turun shek diyiv. Vodni hekiv ni ya suzi ti haspataal gatshiv.",
+   "need": [
+    "v_fall",
+    "knee"
+   ],
+   "ask": "knee pain after fall",
+   "q": [
+    "I fell and my knee hurts",
+    "girne se ghutne mein chot lagi hai",
+    "vasith pyos ti kothis dod"
+   ],
+   "ex": null
+  },
+  {
+   "id": "knee_morning",
+   "match": [
+    [
+     "knee",
+     "knees",
+     "ghutne",
+     "ghutna",
+     "घुटने",
+     "घुटना"
+    ],
+    [
+     "morning",
+     "subah",
+     "सुबह"
+    ]
+   ],
+   "en": "Morning stiffness in the knees: bend and straighten them in bed before getting up, keep them warm and walk a little. Stiffness over half an hour with swelling needs a doctor.",
+   "hi": "Subah ghutne akde hon: uthne se pehle bistar mein mod seedha karein, garam rakhein aur thoda chalein. Aadhe ghante se zyada akdan ya sujan ho to doctor ko dikhayein.",
+   "speech": "सुबह घुटने अकड़े हों: उठने से पहले बिस्तर में मोड़ सीधा करें, गर्म रखें और थोड़ा चलें। आधे घंटे से ज़्यादा अकड़न या सूजन हो तो डॉक्टर को दिखाएं।",
+   "ks": "صُبحٲے کۄٹھ تُرِتھ: وۄتھنہٕ برونٛہہ بِسترس مَنٛز کۄٹھ مۄڑِو تہٕ سیوٚد کٔرِو۔ کۄٹھ گَرٕم تھٲوِو۔",
+   "rom": "Subhaai koth turith: vothni bronth bistaras manz koth moriv ti syod kariv. Koth garam thaaviv.",
+   "need": [
+    "v_morning",
+    "knee"
+   ],
+   "ask": "knee stiff in morning",
+   "q": [
+    "My knees are stiff in the morning",
+    "subah ghutne akad jaate hain",
+    "subhan chi kothen turun"
+   ],
+   "ex": "legs",
+   "unless": [
+    "since morning",
+    "subah se",
+    "सुबह से"
+   ]
+  },
+  {
+   "id": "shoulder",
+   "match": [
+    [
+     "shoulder",
+     "shoulders",
+     "kandha",
+     "kandhe",
+     "कंधा",
+     "कंधे"
+    ],
+    [
+     "pain",
+     "ache",
+     "dard",
+     "hurts",
+     "hurt",
+     "stiff",
+     "दर्द",
+     "paining",
+     "aching",
+     "aches",
+     "ached",
+     "hurting"
+    ]
+   ],
+   "en": "Shoulder pain: use a warm cloth, move the arm gently in circles and avoid heavy lifting. Sudden left shoulder pain with chest pain or sweating means call 108.",
+   "hi": "Kandhe ka dard: garam sek karein, baazu dheere gol ghumayein aur bhaari cheez na uthayein. Baayein kandhe mein achanak dard ke saath seena ya paseena ho to 108 call karein.",
+   "speech": "कंधे का दर्द: गर्म सेंक करें, बाज़ू धीरे गोल घुमाएं और भारी चीज़ न उठाएं। बाएं कंधे में अचानक दर्द के साथ सीना या पसीना हो तो एक सौ आठ पर कॉल करें।",
+   "ks": "پھیٚکِس دود: گَرٕم شیک دِیِو، نَرِ وار وار گۄل پھِرٲوِو تہٕ گوٚب مہٕ تُلِو۔",
+   "rom": "Phyakis dod: garam shek diyiv, nari vaar vaar gol phiraaviv ti gob ma tuliv.",
+   "need": [
+    "v_shoulder",
+    "pain"
+   ],
+   "ask": "shoulder pain",
+   "q": [
+    "My shoulder hurts",
+    "kandhe mein dard hai",
+    "me chu phyakis dod"
+   ],
+   "ex": "neck"
+  },
+  {
+   "id": "hand_pain",
+   "match": [
+    [
+     "hand",
+     "hands",
+     "wrist",
+     "finger",
+     "fingers",
+     "elbow",
+     "haath",
+     "hath",
+     "kalai",
+     "ungli",
+     "kohni",
+     "हाथ",
+     "कलाई",
+     "उंगली",
+     "कोहनी"
+    ],
+    [
+     "pain",
+     "ache",
+     "dard",
+     "hurts",
+     "hurt",
+     "दर्द",
+     "paining",
+     "aching",
+     "aches",
+     "ached",
+     "hurting"
+    ]
+   ],
+   "en": "Hand or wrist pain: rest it, soak in warm water and open and close your fingers gently. Numbness, swelling or pain after a fall needs a doctor.",
+   "hi": "Haath ya kalai ka dard: aaram dein, gungune paani mein rakhein aur ungliyan dheere kholein band karein. Sunn pan, sujan ya girne ke baad dard ho to doctor ko dikhayein.",
+   "speech": "हाथ या कलाई का दर्द: आराम दें, गुनगुने पानी में रखें और उंगलियां धीरे खोलें बंद करें। सुन्नपन, सूजन या गिरने के बाद दर्द हो तो डॉक्टर को दिखाएं।",
+   "ks": "اَتھَس دود: آرام دِیِو، گَرٕم آبَس مَنٛز تھٲوِو تہٕ اوٚنگجہِ وار وار مُژرٲوِو۔ سُن یا سُزُن آسہِ تہٕ ڈاکٹرَس ہٲوِو۔",
+   "rom": "Athas dod: aaram diyiv, garam aabas manz thaaviv ti ongji vaar vaar mutsraaviv. Sun ya suzun aasi ti doctoras haaviv.",
+   "need": [
+    "v_hand",
+    "pain"
+   ],
+   "ask": "hand pain",
+   "q": [
+    "My hand and fingers hurt",
+    "haath mein dard hai",
+    "me chu athas dod"
+   ],
+   "ex": "hands"
+  },
+  {
+   "id": "foot_pain",
+   "match": [
+    [
+     "foot",
+     "feet",
+     "heel",
+     "ankle",
+     "pair",
+     "paer",
+     "aedi",
+     "edi",
+     "takhna",
+     "पैर",
+     "एड़ी",
+     "टखना"
+    ],
+    [
+     "pain",
+     "ache",
+     "dard",
+     "hurts",
+     "hurt",
+     "दर्द",
+     "paining",
+     "aching",
+     "aches",
+     "ached",
+     "hurting"
+    ]
+   ],
+   "en": "Foot or heel pain: rest, soak in warm water, wear soft warm shoes and stretch the calf. After a twist, if you cannot walk on it, see a doctor.",
+   "hi": "Pair ya aedi ka dard: aaram dein, gungune paani mein rakhein, naram garam joote pehnein aur pindli stretch karein. Mochne ke baad chal na sakein to doctor ko dikhayein.",
+   "speech": "पैर या एड़ी का दर्द: आराम दें, गुनगुने पानी में रखें, नरम गर्म जूते पहनें और पिंडली स्ट्रेच करें। मोच के बाद चल न सकें तो डॉक्टर को दिखाएं।",
+   "ks": "کھۄرَس دود: آرام دِیِو، گَرٕم آبَس مَنٛز تھٲوِو تہٕ نَرٕم گَرٕم بوٗٹ لٲگِو۔ پٔکِتھ ہیٚکِو نہٕ تہٕ ڈاکٹرَس ہٲوِو۔",
+   "rom": "Khoras dod: aaram diyiv, garam aabas manz thaaviv ti narm garam boot laagiv. Pakith hekiv ni ti doctoras haaviv.",
+   "need": [
+    "v_foot",
+    "pain"
+   ],
+   "ask": "foot pain",
+   "q": [
+    "My heel and foot hurt",
+    "aedi aur pair mein dard hai",
+    "me chu khoras dod"
+   ],
+   "ex": "legs"
+  },
+  {
+   "id": "leg_cramp",
+   "match": [
+    [
+     "leg cramps",
+     "cramps in my leg",
+     "cramp in my leg",
+     "calf cramp",
+     "pair mein ainthan",
+     "taang mein ainthan",
+     "raat ko pair",
+     "पैर में ऐंठन"
+    ]
+   ],
+   "en": "Night leg cramps: stretch the calf by pulling your toes towards you, massage gently, drink water and keep the legs warm. Frequent cramps need a check-up.",
+   "hi": "Raat ko pair ki ainthan: panje apni taraf kheench kar pindli stretch karein, halki maalish karein, paani piyein aur pair garam rakhein. Baar baar ho to jaanch karwayein.",
+   "speech": "रात को पैर की ऐंठन: पंजे अपनी तरफ खींच कर पिंडली स्ट्रेच करें, हल्की मालिश करें, पानी पिएं और पैर गर्म रखें। बार बार हो तो जांच करवाएं।",
+   "ks": "راتَس زَنٛگہِ رَگ کھِچُن: کھۄرٕچ اوٚنگجہِ پانَس کُن کھِچِو، وار وار مالِش کٔرِو تہٕ آب چیٚیِو۔",
+   "rom": "Raatas zangi rag khichun: khorchi ongji paanas kun khichiv, vaar vaar maalish kariv ti aab chiv.",
+   "need": [
+    "v_night",
+    "v_cramp"
+   ],
+   "ask": "leg cramps at night",
+   "q": [
+    "I get leg cramps at night",
+    "raat ko pair mein ainthan hoti hai",
+    "raatas chu zangan khichun"
+   ],
+   "ex": null
+  },
+  {
+   "id": "body_ache",
+   "match": [
+    [
+     "body ache",
+     "body aches",
+     "bodyache",
+     "body pain",
+     "muscle pain",
+     "muscles hurt",
+     "whole body aches",
+     "badan dard",
+     "badan mein dard",
+     "poora badan dard",
+     "बदन दर्द",
+     "बदन में दर्द"
+    ]
+   ],
+   "en": "Body ache: rest, drink warm fluids, stay warm and take a warm bath. With fever for more than two days, or a rash, see a doctor.",
+   "hi": "Badan dard: aaram karein, garam cheezein piyein, garam rahein aur gungune paani se nahayein. Do din se zyada bukhar ya daane hon to doctor ko dikhayein.",
+   "speech": "बदन दर्द: आराम करें, गर्म चीज़ें पिएं, गर्म रहें और गुनगुने पानी से नहाएं। दो दिन से ज़्यादा बुखार या दाने हों तो डॉक्टर को दिखाएं।",
+   "ks": "سٲرِس بَدنَس دود: آرام کٔرِو، گَرٕم چیٖز چیٚیِو تہٕ گَرٕم روٗزِو۔ دۄن دۄہَن کھۄتہٕ زیادٕ تَپھ آسہِ تہٕ ڈاکٹرَس ہٲوِو۔",
+   "rom": "Saaris badnas dod: aaram kariv, garam cheez chiv ti garam roziv. Don dohan khota zyaadi taph aasi ti doctoras haaviv.",
+   "need": [
+    "v_body",
+    "pain"
+   ],
+   "ask": "body ache",
+   "q": [
+    "My whole body aches",
+    "poora badan dard kar raha hai",
+    "me chu badnas dod"
+   ],
+   "ex": null
+  },
+  {
+   "id": "gums",
+   "match": [
+    [
+     "gums",
+     "bleeding gums",
+     "gums bleed",
+     "masoode",
+     "masooda",
+     "masoodon",
+     "मसूड़े",
+     "मसूड़ों"
+    ]
+   ],
+   "en": "Bleeding gums: brush twice a day with a soft brush, clean between the teeth and rinse with warm salt water. Eat fruit. See a dentist if it goes on for two weeks.",
+   "hi": "Masoodon se khoon: naram brush se din mein do baar brush karein, daanton ke beech saaf karein aur garam namak paani se kulli karein. Do hafte rahe to dentist ko dikhayein.",
+   "speech": "मसूड़ों से खून: नरम ब्रश से दिन में दो बार ब्रश करें, दांतों के बीच साफ करें और गर्म नमक पानी से कुल्ली करें। दो हफ्ते रहे तो दांत के डॉक्टर को दिखाएं।",
+   "ks": "دَنٛدَن ہٕنٛدِس ماسَس رَتھ: نَرٕم بُرش سٟتۍ دۄیہِ لَٹہِ دَنٛد صاف کٔرِو تہٕ گَرٕم نوٗن آبہٕ کُلۍ کٔرِو۔ دَنٛدُک ڈاکٹرَس ہٲوِو۔",
+   "rom": "Dandan hindis maasas rath: narm brush seeth doyi lati dand saaf kariv ti garam noon aabi kuli kariv. Danduk doctoras haaviv.",
+   "need": [
+    "tooth",
+    "blood"
+   ],
+   "ask": "bleeding gums",
+   "q": [
+    "My gums bleed when I brush",
+    "masoodon se khoon aata hai",
+    "me chu dandan rath yivaan"
+   ],
+   "ex": null
+  },
+  {
+   "id": "teeth_cold",
+   "match": [
+    [
+     "sensitive teeth",
+     "teeth are sensitive",
+     "tooth sensitivity",
+     "sensitivity",
+     "thanda lagta daant",
+     "daant mein thanda",
+     "daant mein lagta",
+     "दांत में ठंडा"
+    ]
+   ],
+   "en": "Sensitive teeth: use a soft brush and a sensitivity toothpaste, avoid very cold, hot or sour food, and see a dentist to check for a cavity.",
+   "hi": "Daanton mein jhanjhanahat: naram brush aur sensitivity wala toothpaste lagayein, bahut thanda, garam ya khatta na lein, aur dentist se cavity check karwayein.",
+   "speech": "दांतों में झनझनाहट: नरम ब्रश और सेंसिटिविटी वाला टूथपेस्ट लगाएं, बहुत ठंडा, गर्म या खट्टा न लें, और दांत के डॉक्टर से कैविटी चेक करवाएं।",
+   "ks": "دَنٛدَن تٕرٕن لَگُن: نَرٕم بُرش لٲگِو، سٮ۪ٹھاہ تٕرٕن، تَتۍ یا ژۆکۍ چیٖز مہٕ کھیٚیِو۔ دَنٛدُک ڈاکٹرَس ہٲوِو۔",
+   "rom": "Dandan turun lagun: narm brush laagiv, seth turun, tati ya tsok cheez ma khyiv. Danduk doctoras haaviv.",
+   "need": [
+    "tooth",
+    "v_cold"
+   ],
+   "ask": "sensitive teeth",
+   "q": [
+    "My teeth are sensitive to cold",
+    "thanda paani daant mein lagta hai",
+    "me chu dandan turun lagaan"
+   ],
+   "ex": null
+  },
+  {
+   "id": "tooth_swell",
+   "match": [
+    [
+     "tooth",
+     "teeth",
+     "daant",
+     "dant",
+     "दांत"
+    ],
+    [
+     "swelling",
+     "swollen",
+     "sujan",
+     "sooj",
+     "सूजन"
+    ]
+   ],
+   "en": "Toothache with swelling may be an infection. Rinse with warm salt water and see a dentist today. Swelling of the face or neck, fever or trouble swallowing needs hospital at once.",
+   "hi": "Daant dard ke saath sujan infection ho sakta hai. Garam namak paani se kulli karein aur aaj hi dentist ko dikhayein. Chehra ya gardan sooje, bukhar ho ya nigalne mein dikkat ho to turant aspatal.",
+   "speech": "दांत दर्द के साथ सूजन इन्फेक्शन हो सकता है। गर्म नमक पानी से कुल्ली करें और आज ही दांत के डॉक्टर को दिखाएं। चेहरा या गर्दन सूजे, बुखार हो या निगलने में दिक्कत हो तो तुरंत अस्पताल।",
+   "ks": "دَنٛدَس دود تہٕ سُزُن ہیٚکہِ اِنفیکشن ٲسِتھ۔ گَرٕم نوٗن آبہٕ کُلۍ کٔرِو تہٕ اَزۓ ڈاکٹرَس ہٲوِو۔ بُتھ سُزِ تہٕ جَلدی ہسپتال گٔژھِو۔",
+   "rom": "Dandas dod ti suzun hyaki infection aasith. Garam noon aabi kuli kariv ti azay doctoras haaviv. Buth suzi ti jaldi haspataal gatshiv.",
+   "need": [
+    "tooth",
+    "v_swell"
+   ],
+   "ask": "tooth pain with swelling",
+   "q": [
+    "My tooth hurts and my face is swollen",
+    "daant mein dard aur sujan hai",
+    "me chu dandas dod ti suzun"
+   ],
+   "ex": null
+  },
+  {
+   "id": "swallow_pain",
+   "match": [
+    [
+     "pain while swallowing",
+     "hurts to swallow",
+     "painful swallowing",
+     "nigalne mein dard",
+     "nigalne me dard",
+     "निगलने में दर्द"
+    ]
+   ],
+   "en": "Pain on swallowing: gargle with warm salt water, sip warm fluids and eat soft food. High fever, drooling or trouble breathing means go to hospital or call 108.",
+   "hi": "Nigalne mein dard: garam namak paani se gargle karein, garam cheezein ghoont ghoont piyein aur naram khana khayein. Tez bukhar, laar tapke ya saans mein dikkat ho to 108 call karein.",
+   "speech": "निगलने में दर्द: गर्म नमक पानी से गरारे करें, गर्म चीज़ें घूंट घूंट पिएं और नरम खाना खाएं। तेज़ बुखार, लार टपके या सांस में दिक्कत हो तो एक सौ आठ पर कॉल करें।",
+   "ks": "نِنٛگلنہٕ وِزِ ہوٚٹِس دود: گَرٕم نوٗن آبہٕ غَرارہٕ کٔرِو، گَرٕم چیٖز چیٚیِو تہٕ نَرٕم کھیٛن کھیٚیِو۔ شاہ مشکل آسہِ تہٕ 108 فون کٔرِو۔",
+   "rom": "Ningalni vizi hotis dod: garam noon aabi gharaari kariv, garam cheez chiv ti narm khyon khyiv. Shah mushkil aasi ti 108 phone kariv.",
+   "need": [
+    "v_swallow",
+    "pain"
+   ],
+   "ask": "pain while swallowing",
+   "q": [
+    "It hurts to swallow",
+    "nigalne mein dard hota hai",
+    "ningalni vizi chu dod"
+   ],
+   "ex": null
+  },
+  {
+   "id": "cough_dry",
+   "match": [
+    [
+     "dry cough",
+     "sookhi khansi",
+     "sukhi khansi",
+     "सूखी खांसी"
+    ]
+   ],
+   "en": "Dry cough: sip warm water, take honey if you are over one year old, inhale steam carefully and keep away from smoke. See a doctor if it lasts over two weeks.",
+   "hi": "Sookhi khansi: garam paani ghoont ghoont piyein, ek saal se bade hon to shahad lein, dhyaan se bhaap lein aur dhuen se bachein. Do hafte se zyada rahe to doctor ko dikhayein.",
+   "speech": "सूखी खांसी: गर्म पानी घूंट घूंट पिएं, एक साल से बड़े हों तो शहद लें, ध्यान से भाप लें और धुएं से बचें। दो हफ्ते से ज़्यादा रहे तो डॉक्टर को दिखाएं।",
+   "ks": "ہوٚکھ ژاس: گَرٕم آب گۄٹ گۄٹ چیٚیِو، ماچھ کھیٚیِو تہٕ دُہہ نِش دوٗر روٗزِو۔ دۄن ہَفتَن کھۄتہٕ زیادٕ روزِ تہٕ ڈاکٹرَس ہٲوِو۔",
+   "rom": "Hokh tsaas: garam aab got got chiv, maach khyiv ti dih nish door roziv. Don haftan khota zyaadi rozi ti doctoras haaviv.",
+   "need": [
+    "dry",
+    "cough"
+   ],
+   "ask": "dry cough",
+   "q": [
+    "I have a dry cough",
+    "mujhe sookhi khansi hai",
+    "me chi hokh tsaas"
+   ],
+   "ex": null
+  },
+  {
+   "id": "cough_wet",
+   "match": [
+    [
+     "cough with phlegm",
+     "phlegm",
+     "mucus",
+     "balgam wali khansi",
+     "balgam",
+     "kaf wali khansi",
+     "बलगम"
+    ]
+   ],
+   "en": "Cough with phlegm: drink warm fluids, take steam and do not swallow the phlegm. Green or bloody phlegm, fever or breathlessness needs a doctor today.",
+   "hi": "Balgam wali khansi: garam cheezein piyein, bhaap lein aur balgam bahar nikalein. Hara ya khoon wala balgam, bukhar ya saans phoole to aaj hi doctor ko dikhayein.",
+   "speech": "बलगम वाली खांसी: गर्म चीज़ें पिएं, भाप लें और बलगम बाहर निकालें। हरा या खून वाला बलगम, बुखार या सांस फूले तो आज ही डॉक्टर को दिखाएं।",
+   "ks": "بَلغَم سان ژاس: گَرٕم چیٖز چیٚیِو تہٕ بھاپھ نِیِو۔ بَلغمَس مَنٛز رَتھ، تَپھ یا شاہ مشکل آسہِ تہٕ اَز ڈاکٹرَس ہٲوِو۔",
+   "rom": "Balgam saan tsaas: garam cheez chiv ti bhaap niyiv. Balgamas manz rath, taph ya shah mushkil aasi ti az doctoras haaviv.",
+   "need": [
+    "v_phlegm",
+    "cough"
+   ],
+   "ask": "cough with phlegm",
+   "q": [
+    "I have a cough with phlegm",
+    "balgam wali khansi hai",
+    "me chi balgam saan tsaas"
+   ],
+   "ex": null
+  },
+  {
+   "id": "cough_night",
+   "match": [
+    [
+     "cough",
+     "khansi",
+     "खांसी"
+    ],
+    [
+     "night",
+     "at night",
+     "raat",
+     "रात"
+    ]
+   ],
+   "en": "Cough at night: raise your head with an extra pillow, sip warm water before sleep and keep the room free of smoke. Wheezing or breathlessness needs a doctor.",
+   "hi": "Raat ko khansi: takiya lagakar sir ooncha rakhein, sone se pehle garam paani piyein aur kamra dhuen se saaf rakhein. Seeti ki awaaz ya saans phoole to doctor ko dikhayein.",
+   "speech": "रात को खांसी: तकिया लगाकर सिर ऊंचा रखें, सोने से पहले गर्म पानी पिएं और कमरा धुएं से साफ रखें। सीटी की आवाज़ या सांस फूले तो डॉक्टर को दिखाएं।",
+   "ks": "راتَس ژاس: کَلہٕ تھوٚد تھٲوِو، شۄنٛگنہٕ برونٛہہ گَرٕم آب چیٚیِو تہٕ کُٹھ دُہہ نِش صاف تھٲوِو۔",
+   "rom": "Raatas tsaas: kali thod thaaviv, shongni bronth garam aab chiv ti kuth dih nish saaf thaaviv.",
+   "need": [
+    "v_night",
+    "cough"
+   ],
+   "ask": "cough at night",
+   "q": [
+    "I cough at night",
+    "raat ko khansi aati hai",
+    "raatas chi tsaas"
+   ],
+   "ex": null
+  },
+  {
+   "id": "fever_chills",
+   "match": [
+    [
+     "fever",
+     "bukhar",
+     "बुखार"
+    ],
+    [
+     "chills",
+     "shivering",
+     "kaanp",
+     "kampkampi",
+     "kapkapi",
+     "कंपकंपी",
+     "कांप"
+    ]
+   ],
+   "en": "Fever with chills: cover lightly, not heavily, drink warm fluids and check the temperature. See a doctor today, as it may be an infection.",
+   "hi": "Kampkampi wala bukhar: halka odhein, zyada nahi, garam cheezein piyein aur temperature dekhein. Aaj hi doctor ko dikhayein, infection ho sakta hai.",
+   "speech": "कंपकंपी वाला बुखार: हल्का ओढ़ें, ज़्यादा नहीं, गर्म चीज़ें पिएं और बुखार नापें। आज ही डॉक्टर को दिखाएं, इन्फेक्शन हो सकता है।",
+   "ks": "تَپھ تہٕ تٕر: ہَلکہٕ کَمبَل ولِو، گَرٕم چیٖز چیٚیِو تہٕ تَپھ میٖنِو۔ اَز ڈاکٹرَس ہٲوِو۔",
+   "rom": "Taph ti tur: halki kambal valiv, garam cheez chiv ti taph meeniv. Az doctoras haaviv.",
+   "need": [
+    "fever",
+    "chill"
+   ],
+   "ask": "fever with chills",
+   "q": [
+    "I have fever with chills",
+    "kampkampi ke saath bukhar hai",
+    "me chu tap ti turun lagaan"
+   ],
+   "ex": null
+  },
+  {
+   "id": "fever_days",
+   "match": [
+    [
+     "fever",
+     "bukhar",
+     "बुखार"
+    ],
+    [
+     "three days",
+     "3 days",
+     "four days",
+     "many days",
+     "teen din",
+     "char din",
+     "kai din",
+     "तीन दिन",
+     "कई दिन"
+    ]
+   ],
+   "en": "Fever for three days or more needs a doctor and usually a blood test. Keep drinking fluids. Confusion, fits, breathlessness or a stiff neck means call 108.",
+   "hi": "Teen din ya zyada bukhar ho to doctor ko dikhana aur khoon ki jaanch zaroori hai. Paani peete rahein. Behki baatein, daure, saans ki dikkat ya gardan akde to 108 call karein.",
+   "speech": "तीन दिन या ज़्यादा बुखार हो तो डॉक्टर को दिखाना और खून की जांच ज़रूरी है। पानी पीते रहें। बहकी बातें, दौरे, सांस की दिक्कत या गर्दन अकड़े तो एक सौ आठ पर कॉल करें।",
+   "ks": "ترٛیٚن دۄہَن پٮ۪ٹھ تَپھ: ڈاکٹرَس ہٲوِو تہٕ رَتھ ٹیسٹ کٔرناوِو۔ آب چیوان روٗزِو۔ بے ہوٗشی یا شاہ مشکل آسہِ تہٕ 108 فون کٔرِو۔",
+   "rom": "Treyn dohan pyath taph: doctoras haaviv ti rath test karaaviv. Aab chivaan roziv. Behoshi ya shah mushkil aasi ti 108 phone kariv.",
+   "need": [
+    "v_days",
+    "fever"
+   ],
+   "ask": "fever for three days",
+   "q": [
+    "I have had fever for three days",
+    "teen din se bukhar hai",
+    "me chu treyn dohan pyath tap"
+   ],
+   "ex": null
+  },
+  {
+   "id": "urine_pain",
+   "match": [
+    [
+     "pain while urinating",
+     "burning urine",
+     "burns when i pass urine",
+     "burning when i pee",
+     "pain when i pee",
+     "hurts to pee",
+     "peshab mein dard",
+     "peshab me dard",
+     "पेशाब में दर्द"
+    ]
+   ],
+   "en": "Pain while passing urine is often an infection. Drink plenty of water, do not hold urine and get a urine test. Fever or back pain with it means see a doctor today.",
+   "hi": "Peshab mein dard aksar infection hota hai. Khoob paani piyein, peshab na rokein aur urine test karwayein. Saath mein bukhar ya kamar dard ho to aaj hi doctor ko dikhayein.",
+   "speech": "पेशाब में दर्द अक्सर इन्फेक्शन होता है। खूब पानी पिएं, पेशाब न रोकें और यूरिन टेस्ट करवाएं। साथ में बुखार या कमर दर्द हो तो आज ही डॉक्टर को दिखाएं।",
+   "ks": "پیشاب کَرنہٕ وِزِ دود چھُ اکثر اِنفیکشن۔ واریاہ آب چیٚیِو، پیشاب مہٕ رٕٹِو تہٕ ٹیسٹ کٔرناوِو۔ تَپھ آسہِ تہٕ اَز ڈاکٹرَس ہٲوِو۔",
+   "rom": "Peshaab karni vizi dod chu aksar infection. Vaariyah aab chiv, peshaab ma ratiiv ti test karaaviv. Taph aasi ti az doctoras haaviv.",
+   "need": [
+    "v_urine",
+    "pain"
+   ],
+   "ask": "pain while urinating",
+   "q": [
+    "It burns when I pass urine",
+    "peshab mein dard aur jalan hai",
+    "me chu peshaabas dod"
+   ],
+   "ex": null
+  }
+ ]
+}
